@@ -38,6 +38,9 @@ const report = {
   skillInstructionLoads: [...bySkill.values()].reduce((sum, value) => sum + value, 0),
   mcpCalls: [...byServer.values()].reduce((sum, value) => sum + value, 0),
   mcpReportedErrors: mcpErrors,
+  mcpObservation: byServer.size ? 'observed-subset' : 'unknown-no-records',
+  mcpNext: byServer.size ? 'Check the actual operation separately.' :
+    'No direct MCP events recorded. Verify tool visibility and run a read-only check. Wrapper calls may be invisible.',
   skills: sorted(bySkill),
   mcpServers: sorted(byServer),
   invalidLines: invalid,
