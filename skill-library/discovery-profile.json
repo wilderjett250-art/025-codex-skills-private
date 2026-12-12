@@ -1,0 +1,2172 @@
+{
+  "version": 1,
+  "capabilityEntries": [
+    {
+      "id": "software-development",
+      "label": "软件开发能力",
+      "aliases": [
+        "软件能力开发",
+        "软件开发路由"
+      ],
+      "role": "从判断软件该做什么，到设计、实现、运行和验证的跨领域入口。看分工时只打开目录；有具体任务时只选当前步骤的专项。",
+      "tasks": [
+        "按六项能力查看分工、交付物与常用 Skill",
+        "把跨端需求拆成按顺序验收的工作，明确前后一项怎样交接"
+      ],
+      "boundary": "先按当前交付物进一个阶段；跨阶段用软件开发工作流复用交接。已有单项实现和验收流程继续从对应专项进入。",
+      "branches": [
+        {
+          "id": "product",
+          "label": "产品设计",
+          "role": "判断谁在什么场景需要什么、此版本先做什么、用户完成任务的标准和运营怎么维护。",
+          "tasks": [
+            "用户需求、产品价值、竞品差异、需求取舍、MVP、运营流程",
+            "从零设计软件时，先确定用户、核心任务与第一版边界，再交接交互和视觉"
+          ],
+          "outputs": [
+            "核心用户和任务、首版取舍、成功标准、最需验证的假设"
+          ],
+          "boundary": "已有明确流程、只改样式或修 Bug 时不重新做产品发现。",
+          "skills": [
+            "product-discovery"
+          ],
+          "aliases": [
+            "产品经理",
+            "软件产品规划"
+          ],
+          "workflow": "leaves/software-development-workflow/stages/product/WORKFLOW.md"
+        },
+        {
+          "id": "ui",
+          "label": "UI 设计",
+          "aliases": [
+            "UI设计",
+            "交互设计",
+            "界面审美"
+          ],
+          "role": "让人找得到、看得清、知道操作结果；把交互流程、视觉语言、可复用组件和素材规格拆开。",
+          "tasks": [
+            "导航表单和失败恢复",
+            "新视觉与完整改版",
+            "现有界面字号、留白、颜色、对齐和无障碍"
+          ],
+          "outputs": [
+            "可走通的主流程和恢复状态、用同一份内容评估的视觉方案、实际运行页面的核对结果"
+          ],
+          "boundary": "操作太绕走交互；新界面走视觉方向；现有界面排版、对齐和层级走精修。设计稿实现交给前端。",
+          "skills": [
+            "interaction-design",
+            "frontend-design",
+            "impeccable",
+            "ui-ux-pro-max"
+          ],
+          "workflow": "leaves/software-development-workflow/stages/ui/WORKFLOW.md"
+        },
+        {
+          "id": "frontend",
+          "label": "前端开发",
+          "role": "用项目既有框架，把界面规格和接口变成可操作的页面；分别验证 Web、移动和小程序运行环境。",
+          "tasks": [
+            "组件、布局、路由、状态和请求",
+            "小程序分清 uni-app 源文件与微信编译结果、检查真机行为"
+          ],
+          "outputs": [
+            "可运行页面、真实数据状态、组件测试与同端验收证据"
+          ],
+          "boundary": "Vue 逻辑与微信运行问题分别处理，不把浏览器通过当作小程序真机通过。",
+          "skills": [
+            "vue-engineering",
+            "wechat-miniprogram-engineering",
+            "ui-to-vue"
+          ],
+          "workflow": "leaves/software-development-workflow/stages/frontend/WORKFLOW.md"
+        },
+        {
+          "id": "backend",
+          "label": "后端开发",
+          "role": "实现业务规则、接口和数据约束，按真实运行框架选择专项。",
+          "tasks": [
+            "API 契约和错误语义",
+            "业务事务、幂等、权限和数据迁移",
+            "单体与拆分的技术取舍"
+          ],
+          "outputs": [
+            "接口与数据契约、可运行服务、缺省与失败处理、自动化验证"
+          ],
+          "boundary": "Java 项目不适用 Node 实现指南；仅做架构取舍不自动改代码，接口修复不授权部署。",
+          "skills": [
+            "api-design",
+            "springboot-engineering",
+            "mysql-patterns",
+            "architecture-decisions"
+          ],
+          "workflow": "leaves/software-development-workflow/stages/backend/WORKFLOW.md"
+        },
+        {
+          "id": "operations",
+          "label": "运维",
+          "role": "让目标环境可部署、可观察、可维护、能恢复。区分本地预览、体验、正式发布。",
+          "tasks": [
+            "部署、健康检查、配置与日志",
+            "容量、监控、告警、故障和回滚"
+          ],
+          "outputs": [
+            "环境清单、发布验证和可执行恢复路径"
+          ],
+          "boundary": "排障不等于变更权限。未授权不开放端口、不改线上环境、不发布。",
+          "skills": [
+            "deployment-patterns",
+            "production-audit"
+          ],
+          "workflow": "leaves/software-development-workflow/stages/operations/WORKFLOW.md"
+        },
+        {
+          "id": "testing",
+          "label": "测试",
+          "role": "按风险验证需求与实际业务结果。整产品验收另核对发布前后版本与适用的必过项。",
+          "tasks": [
+            "制定用例和风险覆盖、跑通目标端与接口行为",
+            "在适用的环境核对上线关键路径、权限、数据和恢复证据，区分发布前与发布后"
+          ],
+          "outputs": [
+            "可重放用例与证据",
+            "整产品上线结论、阻断与待验证项"
+          ],
+          "boundary": "网页端到端工具不代替微信真机；构建成功不等于需求通过；真实数据写测需隔离和授权。",
+          "skills": [
+            "evidence-based-acceptance",
+            "qa-methodology",
+            "e2e-testing"
+          ],
+          "workflow": "leaves/software-development-workflow/stages/testing/WORKFLOW.md",
+          "aliases": [
+            "产品测试",
+            "测试与验收",
+            "上线验收",
+            "发布验收"
+          ],
+          "releaseWorkflow": "leaves/software-development-workflow/stages/testing/release-acceptance.md"
+        }
+      ],
+      "skills": [
+        "software-development-workflow"
+      ]
+    },
+    {
+      "id": "business-operations",
+      "label": "商业运营",
+      "role": "定义业务目标、受众、流程和运营做法，决定要交付什么信息与服务。",
+      "tasks": [
+        "产品需求与价值判断",
+        "客户、岗位或商业流程整理",
+        "项目运营、营销方案与商务沟通"
+      ],
+      "boundary": "业务方案不自动包含界面制作、发消息、购买或上线。软件任务跨方向时先看软件开发能力。"
+    },
+    {
+      "id": "computing-digital",
+      "label": "计算与数字技术",
+      "role": "定位和处理数字系统的技术问题，按技术对象挑选工程专项。",
+      "tasks": [
+        "应用架构、客户端和服务端",
+        "数据库、AI 集成、运行和质量",
+        "浏览器及桌面流程、软件项目交接"
+      ],
+      "boundary": "软件开发能力是按工作目的查看的入口；此处保留各技术专项的原分类，不重复建 Skill。"
+    },
+    {
+      "id": "documents-media",
+      "label": "文档与媒体",
+      "role": "制作和验证能被读者、客户或运营使用的具体文件与媒体。",
+      "tasks": [
+        "按交付目标处理文稿、表格、演示、PDF",
+        "设计图像、视频和创意资产",
+        "核对版本、可编辑性、版面或媒体显示"
+      ],
+      "boundary": "需要写作先看内容目标；排版和格式由对应交付工具负责。不因收到某种文件就默认重写或发布。",
+      "branches": [
+        {
+          "id": "experiment-report",
+          "label": "实验报告",
+          "aliases": [
+            "课程实验报告",
+            "实验报告写作"
+          ],
+          "role": "依据已有实验记录撰写课程实验或实训报告。",
+          "tasks": [
+            "把任务书、数据和实际步骤整理成报告",
+            "给出有依据的结果分析或误差讨论"
+          ],
+          "outputs": [
+            "实验报告正文、可编辑 Word（按用户要求）、可复核的数据和图表"
+          ],
+          "boundary": "起草用实验报告；已有中文稿只润色用 humanizer-zh；需要 Word 时用 Documents。",
+          "skills": [
+            "experiment-report-writing"
+          ]
+        },
+        {
+          "id": "word",
+          "label": "Word",
+          "aliases": [
+            "DOCX",
+            "文档排版"
+          ],
+          "role": "制作或编辑可编辑 Word 文档。",
+          "tasks": [
+            "填写原模板、修改正文、按页检查版式"
+          ],
+          "outputs": [
+            "可编辑 DOCX 或用户指定格式"
+          ],
+          "boundary": "文件编辑优先使用当前 Documents；实验报告写作走实验报告入口，纯上传直接走工具。"
+        },
+        {
+          "id": "prose-polish",
+          "label": "语言润色",
+          "aliases": [
+            "中文润色",
+            "去AI味"
+          ],
+          "role": "润色已有稿件，保留意思、事实与文体。",
+          "tasks": [
+            "已有中文稿去套话、精简重复",
+            "核对数值、措辞和确定程度"
+          ],
+          "outputs": [
+            "润色稿或按要求给修改建议"
+          ],
+          "boundary": "中文用 humanizer-zh，英文用 humanizer。明确要求专项痕迹检测才进入检测流程。",
+          "skills": [
+            "humanizer-zh",
+            "humanizer"
+          ]
+        },
+        {
+          "id": "powerpoint",
+          "label": "PPT",
+          "aliases": [
+            "PowerPoint",
+            "PPTX",
+            "演示文稿"
+          ],
+          "role": "制作演示、连接模板与布局，或核对具体幻灯片。",
+          "tasks": [
+            "新建可编辑 PPT",
+            "局部编辑原件",
+            "按要求验证动画与放映"
+          ],
+          "outputs": [
+            "可编辑演示或确认过的放映结果"
+          ],
+          "boundary": "先确定交付形式；可编辑 PPT 优先用 Presentations，HTML 动画演示另走 frontend-slides。"
+        },
+        {
+          "id": "excel",
+          "label": "Excel",
+          "aliases": [
+            "XLSX",
+            "工作簿"
+          ],
+          "role": "制作或修改表格文件与工作簿。",
+          "tasks": [
+            "公式、重算、图表、指定范围修改"
+          ],
+          "outputs": [
+            "可编辑工作簿以及关键单元格核对结果"
+          ],
+          "boundary": "独立文件使用 Spreadsheets；已连接的打开工作簿按 Excel live control 的能力操作。"
+        }
+      ]
+    },
+    {
+      "id": "engineering-hardware",
+      "label": "工程与硬件",
+      "role": "围绕真实设备、硬件约束与物理接口做开发、集成和诊断。",
+      "tasks": [
+        "嵌入式与 IoT、设备接口和日志",
+        "固件、传感器与软硬件联调"
+      ],
+      "boundary": "只改应用 UI 或 API 不走硬件流程；操作真实设备前核对身份、环境和安全边界。"
+    },
+    {
+      "id": "research-education",
+      "label": "研究与教育",
+      "role": "寻找、核对和解释资料，把证据整理成可学习、可检查的成果。",
+      "tasks": [
+        "研究问题、文献和来源对比",
+        "写综述、学习教材与课程练习",
+        "梳理证据强度、不确定性和适用范围"
+      ],
+      "boundary": "找资料不等于已经验证产品结果；不自动入知识库，也不替代工程或文档交付。",
+      "branches": [
+        {
+          "id": "graduation-thesis",
+          "label": "毕业论文写作",
+          "aliases": [
+            "论文写作",
+            "毕业论文",
+            "本科毕业论文"
+          ],
+          "role": "把学校要求、研究或毕业设计材料整理成可核验的论文，并按现有稿件阶段选择工作。",
+          "tasks": [
+            "从开题和提纲组织论证、按章写作与引用核验",
+            "对已有稿件做表达润色、学校 Word 模板排版或终稿核对"
+          ],
+          "outputs": [
+            "带来源的提纲或正文、按需交付的 Word 成稿和验收记录"
+          ],
+          "boundary": "已有稿件可从当前阶段开始。只润色用 humanizer-zh；Word 用 Documents；课程实验报告走实验报告入口。",
+          "skills": [
+            "academic-research-suite"
+          ],
+          "workflow": "leaves/academic-research-suite/thesis/WORKFLOW.md"
+        },
+        {
+          "id": "experiment-report",
+          "label": "实验报告",
+          "aliases": [
+            "课程实验报告",
+            "实验报告写作"
+          ],
+          "role": "依据已有实验记录撰写课程实验或实训报告。",
+          "tasks": [
+            "把任务书、数据和实际步骤整理成报告",
+            "给出有依据的结果分析或误差讨论"
+          ],
+          "outputs": [
+            "实验报告正文、可编辑 Word（按用户要求）、可复核的数据和图表"
+          ],
+          "boundary": "起草用实验报告；已有中文稿只润色用 humanizer-zh；需要 Word 时用 Documents。",
+          "skills": [
+            "experiment-report-writing"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "execution-governance",
+      "label": "执行控制",
+      "role": "决定怎么找到正确专项、工具或会话，守住任务边界。",
+      "tasks": [
+        "Skill 发现、目标工具与会话选择",
+        "处理访问、登录和确认等执行条件"
+      ],
+      "boundary": "不负责替专项制定产品、设计或代码方案，不授予额外权限。",
+      "skills": [
+        "skill-library-router",
+        "tool-session-optimizer"
+      ]
+    }
+  ],
+  "excludeDefault": [
+    "design",
+    "open-design",
+    "taste-skill",
+    "coding-standards",
+    "figma-create-design-system-rules",
+    "figma-generate-design",
+    "figma-implement-design",
+    "figma-use",
+    "doc",
+    "slides",
+    "spreadsheet",
+    "local-experience",
+    "frontend-skill",
+    "notion-knowledge-capture",
+    "notion-meeting-intelligence",
+    "notion-research-documentation",
+    "notion-spec-to-implementation",
+    "wooyun-legacy",
+    "ffuf-web-fuzzing",
+    "firebase-apk-scanner",
+    "security-bounty-hunter",
+    "ecc-tools-cost-audit",
+    "blueprint"
+  ],
+  "redirects": {
+    "taste-skill": "frontend-design"
+  },
+  "entries": {
+    "large-project-ops": {
+      "terms": [
+        "超级大项目 大型项目 多人协作 跨端协作 多服务 大型遗留系统 里程碑 分阶段 依赖顺序 集成验收 agent任务包 项目拆分 large project milestones integration work packages"
+      ]
+    },
+    "product-discovery": {
+      "terms": [
+        "产品定位 用户研究 需求分析 核心用户 谁会用 需求优先级 访谈 用户价值 目标用户 MVP 最小可行产品 需求复盘 功能取舍 产品经理 产品规划 产品设计 PRD product discovery interview priorities",
+        "给谁用 给谁 谁用 第一版 首版 做什么 先做什么 用户需求 功能优先级",
+        "产品经理视角 产品合理性 值得做 用户价值 真实需求 差异化 投入产出 商业可行性 核心流程 产品评估"
+      ]
+    },
+    "architecture-decisions": {
+      "terms": [
+        "系统架构 架构设计 技术选型 模块边界 单体 微服务 ADR 架构决策 数据归属 技术方案 后端架构 architectural decision architecture tradeoffs monolith microservices",
+        "架构评审 技术完善 过度设计 模块耦合 依赖耦合 长期维护 可用性 迁移成本 回滚条件"
+      ]
+    },
+    "interaction-design": {
+      "terms": [
+        "交互设计 用户流程 用户体验 UX 导航 返回 撤销 信息架构 操作太绕 操作繁琐 找不到入口 表单难用 注册步骤 操作步骤 迷路 新手引导 错误恢复 表单体验 interaction user journey onboarding navigation"
+      ]
+    },
+    "frontend-design": {
+      "terms": [
+        "UI设计 界面设计 页面设计 视觉方向 审美 排版 美观 看起来土 高级感 落地页 配色 视觉层级 frontend visual design typography"
+      ],
+      "boundary": "新建页面、产品 UI 的视觉方向或整套改版。现有界面精修用 impeccable，按图还原用 ui-image-parity。"
+    },
+    "impeccable": {
+      "terms": [
+        "界面精修 视觉审查 微调 打磨 美化 视觉一致性 UI polish critique",
+        "现有界面 排版对比度 界面优化 键盘导航 焦点 无障碍 accessibility audit",
+        "现有后台 现有页面 高级感 信息层级 字号 留白 整体审美 视觉审查",
+        "现有界面 图标和文字对齐 图标对齐 光学对齐 图文重心 保留原风格 视觉微调"
+      ],
+      "boundary": "现有视觉精修。图标文字对齐、层级、字号、留白不等于导航重做或平台运行排错。"
+    },
+    "springboot-engineering": {
+      "terms": [
+        "Spring Boot Java REST 接口 SpringBoot MySQL 事务 重复提交 幂等性 服务实现"
+      ],
+      "boundary": "确认项目使用 Spring Boot 后才走本专项；只比较 API 契约或数据库索引时走对应专项。"
+    },
+    "deployment-patterns": {
+      "terms": [
+        "京东云 单机 单台 健康检查 可回滚"
+      ],
+      "boundary": "部署、健康检查、发布和恢复。仅配置检索或发布建议不得自动修改生产。"
+    },
+    "react-engineering": {
+      "terms": [
+        "React Next.js React组件 组件设计 组件组合 状态管理 客户端边界 请求瀑布 重复渲染 页面卡顿 前端性能 composition performance react nextjs"
+      ],
+      "requiresAny": [
+        "React",
+        "Next.js",
+        "Nextjs",
+        "JSX",
+        "TSX",
+        "Hooks",
+        "React组件"
+      ],
+      "boundary": "框架实现和调试。仅有视觉截图时走设计还原，已确认要使用该框架时再用本流程。"
+    },
+    "benchmark-optimization-loop": {
+      "terms": [
+        "应用性能 前后端效率 前后端代码高效 性能诊断 性能评估 性能瓶颈 首屏慢 接口慢 响应时间 p95 CPU占用 吞吐量 用户等待时间 测量 基准测试 优化变体 application performance benchmark"
+      ]
+    },
+    "code-quality-review": {
+      "terms": [
+        "代码审查 代码评审 code review PR diff 可维护性 代码混乱 职责耦合 重复代码 重复实现 过度抽象 重构建议 需求一致性 需求对齐 变更审查"
+      ]
+    },
+    "backend-patterns": {
+      "terms": [
+        "Node.js Express Next.js 后端开发 业务逻辑 服务端 接口校验 请求验证 鉴权 权限 幂等 缓存 队列 事务 游戏服务器 本地服务器 离线服务 服务端架构 backend validation authorization caching idempotency"
+      ],
+      "boundary": "Node.js、Express 和 Next.js 服务端实现。FastAPI、Java 等明确框架采用各自后端专项。"
+    },
+    "cn-natural-business-writing": {
+      "terms": [
+        "中文客户 商务方案 项目方案 客户汇报 提案 商业报告 对外文案 中文商务写作"
+      ],
+      "boundary": "写作类已修正。建议范围聚焦商务初稿或结构改写，避免与中文润色抢同一任务。",
+      "requiresAny": [
+        "方案",
+        "报告",
+        "文案",
+        "提案",
+        "商务",
+        "客户",
+        "起草",
+        "项目汇报",
+        "初稿"
+      ]
+    },
+    "office-business-design": {
+      "terms": [
+        "商务PPT 汇报PPT 演示文稿 客户汇报 Word排版 Excel报告 PowerPoint"
+      ],
+      "boundary": "横跨 Word／Excel／PPT。适合商务成品设计，仅换照模板、填表、传文件时不自动触发。",
+      "requiresGroups": [
+        [
+          "PPT",
+          "PowerPoint",
+          "Word",
+          "Excel",
+          "汇报",
+          "演示",
+          "报表",
+          "客户方案"
+        ],
+        [
+          "设计",
+          "制作",
+          "创建",
+          "生成",
+          "成品",
+          "排版",
+          "汇报",
+          "商务",
+          "美化",
+          "改版",
+          "重排"
+        ]
+      ]
+    },
+    "ai-manju": {
+      "terms": [
+        "AI漫剧 AI 漫剧 漫剧创作 漫剧制作 漫画剧 分镜角色一致性 AI短剧"
+      ]
+    },
+    "video-editor": {
+      "terms": [
+        "口播短视频剪辑 B-roll 合成 加字幕 烧字幕 高亮字幕 片头 动效 9:16 16:9"
+      ],
+      "boundary": "只处理明确的口播模板或指定的口播成品。使用已给画幅和输出条件，验收保留，辅材按可用真实来源。",
+      "requiresAny": [
+        "口播",
+        "B-roll",
+        "视频模板",
+        "口播短视频"
+      ]
+    },
+    "davinci-resolve-color": {
+      "terms": [
+        "达芬奇 DaVinci Resolve 视频调色 LUT 调色节点 色彩分级 时间线 导出检查 Resolve scripting"
+      ],
+      "explicitTerms": [
+        "DaVinci",
+        "Resolve",
+        "达芬奇"
+      ]
+    },
+    "speech": {
+      "terms": [
+        "配音 旁白 语音合成 文字转语音 TTS narration voiceover"
+      ]
+    },
+    "social": {
+      "terms": [
+        "社媒创作 内容日历 改写帖子 社媒互动 社媒排期 视频标题 内容复盘 organic social content"
+      ],
+      "boundary": "社媒创作、排期、互动和数据复盘。纯上传或实际发布用明确平台的接入能力。"
+    },
+    "photoshop-editing": {
+      "terms": [
+        "Photoshop PS修图 RAW修图 Camera Raw 人像精修 PSD图层 批量导出"
+      ],
+      "explicitTerms": [
+        "Photoshop",
+        "PS修图",
+        "PSD"
+      ]
+    },
+    "photo-toolkit": {
+      "terms": [
+        "RAW转换 RAW预览 照片批量处理 EXIF 缩略图 HEIC"
+      ]
+    },
+    "unity-csharp-scripting": {
+      "terms": [
+        "Unity 手游开发 Unity游戏 C#玩法脚本 MonoBehaviour 协程 Inspector"
+      ]
+    },
+    "rpg": {
+      "terms": [
+        "RPG 角色扮演 武侠游戏 等级装备背包任务战斗 存档读档"
+      ]
+    },
+    "api-design": {
+      "terms": [
+        "API接口设计 REST 分页 错误码 接口契约 接口版本 HTTP api contracts pagination"
+      ],
+      "requiresAny": [
+        "API",
+        "REST",
+        "HTTP",
+        "接口",
+        "错误码",
+        "状态码",
+        "契约"
+      ]
+    },
+    "tdd-workflow": {
+      "terms": [
+        "单元测试 回归测试 测试驱动 业务规则测试 边界条件 TDD regression unit test coverage"
+      ]
+    },
+    "e2e-testing": {
+      "terms": [
+        "端到端测试 自动化测试 Playwright 浏览器测试 点击流程 登录流程 购物流程 页面验收 测试不稳定 E2E flaky browser test"
+      ],
+      "boundary": "负责实际用户路径和业务断言。访问方式依指定的浏览器、会话和当前桥接能力判定。",
+      "requiresAny": [
+        "端到端",
+        "e2e",
+        "Playwright",
+        "回归测试",
+        "自动化验收",
+        "流程验收",
+        "端到端验收",
+        "全链路验收",
+        "真机验收",
+        "端到端测试",
+        "购物流程",
+        "网页验收",
+        "浏览器验收",
+        "验收核心业务",
+        "用户路径",
+        "用户流程",
+        "页面验收",
+        "回归用户流程",
+        "业务流程"
+      ]
+    },
+    "systematic-debugging": {
+      "terms": [
+        "根因定位 故障诊断 反复修不好 排查 根因 分析报错 修复失败 调试 跨组件故障 错误堆栈 debug debugging root cause"
+      ]
+    },
+    "ui-ux-pro-max": {
+      "terms": [
+        "字体搭配 配色方案 对比度 无障碍 图表选型 触摸尺寸 参考数据库 accessibility palette typography chart"
+      ]
+    },
+    "workspace-surface-audit": {
+      "terms": [
+        "Skill匹配 Skill审计 Skill配置 技能合集 工具能力盘点 路由优化 上下文 精简 触发条件 token消耗 加载成本 入口过长"
+      ],
+      "requiresAny": [
+        "Skill",
+        "技能",
+        "MCP",
+        "插件",
+        "工具能力",
+        "路由",
+        "token",
+        "上下文"
+      ]
+    },
+    "answer-me-with-html": {
+      "terms": [
+        "离线HTML说明 图文解释页 HTML解释器 一页HTML 可视化说明页 Markdown渲染网页 diagram explainer offline visual HTML answer-me-with-html",
+        "把复杂解释做成HTML页面 把多维对比做成离线网页 请求调用链图文说明"
+      ]
+    },
+    "windows-desktop-e2e": {
+      "terms": [
+        "Windows原生桌面 E2E WPF WinForms Win32 Qt pywinauto UIA 自动化测试 桌面测试 定位器 AutomationId"
+      ],
+      "boundary": "在浏览器桌面大类合理，可细化桌面测试家族。普通桌面代操作不触发。",
+      "requiresGroups": [
+        [
+          "Windows",
+          "桌面",
+          "原生应用",
+          "Win32",
+          "WPF",
+          "WinForms",
+          "Qt"
+        ],
+        [
+          "端到端",
+          "E2E",
+          "自动化测试",
+          "回归测试",
+          "测试脚本",
+          "pywinauto",
+          "业务验收",
+          "窗口验收",
+          "验证原生界面"
+        ]
+      ]
+    },
+    "vue-engineering": {
+      "terms": [
+        "Vue Vue3 Vue.js 组件 响应式 ref reactive computed watch Pinia storeToRefs 状态不更新 路由守卫 VueRouter Vitest 组件测试"
+      ],
+      "requiresAny": [
+        "Vue",
+        "Pinia",
+        "VueRouter",
+        "Vue Router",
+        "Vitest"
+      ]
+    },
+    "nextjs-engineering": {
+      "terms": [
+        "Next.js Nextjs 服务端组件 AppRouter RSC hydration 水合 revalidate 缓存失效 ServerActions 服务端渲染"
+      ]
+    },
+    "shadcn-ui": {
+      "terms": [
+        "shadcn shadcn/ui components.json Radix BaseUI 组件库 主题 弹窗"
+      ]
+    },
+    "postgres-patterns": {
+      "terms": [
+        "PostgreSQL Postgres pg 慢查询 索引 连接池 数据库锁 RLS 行级权限 EXPLAIN"
+      ]
+    },
+    "qa-methodology": {
+      "terms": [
+        "测试策略 测试计划 风险覆盖 测试范围 探索测试 回归选择 质量门禁 QA strategy",
+        "产品测试 符合需求 上线标准 需求验收 验收证据 对应关系 行为验证 发布前质量 数据完整性 失败恢复",
+        "测试用例 测试计划 覆盖需求 验收测试 设计测试用例"
+      ],
+      "boundary": "质量测试类边界合理，细化到产品需求与风险覆盖。与执行测试、完成验收分开。"
+    },
+    "external-browser": {
+      "terms": [
+        "已有浏览器 已登录 Edge Chrome 复用会话 当前标签页 浏览器操作 external browser authenticated session"
+      ],
+      "requiresAny": [
+        "浏览器",
+        "Edge",
+        "Chrome",
+        "标签页",
+        "browser"
+      ],
+      "boundary": "仅在旧桥可调用并能访问用户指定的原会话时采用；现有官方浏览器桥可访问同一会话时直接用。",
+      "fallbackOnly": true
+    },
+    "ui-image-parity": {
+      "terms": [
+        "截图还原 图片还原 对照截图 像素还原 UI复刻 设计稿还原 screenshot fidelity parity"
+      ],
+      "boundary": "现有归类合理。明确以用户给的截图、Figma 或其他获准参照做还原。"
+    },
+    "career-profile-builder": {
+      "terms": [
+        "从零写简历 没有简历 职业档案 职业经历梳理 经历盘点 求职背景 职业包装 career profile resume from scratch"
+      ],
+      "boundary": "应细分到简历投递家族。它负责素材建档，和定制简历分开。"
+    },
+    "resume-tailor": {
+      "terms": [
+        "写简历 简历制作 简历优化 改简历 岗位定制 职位定制 职位描述 JD 求职投递 CV resume tailor tailored resume"
+      ],
+      "boundary": "应细分到简历投递家族。它需要职位和现有材料，不负责填投递系统。"
+    },
+    "ats-resume-formatting": {
+      "terms": [
+        "ATS 简历机筛 简历格式 简历解析 招聘系统 Workday Greenhouse Lever iCIMS 过机筛 parse-safe"
+      ],
+      "boundary": "应细分到简历投递家族，和建档／按岗位改写保持独立职责。"
+    },
+    "code-explanation": {
+      "terms": [
+        "源码讲解 代码走读 读懂项目源码 陌生项目代码 初学者学代码 文件类方法负责什么 谁调用这个方法 调用链 输入 输出 状态变化 为什么这样写 Java基础 C#源码 VS Code学习 source code walkthrough explain code flow beginner code learning",
+        "从项目任务讲到具体代码 解释这个文件在项目中的作用 逐步理解代码 代码注释讲原因和业务规则"
+      ]
+    },
+    "mind-atlas": {
+      "terms": [
+        "思维导图 交互导图 脑图 项目全貌 全景梳理 mindmap mind-atlas"
+      ],
+      "requiresAny": [
+        "导图",
+        "脑图",
+        "mind map",
+        "mindmap",
+        "mind-atlas"
+      ],
+      "boundary": "只用于明确需要交互式脑图，不因普通项目整理而触发长正文。"
+    },
+    "knowledge-ops": {
+      "terms": [
+        "知识库 检索知识 资料库 知识整理 保存知识 同步知识 knowledge wiki memory"
+      ],
+      "requiresAny": [
+        "知识库",
+        "个人知识",
+        "知识沉淀",
+        "知识采集",
+        "知识检索",
+        "knowledge"
+      ]
+    },
+    "douyin-upload": {
+      "requiresAny": [
+        "抖音",
+        "douyin",
+        "抖店"
+      ]
+    },
+    "cisco-ios-patterns": {
+      "requiresAny": [
+        "Cisco",
+        "IOS",
+        "思科",
+        "交换机",
+        "路由器",
+        "VLAN",
+        "BGP",
+        "OSPF",
+        "trunk",
+        "ACL"
+      ]
+    },
+    "超能力": {
+      "requiresAny": [
+        "复杂创意",
+        "创意评审",
+        "多个创意方案",
+        "superpowers",
+        "openclaw"
+      ],
+      "boundary": "限复杂创意决策和已明确请求的旧方法，不接管普通生成、文档、脚本和配置。"
+    },
+    "office-remediator": {
+      "requiresAny": [
+        "无障碍",
+        "可访问",
+        "accessibility",
+        "WCAG",
+        "读屏",
+        "remediate"
+      ],
+      "boundary": "专门修复办公文件无障碍。和一般验收保持分工。"
+    },
+    "dashiai-ppt": {
+      "requiresAny": [
+        "DashiAI",
+        "dashiai",
+        "大师AI",
+        "HTML演示",
+        "网页演示",
+        "浏览器编辑"
+      ]
+    },
+    "python-spreadsheet-fallback": {
+      "explicitTerms": [
+        "openpyxl",
+        "pandas"
+      ],
+      "fallback": true
+    },
+    "python-docx-local": {
+      "explicitTerms": [
+        "python-docx"
+      ],
+      "fallback": true
+    },
+    "pptxgenjs-slides": {
+      "explicitTerms": [
+        "PptxGenJS"
+      ],
+      "fallback": true
+    },
+    "artifact-tool-excel-legacy": {
+      "explicitTerms": [
+        "artifact_tool",
+        "artifact-tool-excel-legacy"
+      ]
+    },
+    "artifact-tool-pro-decks": {
+      "explicitTerms": [
+        "artifact-tool-pro-decks",
+        "pro-deck"
+      ]
+    },
+    "manim-video": {
+      "explicitTerms": [
+        "Manim"
+      ]
+    },
+    "moneyprinterturbo-video": {
+      "explicitTerms": [
+        "MoneyPrinterTurbo"
+      ]
+    },
+    "remotion-video-creation": {
+      "explicitTerms": [
+        "Remotion"
+      ]
+    },
+    "fal-ai-media": {
+      "explicitTerms": [
+        "fal.ai"
+      ]
+    },
+    "videodb": {
+      "explicitTerms": [
+        "VideoDB"
+      ],
+      "requiresAny": [
+        "VideoDB"
+      ]
+    },
+    "blender-motion-state-inspection": {
+      "explicitTerms": [
+        "Blender"
+      ]
+    },
+    "firecrawl-research-index": {
+      "explicitTerms": [
+        "Firecrawl"
+      ],
+      "requiresAny": [
+        "Firecrawl Research",
+        "Firecrawl 学术检索"
+      ]
+    },
+    "firecrawl-build": {
+      "explicitTerms": [
+        "Firecrawl"
+      ]
+    },
+    "hipaa-compliance": {
+      "explicitTerms": [
+        "HIPAA"
+      ]
+    },
+    "semgrep-rule-creator": {
+      "explicitTerms": [
+        "Semgrep rule",
+        "Semgrep规则"
+      ]
+    },
+    "notion-knowledge-capture": {
+      "boundary": "只在明确授权沉淀且目标为 Notion 时使用。可和其他 Notion 流程编入独立小组。",
+      "requiresGroups": [
+        [
+          "Notion"
+        ],
+        [
+          "沉淀",
+          "存入",
+          "归档",
+          "记录",
+          "知识采集",
+          "知识库",
+          "capture"
+        ]
+      ]
+    },
+    "notion-meeting-intelligence": {
+      "boundary": "会议准备和研究整理不同，保留为按需流程。",
+      "requiresGroups": [
+        [
+          "Notion"
+        ],
+        [
+          "会议",
+          "纪要",
+          "议程",
+          "会前",
+          "meeting"
+        ]
+      ]
+    },
+    "notion-research-documentation": {
+      "boundary": "跨页面研究与会记、需求转任务不同，保留按需。",
+      "requiresGroups": [
+        [
+          "Notion"
+        ],
+        [
+          "调研",
+          "研究",
+          "文档总结",
+          "总结",
+          "research"
+        ]
+      ]
+    },
+    "notion-spec-to-implementation": {
+      "boundary": "以需求转实施任务为范围，可复用 Notion 连接和权限说明。",
+      "requiresGroups": [
+        [
+          "Notion"
+        ],
+        [
+          "需求",
+          "PRD",
+          "任务",
+          "实施",
+          "spec",
+          "implementation"
+        ]
+      ]
+    },
+    "notion-workflows": {
+      "boundary": "Notion 的共用入口。按当前交付物读取一支：知识记录、会议准备、跨页面调研、规格转任务。",
+      "requiresAny": [
+        "Notion"
+      ],
+      "terms": [
+        "Notion 知识采集 FAQ 会议议程 会前材料 调研 引用总结 PRD拆任务 规格跟踪 capture meeting research implementation"
+      ]
+    },
+    "edge-assistant": {
+      "boundary": "和 external-browser 都匹配既有 Edge，按实际授权、登录状态和工具连通性决定备用。",
+      "fallbackOnly": true,
+      "requiresAny": [
+        "Edge",
+        "已登录",
+        "浏览器"
+      ]
+    },
+    "playwright": {
+      "boundary": "只在明确的浏览器自动化或测试环境适用，避免覆盖指定已登录会话。",
+      "requiresAny": [
+        "Playwright",
+        "浏览器自动化",
+        "页面自动化",
+        "端到端测试",
+        "E2E",
+        "浏览器测试",
+        "回归测试"
+      ]
+    },
+    "spreadsheet": {
+      "boundary": "保留兼容名和本地回退。默认使用支持当前文件操作的原生表格工具。"
+    },
+    "work-handoff": {
+      "boundary": "归交接类合理。建议与验收保持分工，只在确有续接需要时调用。",
+      "requiresAny": [
+        "交接",
+        "跨会话",
+        "续接",
+        "换操作者",
+        "handoff",
+        "交接记录"
+      ]
+    },
+    "evidence-based-acceptance": {
+      "boundary": "归验收类合理。普通短操作按需要核对结果，不强制另写验收台账。"
+    },
+    "doc": {
+      "boundary": "已有官方 Documents 入口，保持兼容名和本地回退。"
+    },
+    "nature-figure": {
+      "boundary": "期刊规格明确或投稿导出时使用；优先遵循稿件目标期刊的真实要求。",
+      "requiresAny": [
+        "Nature",
+        "Nature风格",
+        "期刊绘图",
+        "投稿图",
+        "投稿插图"
+      ]
+    },
+    "office-quality-gate": {
+      "boundary": "已交付或待交付成品的渲染与验收。初稿设计和单纯传输走对应流程。",
+      "requiresGroups": [
+        [
+          "Word",
+          "DOCX",
+          "PDF",
+          "PPT",
+          "XLSX",
+          "Excel",
+          "文档",
+          "排版",
+          "表格",
+          "论文"
+        ],
+        [
+          "检查",
+          "验收",
+          "渲染",
+          "质检",
+          "核对",
+          "校验",
+          "逐页",
+          "最终",
+          "成品",
+          "修复格式"
+        ]
+      ]
+    },
+    "pdf": {
+      "boundary": "本地 Poppler/Python 的 PDF 兼容路径；当前原生 PDF 能力已覆盖同任务时直接使用。",
+      "fallbackOnly": true
+    },
+    "humanizer": {
+      "boundary": "英文已有文稿修订。按需读样例，避免给中文稿叠加第二套规则。",
+      "requiresAny": [
+        "英文",
+        "英语",
+        "English",
+        "英文稿",
+        "English prose",
+        "AI-sounding text"
+      ]
+    },
+    "humanizer-zh": {
+      "boundary": "已有中文稿的表达复核；起草商务中文用对应起草流程，专项检测按用户要求。",
+      "requiresAny": [
+        "润色",
+        "去空话",
+        "去AI味",
+        "改得自然",
+        "去掉套话",
+        "语言复核",
+        "中文改写",
+        "套话",
+        "改写",
+        "少点AI味",
+        "少一点AI味",
+        "减少AI味",
+        "去模板腔",
+        "删空话",
+        "润色语气",
+        "polish"
+      ],
+      "terms": [
+        "润色中文稿 中文文章改自然 去空话 套话 已有中文文稿",
+        "已有实验报告 去AI味 减少AI味 去模板腔 实验报告润色 保留数据和结论"
+      ]
+    },
+    "lieflat-less-ai-tone": {
+      "boundary": "写作类已修正。只适于明确的专项检测，避免与普通润色一起自动触发。",
+      "requiresAny": [
+        "Lieflat",
+        "专项检测",
+        "成稿检测",
+        "去AI味检测",
+        "检测报告",
+        "改前报告"
+      ]
+    },
+    "video": {
+      "boundary": "保留宽泛视频能力。明确生成、已有素材剪辑、转录的触发边界。",
+      "requiresAny": [
+        "生成视频",
+        "做视频",
+        "原创视频",
+        "制作视频",
+        "文生视频",
+        "图生视频",
+        "视频生成",
+        "视频制作",
+        "video generation",
+        "create video"
+      ]
+    },
+    "video-editing": {
+      "boundary": "剪辑与重组已有素材的通用流程。需要口播模板交付时直接选择 video-editor。",
+      "requiresAny": [
+        "剪视频",
+        "剪辑",
+        "已有素材",
+        "已有视频",
+        "视频编辑",
+        "实拍",
+        "剪现有",
+        "cut footage",
+        "edit video"
+      ]
+    },
+    "academic-research-suite": {
+      "boundary": "毕业论文从开题到定稿可进入论文流程。只做文献综述、科学图表、润色或论文评价时，选择当前专项。",
+      "requiresAny": [
+        "学术",
+        "科研",
+        "文献综述",
+        "学术写作",
+        "论文",
+        "实验设计",
+        "引用核验",
+        "academic research"
+      ]
+    },
+    "literature-review": {
+      "boundary": "保留独立文献综述能力。和通用搜索或论文改写分开。",
+      "requiresAny": [
+        "文献综述",
+        "系统综述",
+        "文献回顾",
+        "literature review",
+        "systematic review"
+      ],
+      "terms": [
+        "文献综述 系统综述 文献回顾 literature review systematic review"
+      ]
+    },
+    "research-paper-figures": {
+      "boundary": "处理有来源的实测数据图、学术表格及图注。按明确的期刊规格交付时考虑 nature-figure，独立科学示意图用 science-illustration-skill。",
+      "requiresGroups": [
+        [
+          "论文",
+          "科研",
+          "学术",
+          "实验",
+          "thesis",
+          "paper"
+        ],
+        [
+          "图",
+          "plot",
+          "figure",
+          "chart",
+          "表格"
+        ]
+      ]
+    },
+    "science-illustration-skill": {
+      "boundary": "处理实验流程、概念机制和图形摘要；示意图不代表实测。"
+    },
+    "tool-session-optimizer": {
+      "boundary": "建议改类至 执行治理 → 工具路线。为 API、CLI、浏览器和桌面操作选择入口，不负责定义 API。",
+      "terms": [
+        "当前浏览器 已登录浏览器 原来的Edge 操作网页 点击表单 桌面操作 浏览器登录 已有会话 browser session"
+      ],
+      "requiresAny": [
+        "浏览器",
+        "桌面",
+        "会话",
+        "登录",
+        "MCP",
+        "browser",
+        "GUI",
+        "CLI"
+      ]
+    },
+    "figma": {
+      "boundary": "旧 Figma MCP 指南，按当前官方插件或指定兼容入口择一使用。",
+      "fallbackOnly": true
+    },
+    "slides": {
+      "boundary": "建议改类至 文档媒体 → 演示，保留兼容入口。PowerPoint 兼容工作流，不归 PDF。"
+    },
+    "syhprojectskill": {
+      "requiresAny": [
+        "项目分类",
+        "项目类型",
+        "项目指纹",
+        "project classification",
+        "project fingerprint",
+        "project contract"
+      ]
+    },
+    "angular-developer": {
+      "boundary": "框架实现和调试。仅有视觉截图时走设计还原，已确认要使用该框架时再用本流程。"
+    },
+    "router": {
+      "requiresAny": [
+        "游戏引擎选型",
+        "选游戏引擎",
+        "游戏技能选择",
+        "game engine selection",
+        "game skill selection"
+      ],
+      "boundary": "只用于确实需要选择游戏引擎或游戏专项时；明确 Unity/NavMesh 等能力直接用对应 Skill。"
+    },
+    "terminal-ops": {
+      "boundary": "有跨系统的真实终端操作、CI 失败或外部写入证据时才加载；普通本地文件查看直接用 shell。",
+      "requiresAny": [
+        "跨系统终端",
+        "终端故障",
+        "terminal workflow",
+        "terminal issue",
+        "ECC terminal"
+      ]
+    },
+    "visa-doc-translate": {
+      "requiresGroups": [
+        [
+          "签证",
+          "visa"
+        ],
+        [
+          "翻译",
+          "英译",
+          "translation",
+          "translate"
+        ]
+      ],
+      "boundary": "用户要求签证材料翻译时使用；基于可用本地工具，译文不自称认证翻译。"
+    },
+    "openai-media": {
+      "requiresAny": [
+        "OpenAI Media",
+        "OpenAI 媒体",
+        "OpenAI TTS",
+        "OpenAI 转写",
+        "Sora"
+      ],
+      "boundary": "仅给指定 OpenAI 媒体方式分流，按视频、配音或转写选择一支。"
+    },
+    "figma-workflows": {
+      "requiresAny": [
+        "Figma"
+      ],
+      "boundary": "本地 Figma 流程图和兼容入口。当前插件已覆盖时直接用对应插件 Skill。",
+      "fallbackOnly": true
+    },
+    "ffuf-web-fuzzing": {
+      "boundary": "兼容或专用入口，从明确的工具或方法请求进入；权限和适用范围按当前任务核对。"
+    },
+    "firebase-apk-scanner": {
+      "boundary": "兼容或专用入口，从明确的工具或方法请求进入；权限和适用范围按当前任务核对。"
+    },
+    "security-bounty-hunter": {
+      "boundary": "兼容或专用入口，从明确的工具或方法请求进入；权限和适用范围按当前任务核对。"
+    },
+    "ecc-tools-cost-audit": {
+      "boundary": "兼容或专用入口，从明确的工具或方法请求进入；权限和适用范围按当前任务核对。"
+    },
+    "iterative-retrieval": {
+      "requiresAny": [
+        "多代理检索",
+        "代理上下文",
+        "subagent context",
+        "iterative retrieval"
+      ]
+    },
+    "ralphinho-rfc-pipeline": {
+      "requiresAny": [
+        "RFC 编排",
+        "代理 DAG",
+        "合并队列",
+        "agent dag",
+        "merge queue",
+        "RFC pipeline"
+      ]
+    },
+    "google-workspace-ops": {
+      "requiresAny": [
+        "Google Workspace",
+        "Google Drive",
+        "Google Docs",
+        "Google Sheets",
+        "Google Slides"
+      ]
+    },
+    "jira-integration": {
+      "requiresAny": [
+        "Jira"
+      ]
+    },
+    "messages-ops": {
+      "requiresAny": [
+        "短信",
+        "私信",
+        "即时消息",
+        "DM",
+        "SMS"
+      ]
+    },
+    "connections-optimizer": {
+      "requiresAny": [
+        "LinkedIn",
+        "Twitter",
+        "X 社交",
+        "人脉",
+        "联络网",
+        "社交关系"
+      ]
+    },
+    "product-description-generator": {
+      "requiresAny": [
+        "电商商品",
+        "商品详情",
+        "商品描述",
+        "listing",
+        "FABE"
+      ]
+    },
+    "lead-intelligence": {
+      "requiresAny": [
+        "销售线索",
+        "潜客",
+        "线索打分",
+        "lead qualification",
+        "lead intelligence",
+        "sales prospection"
+      ]
+    },
+    "ito-basket-compare": {
+      "requiresAny": [
+        "Itô",
+        "Ito",
+        "预测市场组合",
+        "prediction market basket"
+      ]
+    },
+    "ito-market-intelligence": {
+      "requiresAny": [
+        "Itô",
+        "Ito",
+        "预测市场",
+        "prediction market"
+      ]
+    },
+    "ito-trade-planner": {
+      "requiresAny": [
+        "Itô",
+        "Ito",
+        "预测市场规划",
+        "prediction market planning"
+      ]
+    },
+    "linear": {
+      "requiresAny": [
+        "Linear"
+      ]
+    },
+    "unified-notifications-ops": {
+      "requiresAny": [
+        "通知去重",
+        "通知整合",
+        "通知路由",
+        "notification routing",
+        "inbox consolidation"
+      ]
+    },
+    "ito-data-atlas-agent": {
+      "requiresAny": [
+        "Itô",
+        "Ito",
+        "Data Atlas"
+      ]
+    },
+    "chatgpt-apps": {
+      "requiresAny": [
+        "ChatGPT Apps",
+        "Apps SDK",
+        "ChatGPT widget"
+      ]
+    },
+    "aspnet-core": {
+      "requiresAny": [
+        "ASP.NET",
+        "ASP.NET Core",
+        "Blazor",
+        "Razor Pages",
+        "Minimal API",
+        "SignalR"
+      ]
+    },
+    "laravel-plugin-discovery": {
+      "requiresAny": [
+        "Laravel 插件",
+        "Laravel 扩展包",
+        "Laravel package",
+        "LaraPlugins"
+      ]
+    },
+    "winui-app": {
+      "requiresAny": [
+        "WinUI",
+        "Windows App SDK"
+      ]
+    },
+    "cloudflare-deploy": {
+      "requiresAny": [
+        "Cloudflare",
+        "Workers",
+        "Cloudflare Pages"
+      ]
+    },
+    "netlify-deploy": {
+      "requiresAny": [
+        "Netlify"
+      ]
+    },
+    "vercel-deploy": {
+      "requiresAny": [
+        "Vercel"
+      ]
+    },
+    "netmiko-ssh-automation": {
+      "requiresAny": [
+        "Netmiko",
+        "网络设备批量SSH",
+        "network device SSH"
+      ]
+    },
+    "sentry": {
+      "requiresAny": [
+        "Sentry"
+      ]
+    },
+    "generate-project-plan": {
+      "requiresAny": [
+        "FigJam"
+      ]
+    },
+    "project-flow-ops": {
+      "requiresAny": [
+        "GitHub 和 Linear",
+        "GitHub 与 Linear",
+        "跨平台工单",
+        "GitHub and Linear"
+      ]
+    },
+    "ghidra-headless": {
+      "requiresAny": [
+        "Ghidra",
+        "二进制结构审计",
+        "binary analysis"
+      ]
+    },
+    "scv-scan": {
+      "requiresAny": [
+        "Solidity 安全审计",
+        "代码防御审查",
+        "Solidity audit",
+        "SCV Scan"
+      ]
+    },
+    "codeql": {
+      "requiresAny": [
+        "CodeQL"
+      ]
+    },
+    "semgrep": {
+      "requiresAny": [
+        "Semgrep"
+      ]
+    },
+    "open-design": {
+      "requiresAny": [
+        "Open Design"
+      ]
+    },
+    "nutrient-document-processing": {
+      "requiresAny": [
+        "Nutrient",
+        "DWS API"
+      ]
+    },
+    "darktable-editor": {
+      "requiresAny": [
+        "Darktable",
+        "dt-edit-mcp"
+      ]
+    },
+    "drama": {
+      "requiresAny": [
+        "Pika",
+        "AI melodrama",
+        "连续漫剧"
+      ]
+    },
+    "caveman": {
+      "requiresAny": [
+        "caveman",
+        "文言速答",
+        "超简模式"
+      ]
+    },
+    "sora": {
+      "requiresAny": [
+        "Sora"
+      ]
+    },
+    "exa-search": {
+      "requiresAny": [
+        "Exa"
+      ]
+    },
+    "karpathy-llm-wiki": {
+      "requiresAny": [
+        "LLM wiki",
+        "Karpathy",
+        "知识库工作流"
+      ]
+    },
+    "render-deploy": {
+      "requiresAny": [
+        "Render",
+        "render.yaml",
+        "Render Blueprint"
+      ]
+    },
+    "motion-ui": {
+      "requiresGroups": [
+        [
+          "Motion",
+          "Framer Motion",
+          "React",
+          "Next.js"
+        ],
+        [
+          "动效",
+          "动画",
+          "transition",
+          "animation",
+          "motion"
+        ]
+      ]
+    },
+    "agent-architecture-audit": {
+      "boundary": "系统性多层代理审计。一次运行故障先走 agent-introspection-debugging，不重复采集。"
+    },
+    "agent-introspection-debugging": {
+      "boundary": "单次实际代理故障的捕捉、诊断和恢复。跨层设计问题才转 agent-architecture-audit。"
+    },
+    "design-ui-ux-game": {
+      "boundary": "玩家反馈、HUD、菜单和流程的设计，已定设计的界面实装用 game-ui-ux。"
+    },
+    "game-ui-ux": {
+      "boundary": "已选引擎中的 HUD、手柄焦点和响应式实装，开放设计选择用 design-ui-ux-game。"
+    },
+    "audit-design-system": {
+      "boundary": "Figma 设计系统审计。链接现有组件或修已知问题可直接走对应专章。"
+    },
+    "security-review": {
+      "boundary": "以防御安全审查为范围。按实际语言选择专章，威胁建模和差异审查各自保留。"
+    },
+    "experiment-report-writing": {
+      "requiresGroups": [
+        [
+          "实验报告",
+          "课程实训报告",
+          "实训报告",
+          "实验课报告",
+          "lab report",
+          "laboratory report"
+        ],
+        [
+          "写一个",
+          "写一份",
+          "写个",
+          "写一篇",
+          "帮我写",
+          "给我写",
+          "写实验报告",
+          "撰写",
+          "起草",
+          "整理成",
+          "做一份",
+          "做一个",
+          "生成",
+          "draft",
+          "write"
+        ]
+      ],
+      "terms": [
+        "实验报告 课程实验 实训报告 实验结果 实验步骤 实验数据 Word DOCX 实验分析 实验结论 lab report lab writeup"
+      ],
+      "boundary": "起草或整理真实实验报告。已有中文稿只润色用 humanizer-zh；Word 文件交付由当前 Documents 处理。"
+    },
+    "software-development-workflow": {
+      "requiresGroups": [
+        [
+          "软件",
+          "应用",
+          "小程序",
+          "管理系统",
+          "进销存",
+          "网站",
+          "Web 应用",
+          "App",
+          "软件开发全流程",
+          "软件研发全流程"
+        ],
+        [
+          "软件开发全流程",
+          "软件研发全流程",
+          "从需求到上线",
+          "从需求到验收",
+          "从产品设计到验收",
+          "从产品设计到上线",
+          "开发六步",
+          "六阶段交接"
+        ]
+      ],
+      "terms": [
+        "软件开发全流程 阶段交接 需求到验收 需求到上线 产品UI前后端运维测试"
+      ],
+      "boundary": "跨阶段软件开发与交接。已确认的单阶段问题直接使用产品、设计、工程或测试专项。"
+    },
+    "product-capability": {
+      "terms": [
+        "生命周期 状态流转 业务规则 工程实现约束"
+      ],
+      "boundary": "已有需求，需要明确业务规则、接口约束和可验收的状态变化时选此项。设计测试用例或覆盖方案时选测试专项。"
+    }
+  },
+  "familyLabels": {
+    "resume-career": "简历与求职",
+    "prose-writing": "正文写作与润色",
+    "notion-workflows": "Notion 工作流",
+    "desktop-testing": "Windows 桌面应用测试",
+    "desktop-app-development": "桌面应用开发",
+    "tool-routing": "工具与会话选择",
+    "context-retrieval": "按需上下文检索",
+    "project-planning": "项目计划",
+    "workplace-connectors": "工作协作连接",
+    "blockchain-computation": "链上计算",
+    "energy-procurement": "能源采购",
+    "prediction-markets": "预测市场研究与规划",
+    "observability": "可观测性",
+    "scientific-figures": "学术图表",
+    "static-analysis": "静态分析与报告",
+    "security-review-methods": "安全审查方法",
+    "binary-cryptography-review": "二进制与密码实现审查",
+    "software-supply-chain": "软件供应链",
+    "security-references": "安全工具与历史参考",
+    "blockchain-security": "链上系统安全",
+    "security-config": "安全配置",
+    "media-inspection": "媒体状态与素材检查",
+    "cli-engineering": "CLI 设计与实现",
+    "platform-api": "平台 API 集成",
+    "web-frameworks": "Web 框架",
+    "web-motion": "Web 界面动效",
+    "brand-identity": "品牌标识",
+    "visual-design-reference": "视觉与交互参考",
+    "mobile-app-security": "移动应用安全",
+    "project-documentation": "项目文档交付",
+    "web-security-review": "Web 安全审查",
+    "web-3d-modeling": "Web 三维建模",
+    "interaction-documentation": "交互记录与分镜",
+    "bioinformatics-retrieval": "生物信息数据检索",
+    "ip-records": "知识产权记录检索",
+    "coursework-writing": "实验报告与课程写作",
+    "market-research": "市场与竞品研究",
+    "professional-network": "人脉分析与引荐",
+    "spreadsheets": "电子表格",
+    "office-quality": "办公文件验收与无障碍",
+    "unity-engineering": "Unity 工程"
+  },
+  "promptHints": [
+    {
+      "skill": "impeccable",
+      "groups": [
+        [
+          "小程序",
+          "界面",
+          "页面",
+          "UI"
+        ],
+        [
+          "对齐",
+          "统一字号",
+          "调整间距",
+          "优化排版",
+          "改留白",
+          "视觉精修",
+          "界面精修"
+        ],
+        [
+          "文字",
+          "图标",
+          "字号",
+          "间距",
+          "留白",
+          "排版",
+          "颜色",
+          "边距"
+        ]
+      ],
+      "exclude": [
+        "按照截图",
+        "截图还原",
+        "新增",
+        "重新设计",
+        "整套改版"
+      ]
+    },
+    {
+      "skill": "ui-image-parity",
+      "groups": [
+        [
+          "截图还原",
+          "按照截图",
+          "根据截图",
+          "对照截图",
+          "screenshot parity"
+        ],
+        [
+          "还原",
+          "实现",
+          "重做",
+          "改成",
+          "对齐",
+          "重建",
+          "replicate",
+          "match"
+        ]
+      ],
+      "exclude": [
+        "只比较",
+        "仅比较",
+        "识别截图",
+        "上传截图"
+      ]
+    },
+    {
+      "skill": "springboot-engineering",
+      "groups": [
+        [
+          "Spring Boot",
+          "SpringBoot"
+        ],
+        [
+          "修复",
+          "修正",
+          "排查",
+          "解决",
+          "定位",
+          "改接口",
+          "实现",
+          "fix",
+          "debug",
+          "implement"
+        ],
+        [
+          "重复请求",
+          "重复提交",
+          "重复创建",
+          "重复扣款",
+          "幂等",
+          "事务",
+          "controller",
+          "接口",
+          "鉴权",
+          "idempotency",
+          "duplicate",
+          "transaction"
+        ]
+      ]
+    },
+    {
+      "skill": "fastapi-patterns",
+      "groups": [
+        [
+          "FastAPI"
+        ],
+        [
+          "修复",
+          "排查",
+          "解决",
+          "定位",
+          "改接口",
+          "实现",
+          "fix",
+          "debug",
+          "implement"
+        ],
+        [
+          "接口",
+          "路由",
+          "Pydantic",
+          "鉴权",
+          "请求",
+          "endpoint",
+          "auth",
+          "response",
+          "dependency"
+        ]
+      ]
+    },
+    {
+      "skill": "wechat-miniprogram-engineering",
+      "groups": [
+        [
+          "小程序",
+          "微信开发者工具",
+          "uni-app"
+        ],
+        [
+          "修复",
+          "排查",
+          "解决",
+          "定位",
+          "debug",
+          "fix"
+        ],
+        [
+          "白屏",
+          "登录失败",
+          "页面打不开",
+          "跳转失败",
+          "真机",
+          "登录回调",
+          "tabBar",
+          "wx.navigateTo",
+          "wx.switchTab"
+        ]
+      ]
+    },
+    {
+      "skill": "deployment-patterns",
+      "groups": [
+        [
+          "部署",
+          "发布",
+          "上线",
+          "回滚",
+          "恢复部署",
+          "deploy",
+          "roll back"
+        ],
+        [
+          "单机",
+          "服务器",
+          "京东云",
+          "腾讯云",
+          "阿里云",
+          "nginx",
+          "systemd",
+          "vps"
+        ]
+      ],
+      "exclude": [
+        "Render",
+        "Netlify",
+        "Vercel",
+        "Cloudflare",
+        "只讨论",
+        "方案比较"
+      ]
+    },
+    {
+      "skill": "esp32-device-ops",
+      "groups": [
+        [
+          "ESP32",
+          "ESP32-S3"
+        ],
+        [
+          "刷固件",
+          "刷机",
+          "备份固件",
+          "烧录",
+          "读取串口",
+          "排查串口",
+          "核对串口",
+          "flash firmware",
+          "firmware backup"
+        ]
+      ]
+    },
+    {
+      "skill": "davinci-resolve-color",
+      "groups": [
+        [
+          "达芬奇",
+          "DaVinci Resolve",
+          "DaVinci"
+        ],
+        [
+          "给",
+          "帮我",
+          "这段",
+          "调",
+          "修",
+          "grade",
+          "adjust"
+        ],
+        [
+          "调色",
+          "肤色",
+          "色偏",
+          "色彩匹配",
+          "color grade",
+          "shot matching"
+        ]
+      ]
+    },
+    {
+      "skill": "video-editor",
+      "groups": [
+        [
+          "口播",
+          "talking head"
+        ],
+        [
+          "加字幕",
+          "烧字幕",
+          "做片头",
+          "合成",
+          "剪辑",
+          "加动效",
+          "加B-roll",
+          "add subtitles",
+          "add captions",
+          "cut",
+          "overlay"
+        ]
+      ],
+      "exclude": [
+        "达芬奇调色",
+        "只上传",
+        "只转存"
+      ]
+    },
+    {
+      "skill": "office-quality-gate",
+      "groups": [
+        [
+          "DOCX",
+          "PPTX",
+          "XLSX",
+          "Word",
+          "PowerPoint",
+          "Excel",
+          "申请表",
+          "演示稿"
+        ],
+        [
+          "逐页检查",
+          "逐页验收",
+          "打印检查",
+          "成品质检",
+          "交付前核对",
+          "放映检查",
+          "检查打印",
+          "验收版式"
+        ]
+      ],
+      "exclude": [
+        "修改",
+        "重排",
+        "填到",
+        "帮我填",
+        "只上传",
+        "原样上传"
+      ]
+    },
+    {
+      "skill": "product-discovery",
+      "route": {
+        "name": "software-product-definition",
+        "sequence": 20
+      },
+      "groups": [
+        [
+          "设计一个",
+          "设计一款",
+          "设计一套",
+          "设计个",
+          "规划一个",
+          "规划一款",
+          "从零设计",
+          "想做一个",
+          "想做一款",
+          "做一个",
+          "做一款",
+          "从零做",
+          "design a new",
+          "design an app"
+        ],
+        [
+          "软件",
+          "数字产品",
+          "应用",
+          "管理系统",
+          "管理平台",
+          "进销存",
+          "App",
+          "SaaS",
+          "小程序",
+          "web application"
+        ]
+      ],
+      "exclude": [
+        "skill",
+        "skills",
+        "技能",
+        "推荐",
+        "介绍",
+        "解释",
+        "科普",
+        "举例",
+        "什么是",
+        "是什么",
+        "想了解",
+        "教程",
+        "首页",
+        "落地页",
+        "登录页",
+        "页面",
+        "界面",
+        "配色",
+        "图标",
+        "对齐",
+        "组件",
+        "现有",
+        "已有",
+        "按截图",
+        "按照截图",
+        "照着图",
+        "只实现",
+        "按需求实现",
+        "技术架构",
+        "游戏",
+        "小游戏"
+      ]
+    },
+    {
+      "skill": "interaction-design",
+      "route": {
+        "name": "product-flow-design",
+        "sequence": 25
+      },
+      "groups": [
+        [
+          "交互设计",
+          "互动反馈",
+          "交互反馈",
+          "用户流程",
+          "操作流程",
+          "界面",
+          "页面",
+          "软件",
+          "系统",
+          "后台",
+          "入库",
+          "App",
+          "小程序",
+          "表单",
+          "产品",
+          "应用"
+        ],
+        [
+          "交互设计",
+          "互动反馈",
+          "交互反馈",
+          "操作太绕",
+          "操作繁琐",
+          "太难用",
+          "点很多下",
+          "点太多次",
+          "操作步骤太多",
+          "改用户流程",
+          "优化流程",
+          "优化用户流程",
+          "简化流程",
+          "简化操作",
+          "找不到入口",
+          "表单难用",
+          "失败后怎么恢复"
+        ]
+      ],
+      "exclude": [
+        "skill",
+        "skills",
+        "技能",
+        "推荐",
+        "介绍",
+        "解释",
+        "科普",
+        "举例",
+        "什么是",
+        "是什么",
+        "想了解",
+        "教程",
+        "只改样式",
+        "只调样式",
+        "只改视觉",
+        "只改外观",
+        "不改流程",
+        "按照截图",
+        "截图还原",
+        "聊天互动",
+        "社媒",
+        "社交媒体",
+        "营销活动"
+      ]
+    }
+  ]
+}

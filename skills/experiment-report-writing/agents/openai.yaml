@@ -1,0 +1,4 @@
+interface:
+  display_name: "实验报告写作"
+  short_description: "整理真实实验记录、起草课程报告并按需交付可编辑 Word"
+  default_prompt: "用 $experiment-report-writing 从我提供的实验记录起草一份 Word 实验报告。"

@@ -1,0 +1,17 @@
+.DS_Store
+Thumbs.db
+*.log
+.env
+*.pem
+*.key
+coverage/
+node_modules/
+skill-library/catalog.json
+skill-library/dashboard/
+skill-library/migration-manifest.json
+.test-home/
+.test-mac-home/
+.test-bash-home/
+.test-*/
+__pycache__/
+*.pyc

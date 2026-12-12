@@ -1,0 +1,4556 @@
+{
+  "schemaVersion": 3,
+  "projectTypes": [
+    {
+      "name": "coursework",
+      "aliases": [
+        "作业",
+        "课程",
+        "课程项目",
+        "实验报告",
+        "论文作业",
+        "assignment",
+        "coursework",
+        "rubric"
+      ]
+    },
+    {
+      "name": "commercial-small",
+      "aliases": [
+        "商用",
+        "客户",
+        "小项目",
+        "网站",
+        "小程序",
+        "管理后台",
+        "交付",
+        "commercial",
+        "customer-facing"
+      ]
+    },
+    {
+      "name": "special-large",
+      "aliases": [
+        "大项目",
+        "多服务",
+        "跨端",
+        "硬件",
+        "设备",
+        "生产系统",
+        "遗留系统",
+        "机器学习",
+        "special-large",
+        "multi-service",
+        "production-critical"
+      ]
+    }
+  ],
+  "phases": [
+    {
+      "name": "inspect",
+      "aliases": [
+        "看看",
+        "检查",
+        "审计",
+        "诊断",
+        "分析",
+        "复盘",
+        "盘点",
+        "review",
+        "audit",
+        "diagnose",
+        "inspect"
+      ]
+    },
+    {
+      "name": "design",
+      "aliases": [
+        "设计",
+        "规划",
+        "方案",
+        "架构",
+        "拆分",
+        "plan",
+        "design",
+        "architecture"
+      ]
+    },
+    {
+      "name": "implement",
+      "aliases": [
+        "实现",
+        "开发",
+        "修改",
+        "修复",
+        "重做",
+        "写一个",
+        "合并",
+        "build",
+        "implement",
+        "fix",
+        "merge",
+        "refactor"
+      ]
+    },
+    {
+      "name": "verify",
+      "aliases": [
+        "测试",
+        "验证",
+        "验收",
+        "是否好用",
+        "证明",
+        "对比",
+        "test",
+        "verify",
+        "acceptance",
+        "validate"
+      ]
+    },
+    {
+      "name": "release",
+      "aliases": [
+        "上传",
+        "部署",
+        "发布",
+        "上线",
+        "端口",
+        "安全组",
+        "生产环境",
+        "deploy",
+        "release",
+        "publish",
+        "production"
+      ]
+    },
+    {
+      "name": "operate",
+      "aliases": [
+        "打开",
+        "点击",
+        "登录",
+        "控制",
+        "操作",
+        "浏览器",
+        "控制台",
+        "open",
+        "click",
+        "operate",
+        "browser",
+        "console"
+      ]
+    },
+    {
+      "name": "handoff",
+      "aliases": [
+        "交接",
+        "交给下一个",
+        "续做",
+        "当前现状",
+        "handoff",
+        "resume",
+        "continuity"
+      ]
+    }
+  ],
+  "domains": [
+    {
+      "name": "computing-digital",
+      "aliases": [
+        "计算机",
+        "软件",
+        "程序",
+        "代码",
+        "网站",
+        "前端",
+        "后端",
+        "界面",
+        "服务端",
+        "接口",
+        "数据库",
+        "服务器",
+        "部署",
+        "云",
+        "浏览器",
+        "小程序",
+        "人工智能",
+        "网络安全",
+        "computer",
+        "software",
+        "code",
+        "frontend",
+        "backend",
+        "ui",
+        "vue",
+        "react",
+        "fastapi",
+        "api",
+        "database",
+        "server",
+        "deploy",
+        "cloud",
+        "browser",
+        "ai"
+      ]
+    },
+    {
+      "name": "engineering-hardware",
+      "aliases": [
+        "工程",
+        "硬件",
+        "设备",
+        "嵌入式",
+        "固件",
+        "cad",
+        "engineering",
+        "hardware",
+        "device",
+        "embedded",
+        "firmware"
+      ]
+    },
+    {
+      "name": "documents-media",
+      "aliases": [
+        "文档",
+        "办公",
+        "图片",
+        "视频",
+        "音频",
+        "演示文稿",
+        "document",
+        "office",
+        "image",
+        "video",
+        "audio",
+        "slides"
+      ]
+    },
+    {
+      "name": "research-education",
+      "aliases": [
+        "科研",
+        "教育",
+        "论文",
+        "文献",
+        "实验",
+        "research",
+        "education",
+        "paper",
+        "literature"
+      ]
+    },
+    {
+      "name": "business-operations",
+      "aliases": [
+        "商业",
+        "业务",
+        "运营",
+        "市场",
+        "销售",
+        "财务",
+        "物流",
+        "business",
+        "operations",
+        "marketing",
+        "sales",
+        "finance",
+        "logistics"
+      ]
+    }
+  ],
+  "controlDomains": [
+    {
+      "name": "execution-governance",
+      "aliases": [
+        "路由",
+        "项目拆分",
+        "交接",
+        "上下文管理",
+        "验收门禁",
+        "skill routing",
+        "handoff",
+        "acceptance gate"
+      ]
+    }
+  ],
+  "disciplines": [
+    {
+      "name": "project-flow",
+      "aliases": [
+        "项目",
+        "仓库",
+        "git",
+        "github",
+        "交接",
+        "拆任务",
+        "工作流",
+        "skill",
+        "上下文",
+        "project",
+        "repository",
+        "handoff"
+      ]
+    },
+    {
+      "name": "code-engineering",
+      "aliases": [
+        "代码",
+        "编程",
+        "算法",
+        "重构",
+        "python",
+        "java",
+        "node",
+        "cli",
+        "code",
+        "refactor",
+        "algorithm"
+      ]
+    },
+    {
+      "name": "frontend-ui",
+      "aliases": [
+        "前端",
+        "界面",
+        "页面",
+        "截图",
+        "还原",
+        "vue",
+        "react",
+        "css",
+        "figma",
+        "ui",
+        "ux",
+        "frontend"
+      ]
+    },
+    {
+      "name": "backend-api",
+      "aliases": [
+        "后端",
+        "接口",
+        "服务端",
+        "fastapi",
+        "django",
+        "spring",
+        "api",
+        "backend"
+      ]
+    },
+    {
+      "name": "data-database",
+      "aliases": [
+        "数据库",
+        "数据",
+        "迁移",
+        "sqlite",
+        "mysql",
+        "postgres",
+        "sql",
+        "excel",
+        "database",
+        "migration"
+      ]
+    },
+    {
+      "name": "devops-runtime",
+      "aliases": [
+        "服务器",
+        "部署",
+        "上线",
+        "nginx",
+        "docker",
+        "ssh",
+        "systemd",
+        "安全组",
+        "端口",
+        "server",
+        "deploy",
+        "runtime"
+      ]
+    },
+    {
+      "name": "browser-desktop",
+      "aliases": [
+        "浏览器",
+        "edge",
+        "chrome",
+        "已登录",
+        "网页操作",
+        "桌面",
+        "browser",
+        "playwright"
+      ]
+    },
+    {
+      "name": "documents-media",
+      "aliases": [
+        "word",
+        "docx",
+        "pdf",
+        "ppt",
+        "文档",
+        "论文格式",
+        "逐页",
+        "图片",
+        "视频",
+        "音频"
+      ]
+    },
+    {
+      "name": "research-knowledge",
+      "aliases": [
+        "科研",
+        "论文",
+        "文献",
+        "引用",
+        "综述",
+        "实验",
+        "research",
+        "paper",
+        "citation",
+        "literature"
+      ]
+    },
+    {
+      "name": "ai-ml",
+      "aliases": [
+        "大模型",
+        "智能体",
+        "agent",
+        "mcp",
+        "prompt",
+        "提示词",
+        "模型",
+        "训练",
+        "llm",
+        "ml"
+      ]
+    },
+    {
+      "name": "hardware-iot",
+      "aliases": [
+        "硬件",
+        "设备",
+        "esp32",
+        "串口",
+        "刷机",
+        "固件",
+        "摄像头",
+        "cad",
+        "iot",
+        "firmware",
+        "serial"
+      ]
+    },
+    {
+      "name": "mobile-interactive",
+      "aliases": [
+        "微信小程序",
+        "小程序",
+        "android",
+        "ios",
+        "flutter",
+        "unity",
+        "tabbar",
+        "mobile"
+      ]
+    },
+    {
+      "name": "security-quality",
+      "aliases": [
+        "测试",
+        "验收",
+        "证据",
+        "安全",
+        "漏洞",
+        "质量",
+        "qa",
+        "security",
+        "acceptance"
+      ]
+    },
+    {
+      "name": "business-ops",
+      "aliases": [
+        "库存",
+        "电商",
+        "客户",
+        "市场",
+        "销售",
+        "内容运营",
+        "财务",
+        "物流",
+        "inventory",
+        "commerce",
+        "marketing"
+      ]
+    }
+  ],
+  "families": [
+    {
+      "name": "implementation-parity",
+      "discipline": "frontend-ui",
+      "aliases": [
+        "截图还原",
+        "像素级",
+        "视觉一致",
+        "视觉对比",
+        "ui还原",
+        "screenshot parity",
+        "pixel perfect"
+      ]
+    },
+    {
+      "name": "authenticated-session",
+      "discipline": "browser-desktop",
+      "aliases": [
+        "已有edge",
+        "已登录edge",
+        "当前浏览器",
+        "登录状态",
+        "复用登录",
+        "existing edge",
+        "authenticated browser"
+      ]
+    },
+    {
+      "name": "wechat-miniprogram",
+      "discipline": "mobile-interactive",
+      "aliases": [
+        "微信小程序",
+        "小程序",
+        "app.json",
+        "tabbar",
+        "wx.navigateTo",
+        "wx.switchTab",
+        "开发者工具",
+        "体验版"
+      ]
+    },
+    {
+      "name": "embedded-device",
+      "discipline": "hardware-iot",
+      "aliases": [
+        "esp32",
+        "esp32-s3",
+        "串口",
+        "com口",
+        "刷机",
+        "固件",
+        "esptool",
+        "flash",
+        "serial"
+      ]
+    },
+    {
+      "name": "deployment-runtime",
+      "discipline": "devops-runtime",
+      "aliases": [
+        "部署",
+        "上线",
+        "生产环境",
+        "nginx",
+        "docker",
+        "systemd",
+        "服务器",
+        "安全组",
+        "443"
+      ]
+    },
+    {
+      "name": "documents-pdf",
+      "discipline": "documents-media",
+      "aliases": [
+        "word",
+        "docx",
+        "pdf",
+        "逐页",
+        "排版",
+        "文档"
+      ]
+    },
+    {
+      "name": "framework-services",
+      "discipline": "backend-api",
+      "aliases": [
+        "fastapi",
+        "django",
+        "springboot",
+        "nestjs",
+        "laravel"
+      ]
+    },
+    {
+      "name": "database-schema",
+      "discipline": "data-database",
+      "aliases": [
+        "数据库迁移",
+        "表结构",
+        "sqlite",
+        "mysql",
+        "postgres",
+        "schema",
+        "migration"
+      ]
+    },
+    {
+      "name": "scholarly-research",
+      "discipline": "research-knowledge",
+      "aliases": [
+        "学术",
+        "文献综述",
+        "论文",
+        "引用核验",
+        "paper",
+        "citation"
+      ]
+    },
+    {
+      "name": "agent-systems",
+      "discipline": "ai-ml",
+      "aliases": [
+        "agent",
+        "智能体",
+        "上下文管理",
+        "工具路由",
+        "skill路由",
+        "agent harness"
+      ]
+    },
+    {
+      "name": "quality-testing",
+      "discipline": "security-quality",
+      "aliases": [
+        "验收",
+        "测试通过",
+        "已修复",
+        "证据等级",
+        "runtime validated"
+      ]
+    },
+    {
+      "name": "repo-execution",
+      "discipline": "project-flow",
+      "aliases": [
+        "git",
+        "github",
+        "分支",
+        "提交",
+        "合并",
+        "pull request"
+      ]
+    },
+    {
+      "name": "continuity-memory",
+      "discipline": "project-flow",
+      "aliases": [
+        "交接",
+        "续做",
+        "当前现状",
+        "下一个人",
+        "handoff"
+      ]
+    },
+    {
+      "name": "code-understanding",
+      "discipline": "code-engineering",
+      "aliases": [
+        "读源码",
+        "源码讲解",
+        "代码走读",
+        "理解陌生代码",
+        "source code walkthrough",
+        "code learning"
+      ]
+    },
+    {
+      "name": "code-maintainability",
+      "discipline": "code-engineering",
+      "aliases": [
+        "代码审查",
+        "可维护性",
+        "代码混乱",
+        "code review"
+      ]
+    },
+    {
+      "name": "performance-measurement",
+      "discipline": "code-engineering",
+      "aliases": [
+        "应用性能",
+        "前后端效率",
+        "性能瓶颈",
+        "benchmark"
+      ]
+    }
+  ],
+  "routes": [
+    {
+      "name": "existing-edge-session",
+      "aliases": [
+        "已有edge",
+        "已登录edge",
+        "已经登录的 edge",
+        "登录的 edge",
+        "edge有在线网页",
+        "当前浏览器",
+        "复用登录",
+        "登录的github",
+        "登录的腾讯云"
+      ],
+      "kind": "access",
+      "ownerSkills": [
+        "tool-session-optimizer"
+      ],
+      "supportingSkills": [
+        {
+          "name": "external-browser"
+        }
+      ]
+    },
+    {
+      "name": "wechat-miniprogram",
+      "aliases": [
+        "微信小程序",
+        "小程序",
+        "tabbar",
+        "wx.navigateto",
+        "wx.switchtab",
+        "开发者工具",
+        "体验版"
+      ],
+      "kind": "capability",
+      "ownerSkills": [
+        "wechat-miniprogram-engineering"
+      ],
+      "supportingSkills": []
+    },
+    {
+      "name": "esp32-device",
+      "aliases": [
+        "esp32",
+        "esp32-s3",
+        "esptool",
+        "com口",
+        "串口",
+        "刷机",
+        "固件"
+      ],
+      "kind": "capability",
+      "ownerSkills": [
+        "esp32-device-ops"
+      ],
+      "supportingSkills": []
+    },
+    {
+      "name": "ui-screenshot-parity",
+      "aliases": [
+        "截图还原",
+        "按照截图",
+        "跟截图一样",
+        "视觉一致",
+        "像素级",
+        "ui还原",
+        "screenshot parity"
+      ],
+      "kind": "capability",
+      "ownerSkills": [
+        "ui-image-parity"
+      ],
+      "supportingSkills": [
+        {
+          "name": "ui-to-vue",
+          "whenAliases": [
+            "vue",
+            "vue3"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "server-release",
+      "aliases": [
+        "服务器部署",
+        "部署到服务器",
+        "部署",
+        "腾讯云服务器",
+        "生产环境",
+        "nginx",
+        "systemd",
+        "docker",
+        "上线",
+        "开放端口",
+        "端口开放",
+        "安全组"
+      ],
+      "kind": "capability",
+      "sequence": 80,
+      "ownerSkills": [
+        "deployment-patterns"
+      ],
+      "supportingSkills": [
+        {
+          "name": "production-audit",
+          "whenPhases": [
+            "inspect",
+            "verify",
+            "release"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "fastapi-service-work",
+      "aliases": [
+        "fastapi"
+      ],
+      "kind": "capability",
+      "sequence": 20,
+      "ownerSkills": [
+        "fastapi-patterns"
+      ],
+      "supportingSkills": []
+    },
+    {
+      "name": "large-project-control",
+      "aliases": [
+        "大项目",
+        "拆任务",
+        "拆成小项目",
+        "给agent",
+        "多服务",
+        "跨团队"
+      ],
+      "kind": "control",
+      "ownerSkills": [
+        "large-project-ops"
+      ],
+      "supportingSkills": []
+    },
+    {
+      "name": "github-operations",
+      "aliases": [
+        "github",
+        "github仓库",
+        "仓库分支",
+        "pull request",
+        "合并到 master",
+        "合并到 main"
+      ],
+      "kind": "capability",
+      "ownerSkills": [
+        "github-ops"
+      ],
+      "supportingSkills": []
+    },
+    {
+      "name": "word-document-qa",
+      "aliases": [
+        "论文格式核对",
+        "文档质检",
+        "成品文档验收",
+        "word文档验收",
+        "docx验收"
+      ],
+      "kind": "capability",
+      "ownerSkills": [
+        "office-quality-gate"
+      ],
+      "supportingSkills": [],
+      "aliasGroups": [
+        [
+          "Word",
+          "DOCX",
+          "PPT",
+          "PPTX",
+          "XLSX",
+          "Excel",
+          "PDF",
+          "文档",
+          "排版",
+          "表格",
+          "论文"
+        ],
+        [
+          "检查",
+          "验收",
+          "渲染",
+          "质检",
+          "核对",
+          "校验",
+          "逐页",
+          "修复格式"
+        ]
+      ]
+    },
+    {
+      "name": "graduation-thesis-writing",
+      "kind": "capability",
+      "ownerSkills": [
+        "academic-research-suite"
+      ],
+      "supportingSkills": [],
+      "sequence": 35,
+      "preferForSearch": true,
+      "aliases": [
+        "毕业论文全流程",
+        "毕业论文写作流程",
+        "毕业论文工作流"
+      ],
+      "aliasGroups": [
+        [
+          "毕业论文",
+          "本科论文",
+          "学位论文",
+          "毕业设计论文"
+        ],
+        [
+          "从开题到定稿",
+          "从开题到终稿",
+          "开题到答辩",
+          "整篇",
+          "完整流程",
+          "写我的",
+          "写一篇",
+          "写成",
+          "写毕业论文",
+          "撰写",
+          "拟提纲",
+          "列提纲",
+          "搭提纲",
+          "写正文",
+          "章节草稿"
+        ]
+      ],
+      "excludeAliases": [
+        "只排版",
+        "只改格式",
+        "只润色",
+        "只去AI味",
+        "只查参考文献",
+        "只上传",
+        "只写实验报告",
+        "降重率"
+      ],
+      "suppressedByRoutes": [
+        "chinese-existing-draft-polish",
+        "literature-review"
+      ]
+    },
+    {
+      "name": "graduation-thesis-word-format",
+      "kind": "capability",
+      "ownerSkills": [
+        "academic-research-suite"
+      ],
+      "supportingSkills": [],
+      "sequence": 58,
+      "preferForSearch": true,
+      "aliasGroups": [
+        [
+          "毕业论文",
+          "本科论文",
+          "学位论文",
+          "毕业设计论文"
+        ],
+        [
+          "按学校模板",
+          "按学院模板",
+          "Word",
+          "目录",
+          "页码"
+        ],
+        [
+          "排版",
+          "改格式",
+          "检查格式",
+          "更新目录",
+          "统一页码"
+        ]
+      ],
+      "excludeAliases": [
+        "只润色",
+        "只去AI味",
+        "只上传",
+        "只做图表"
+      ],
+      "suppressedByRoutes": [
+        "graduation-thesis-writing",
+        "chinese-existing-draft-polish"
+      ]
+    },
+    {
+      "name": "academic-paper-citation-check",
+      "kind": "capability",
+      "ownerSkills": [
+        "academic-research-suite"
+      ],
+      "supportingSkills": [],
+      "sequence": 56,
+      "preferForSearch": true,
+      "aliases": [
+        "论文引用核验",
+        "核对论文引用"
+      ],
+      "aliasGroups": [
+        [
+          "论文",
+          "学位论文"
+        ],
+        [
+          "参考文献",
+          "论文引用",
+          "引用格式",
+          "引用来源"
+        ],
+        [
+          "核查",
+          "核对",
+          "检查",
+          "校对",
+          "查找来源"
+        ]
+      ],
+      "excludeAliases": [
+        "只做排版",
+        "只改格式",
+        "只上传"
+      ],
+      "suppressedByRoutes": [
+        "graduation-thesis-writing",
+        "graduation-thesis-word-format",
+        "literature-review"
+      ]
+    },
+    {
+      "name": "academic-research",
+      "aliases": [
+        "科研",
+        "学术论文",
+        "引用核验",
+        "实验设计",
+        "academic research"
+      ],
+      "kind": "capability",
+      "ownerSkills": [
+        "academic-research-suite"
+      ],
+      "supportingSkills": [
+        {
+          "name": "research-paper-figures",
+          "whenAliases": [
+            "图",
+            "figure",
+            "流程图",
+            "结果图"
+          ]
+        }
+      ],
+      "suppressedByRoutes": [
+        "literature-review"
+      ]
+    },
+    {
+      "name": "video-editing",
+      "aliases": [
+        "剪视频",
+        "视频剪辑",
+        "剪辑视频",
+        "编辑视频",
+        "加字幕",
+        "高亮字幕",
+        "烧字幕",
+        "剪辑"
+      ],
+      "kind": "capability",
+      "ownerSkills": [
+        "video-editing"
+      ],
+      "supportingSkills": [],
+      "suppressedByRoutes": [
+        "davinci-color-grading",
+        "spoken-video-template"
+      ]
+    },
+    {
+      "name": "social-content",
+      "aliases": [
+        "内容日历",
+        "社媒互动",
+        "社媒运营",
+        "社媒排期",
+        "社媒复盘"
+      ],
+      "kind": "capability",
+      "ownerSkills": [
+        "social"
+      ],
+      "supportingSkills": [],
+      "aliasGroups": [
+        [
+          "社交媒体",
+          "社媒",
+          "LinkedIn",
+          "小红书",
+          "抖音",
+          "社交账号",
+          "social media"
+        ],
+        [
+          "写",
+          "撰写",
+          "创作",
+          "创建",
+          "策划",
+          "改写",
+          "优化文案",
+          "内容",
+          "互动",
+          "复盘",
+          "排期",
+          "日历",
+          "write",
+          "draft",
+          "schedule"
+        ]
+      ]
+    },
+    {
+      "name": "unity-navigation",
+      "aliases": [
+        "unity navmesh",
+        "navmesh",
+        "unity寻路",
+        "敌人追踪",
+        "动态障碍"
+      ],
+      "kind": "capability",
+      "ownerSkills": [
+        "unity-navmesh"
+      ],
+      "supportingSkills": []
+    },
+    {
+      "name": "skill-system-maintenance",
+      "aliases": [
+        "skill路由",
+        "skill 路由",
+        "常驻skill",
+        "常驻 skill",
+        "技能路由"
+      ],
+      "aliasGroups": [
+        [
+          "skill",
+          "skills",
+          "技能"
+        ],
+        [
+          "审计",
+          "盘点",
+          "配置",
+          "精简",
+          "路由",
+          "低质量",
+          "完善",
+          "优化",
+          "推荐",
+          "检查",
+          "查找",
+          "寻找",
+          "review",
+          "audit",
+          "routing"
+        ]
+      ],
+      "kind": "capability",
+      "sequence": 10,
+      "ownerSkills": [
+        "workspace-surface-audit"
+      ],
+      "supportingSkills": []
+    },
+    {
+      "name": "frontend-new-design",
+      "aliases": [
+        "新界面设计",
+        "新页面设计",
+        "重新设计界面",
+        "redesign ui"
+      ],
+      "aliasGroups": [
+        [
+          "设计",
+          "创建",
+          "制作",
+          "做一个",
+          "重做",
+          "build",
+          "create",
+          "design",
+          "redesign"
+        ],
+        [
+          "ui",
+          "界面",
+          "页面",
+          "网站",
+          "landing page",
+          "dashboard"
+        ]
+      ],
+      "excludeAliases": [
+        "skill",
+        "skills",
+        "技能"
+      ],
+      "excludePromptAliases": [
+        "figma",
+        "canva",
+        "swiftui",
+        "android",
+        "flutter",
+        "react native",
+        "小程序"
+      ],
+      "suppressedByRoutes": [
+        "ui-screenshot-parity",
+        "software-product-definition",
+        "product-flow-design"
+      ],
+      "kind": "capability",
+      "sequence": 30,
+      "ownerSkills": [
+        "frontend-design"
+      ],
+      "supportingSkills": []
+    },
+    {
+      "name": "frontend-refinement",
+      "aliases": [
+        "界面精修",
+        "ui polish"
+      ],
+      "aliasGroups": [
+        [
+          "优化",
+          "精修",
+          "打磨",
+          "美化",
+          "改进",
+          "评审",
+          "审查",
+          "polish",
+          "critique",
+          "refine"
+        ],
+        [
+          "ui",
+          "界面",
+          "页面",
+          "交互",
+          "表单",
+          "导航",
+          "反馈",
+          "app"
+        ]
+      ],
+      "excludeAliases": [
+        "skill",
+        "skills",
+        "技能"
+      ],
+      "excludePromptAliases": [
+        "figma",
+        "canva"
+      ],
+      "suppressedByRoutes": [
+        "ui-screenshot-parity",
+        "frontend-new-design",
+        "software-product-definition",
+        "product-flow-design"
+      ],
+      "kind": "capability",
+      "sequence": 40,
+      "ownerSkills": [
+        "impeccable"
+      ],
+      "supportingSkills": []
+    },
+    {
+      "name": "chinese-business-delivery",
+      "aliasGroups": [
+        [
+          "中文客户",
+          "客户",
+          "商务",
+          "企业"
+        ],
+        [
+          "项目方案",
+          "汇报",
+          "ppt",
+          "演示文稿"
+        ]
+      ],
+      "kind": "capability",
+      "sequence": 20,
+      "ownerSkills": [
+        "cn-natural-business-writing"
+      ],
+      "supportingSkills": [
+        {
+          "name": "office-business-design"
+        }
+      ]
+    },
+    {
+      "name": "ai-comic-drama",
+      "aliases": [
+        "ai漫剧",
+        "ai 漫剧",
+        "漫剧",
+        "漫剧创作",
+        "ai漫画剧",
+        "漫画剧"
+      ],
+      "kind": "capability",
+      "sequence": 20,
+      "ownerSkills": [
+        "ai-manju"
+      ],
+      "supportingSkills": []
+    },
+    {
+      "name": "voiceover-production",
+      "aliases": [
+        "配音",
+        "旁白",
+        "语音合成",
+        "文字转语音",
+        "tts",
+        "text to speech"
+      ],
+      "kind": "capability",
+      "sequence": 30,
+      "ownerSkills": [
+        "speech"
+      ],
+      "supportingSkills": []
+    },
+    {
+      "name": "douyin-short-video-release",
+      "aliases": [
+        "抖音",
+        "发布抖音",
+        "douyin"
+      ],
+      "kind": "capability",
+      "sequence": 40,
+      "ownerSkills": [
+        "social"
+      ],
+      "supportingSkills": []
+    },
+    {
+      "name": "photoshop-raw-retouch",
+      "aliases": [
+        "photoshop修图",
+        "ps修图",
+        "raw修图",
+        "camera raw"
+      ],
+      "aliasGroups": [
+        [
+          "photoshop",
+          "ps",
+          "camera raw"
+        ],
+        [
+          "raw",
+          "修图",
+          "retouch",
+          "人像"
+        ]
+      ],
+      "kind": "capability",
+      "sequence": 20,
+      "ownerSkills": [
+        "photoshop-editing"
+      ],
+      "supportingSkills": [
+        {
+          "name": "photo-toolkit",
+          "whenAliases": [
+            "raw",
+            "批量",
+            "导出"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "davinci-color-grading",
+      "aliases": [
+        "达芬奇调色",
+        "davinci调色"
+      ],
+      "aliasGroups": [
+        [
+          "达芬奇",
+          "davinci",
+          "resolve"
+        ],
+        [
+          "调色",
+          "color grade",
+          "color grading"
+        ]
+      ],
+      "kind": "capability",
+      "sequence": 20,
+      "ownerSkills": [
+        "davinci-resolve-color"
+      ],
+      "supportingSkills": []
+    },
+    {
+      "name": "unity-game-development",
+      "aliasGroups": [
+        [
+          "unity"
+        ],
+        [
+          "手游",
+          "游戏",
+          "rpg",
+          "角色扮演",
+          "武侠"
+        ]
+      ],
+      "kind": "capability",
+      "sequence": 20,
+      "ownerSkills": [
+        "unity-csharp-scripting"
+      ],
+      "supportingSkills": [
+        {
+          "name": "rpg",
+          "whenAliases": [
+            "rpg",
+            "角色扮演",
+            "武侠"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "local-game-service",
+      "aliasGroups": [
+        [
+          "unity",
+          "手游",
+          "游戏"
+        ],
+        [
+          "离线",
+          "本地服务器",
+          "私服",
+          "服务器"
+        ]
+      ],
+      "kind": "capability",
+      "sequence": 30,
+      "ownerSkills": [
+        "backend-patterns"
+      ],
+      "supportingSkills": []
+    },
+    {
+      "name": "product-implementation-contract",
+      "aliases": [
+        "需求转工程",
+        "实现约束",
+        "能力契约"
+      ],
+      "aliasGroups": [
+        [
+          "prd",
+          "产品需求"
+        ],
+        [
+          "实现",
+          "工程",
+          "技术方案",
+          "接口",
+          "拆解"
+        ]
+      ],
+      "kind": "capability",
+      "sequence": 20,
+      "ownerSkills": [
+        "product-capability"
+      ],
+      "supportingSkills": []
+    },
+    {
+      "name": "career-profile-build",
+      "aliases": [
+        "从零写简历",
+        "没有简历",
+        "职业档案",
+        "职业经历梳理",
+        "经历盘点",
+        "职业包装"
+      ],
+      "kind": "capability",
+      "sequence": 20,
+      "ownerSkills": [
+        "career-profile-builder"
+      ],
+      "supportingSkills": []
+    },
+    {
+      "name": "resume-job-tailoring",
+      "aliases": [
+        "写简历",
+        "改简历",
+        "简历优化",
+        "岗位定制",
+        "职位定制",
+        "职位描述",
+        "JD",
+        "求职投递",
+        "投递简历",
+        "resume tailor"
+      ],
+      "suppressedByRoutes": [
+        "career-profile-build"
+      ],
+      "kind": "capability",
+      "sequence": 30,
+      "ownerSkills": [
+        "resume-tailor"
+      ],
+      "supportingSkills": [
+        {
+          "name": "ats-resume-formatting",
+          "whenAliases": [
+            "ATS",
+            "机筛",
+            "Workday",
+            "Greenhouse",
+            "Lever",
+            "iCIMS"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "resume-ats-parse-safety",
+      "aliases": [
+        "ATS",
+        "简历机筛",
+        "简历解析",
+        "招聘系统",
+        "Workday",
+        "Greenhouse",
+        "Lever",
+        "iCIMS",
+        "过机筛"
+      ],
+      "kind": "capability",
+      "sequence": 40,
+      "ownerSkills": [
+        "ats-resume-formatting"
+      ],
+      "supportingSkills": []
+    },
+    {
+      "name": "authentic-storytelling-introduction",
+      "aliasGroups": [
+        [
+          "介绍",
+          "品牌故事",
+          "人物故事",
+          "创业故事",
+          "项目故事"
+        ],
+        [
+          "真情实感",
+          "真情流露",
+          "有温度",
+          "真实经历",
+          "真诚",
+          "走心",
+          "文艺",
+          "务实",
+          "故事化"
+        ]
+      ],
+      "kind": "capability",
+      "sequence": 20,
+      "ownerSkills": [
+        "article-writing"
+      ],
+      "supportingSkills": [
+        {
+          "name": "brand-voice",
+          "whenAliases": [
+            "我的语气",
+            "我的风格",
+            "参考文章",
+            "参考帖子",
+            "我的写作样本",
+            "保持我的口吻",
+            "品牌声音"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "source-code-learning",
+      "aliases": [
+        "带我读项目源码",
+        "讲解陌生源码",
+        "学习项目代码",
+        "学习项目源码",
+        "从业务和调用流程讲解代码",
+        "初学者理解陌生代码"
+      ],
+      "kind": "capability",
+      "sequence": 35,
+      "ownerSkills": [
+        "code-explanation"
+      ],
+      "supportingSkills": []
+    },
+    {
+      "name": "spoken-video-template",
+      "kind": "capability",
+      "ownerSkills": [
+        "video-editor"
+      ],
+      "supportingSkills": [],
+      "aliases": [
+        "口播剪辑",
+        "口播模板",
+        "口播视频",
+        "口播素材"
+      ]
+    },
+    {
+      "name": "literature-review",
+      "kind": "capability",
+      "ownerSkills": [
+        "literature-review"
+      ],
+      "supportingSkills": [],
+      "aliases": [
+        "文献综述",
+        "literature review"
+      ]
+    },
+    {
+      "name": "notion-workflow-selection",
+      "kind": "capability",
+      "aliases": [],
+      "aliasGroups": [
+        [
+          "Notion"
+        ],
+        [
+          "知识采集",
+          "沉淀",
+          "记录",
+          "归档",
+          "会议",
+          "议程",
+          "会前",
+          "调研",
+          "总结",
+          "研究",
+          "需求",
+          "PRD",
+          "拆任务",
+          "任务规划",
+          "capture",
+          "meeting",
+          "research",
+          "spec",
+          "implementation"
+        ]
+      ],
+      "ownerSkills": [
+        "notion-workflows"
+      ],
+      "supportingSkills": []
+    },
+    {
+      "name": "lab-report-drafting",
+      "kind": "capability",
+      "ownerSkills": [
+        "experiment-report-writing"
+      ],
+      "supportingSkills": [],
+      "preferForSearch": true,
+      "sequence": 32,
+      "aliasGroups": [
+        [
+          "实验报告",
+          "课程实训报告",
+          "实训报告",
+          "实验课报告",
+          "lab report",
+          "laboratory report"
+        ],
+        [
+          "写一个",
+          "写一份",
+          "写个",
+          "写一篇",
+          "帮我写",
+          "给我写",
+          "写实验报告",
+          "撰写",
+          "起草",
+          "整理成",
+          "做一份",
+          "做一个",
+          "生成",
+          "draft",
+          "write"
+        ]
+      ],
+      "excludeAliases": [
+        "只润色",
+        "仅润色",
+        "只上传",
+        "只发",
+        "只解释",
+        "只翻译"
+      ]
+    },
+    {
+      "name": "chinese-existing-draft-polish",
+      "kind": "capability",
+      "ownerSkills": [
+        "humanizer-zh"
+      ],
+      "supportingSkills": [],
+      "preferForSearch": true,
+      "sequence": 61,
+      "aliasGroups": [
+        [
+          "已有",
+          "现有",
+          "已写好",
+          "已写的",
+          "这篇",
+          "这段",
+          "这份",
+          "原文",
+          "现稿",
+          "草稿",
+          "这一稿",
+          "existing",
+          "draft text"
+        ],
+        [
+          "润色",
+          "改写",
+          "去AI味",
+          "少点AI味",
+          "少一点AI味",
+          "减少AI味",
+          "去模板腔",
+          "删空话",
+          "改得自然",
+          "润色语气",
+          "polish"
+        ],
+        [
+          "中文",
+          "文稿",
+          "文案",
+          "文章",
+          "报告",
+          "实验报告",
+          "稿子",
+          "段落",
+          "论文"
+        ]
+      ],
+      "excludeAliases": [
+        "专项检测",
+        "成稿检测",
+        "检测报告",
+        "Lieflat",
+        "英文",
+        "英语",
+        "English"
+      ],
+      "suppressedByRoutes": [
+        "lab-report-drafting"
+      ]
+    },
+    {
+      "name": "product-release-acceptance",
+      "kind": "capability",
+      "ownerSkills": [
+        "evidence-based-acceptance"
+      ],
+      "supportingSkills": [],
+      "sequence": 28,
+      "preferForSearch": true,
+      "aliases": [
+        "上线验收",
+        "发布验收",
+        "能不能上线",
+        "能否上线",
+        "是否可以上线",
+        "是否可上线",
+        "具备上线条件",
+        "发布就绪",
+        "ready to ship",
+        "production readiness"
+      ],
+      "aliasGroups": [
+        [
+          "上线前",
+          "发布前",
+          "发布后",
+          "上线后",
+          "候选版本"
+        ],
+        [
+          "验收",
+          "关键路径是否通过"
+        ],
+        [
+          "项目",
+          "产品",
+          "整体验收",
+          "整体验证",
+          "该版本",
+          "这个版本",
+          "正式版本"
+        ]
+      ],
+      "excludePromptAliases": [
+        "只写测试计划",
+        "只做测试计划",
+        "只做代码审查",
+        "只看日志",
+        "只跑单元测试",
+        "只测接口",
+        "只测真机",
+        "只测网页",
+        "只上传",
+        "只部署",
+        "是什么意思",
+        "是什么",
+        "教程",
+        "从需求到上线",
+        "从产品设计到上线",
+        "制定验收计划",
+        "写一份验收计划",
+        "制定测试计划",
+        "列验收清单"
+      ]
+    },
+    {
+      "name": "web-business-acceptance",
+      "kind": "capability",
+      "ownerSkills": [
+        "e2e-testing"
+      ],
+      "supportingSkills": [],
+      "sequence": 46,
+      "preferForSearch": true,
+      "aliasGroups": [
+        [
+          "浏览器",
+          "网页",
+          "Web",
+          "Playwright"
+        ],
+        [
+          "验收",
+          "端到端",
+          "业务流程",
+          "业务路径",
+          "用户路径",
+          "用户流程"
+        ],
+        [
+          "跑一遍",
+          "执行",
+          "核对",
+          "验收",
+          "回归",
+          "测试"
+        ]
+      ],
+      "excludePromptAliases": [
+        "小程序真机",
+        "只做接口",
+        "只验收 API",
+        "只截图",
+        "只上传",
+        "只制定",
+        "测试计划"
+      ],
+      "suppressedByRoutes": [
+        "product-release-acceptance"
+      ]
+    },
+    {
+      "name": "csharp-project-tests",
+      "kind": "capability",
+      "ownerSkills": [
+        "csharp-testing"
+      ],
+      "supportingSkills": [],
+      "sequence": 42,
+      "preferForSearch": true,
+      "aliasGroups": [
+        [
+          "C#",
+          "CSharp",
+          "ASP.NET Core"
+        ],
+        [
+          "单元测试",
+          "集成测试",
+          "测试用例",
+          "WebApplicationFactory",
+          "Testcontainers",
+          "xUnit"
+        ]
+      ],
+      "excludePromptAliases": [
+        "F#",
+        "FSharp",
+        "只部署",
+        "只上传"
+      ],
+      "suppressedByRoutes": [
+        "product-release-acceptance"
+      ]
+    },
+    {
+      "name": "fsharp-project-tests",
+      "kind": "capability",
+      "ownerSkills": [
+        "fsharp-testing"
+      ],
+      "supportingSkills": [],
+      "sequence": 41,
+      "preferForSearch": true,
+      "aliasGroups": [
+        [
+          "F#",
+          "FSharp",
+          "FsCheck",
+          "FsUnit"
+        ],
+        [
+          "测试",
+          "回归",
+          "验证属性",
+          "property-based"
+        ]
+      ],
+      "excludePromptAliases": [
+        "只部署",
+        "只上传"
+      ],
+      "suppressedByRoutes": [
+        "product-release-acceptance"
+      ]
+    },
+    {
+      "name": "native-windows-business-acceptance",
+      "kind": "capability",
+      "ownerSkills": [
+        "windows-desktop-e2e"
+      ],
+      "supportingSkills": [],
+      "sequence": 44,
+      "preferForSearch": true,
+      "aliasGroups": [
+        [
+          "WPF",
+          "WinForms",
+          "Win32",
+          "Windows 原生",
+          "Windows 桌面",
+          "Qt"
+        ],
+        [
+          "端到端",
+          "E2E",
+          "自动化测试",
+          "回归测试",
+          "业务验收",
+          "窗口验收",
+          "验证原生界面"
+        ]
+      ],
+      "excludePromptAliases": [
+        "只打开",
+        "只截图",
+        "只上传"
+      ],
+      "suppressedByRoutes": [
+        "product-release-acceptance"
+      ]
+    },
+    {
+      "name": "software-development-lifecycle",
+      "kind": "capability",
+      "ownerSkills": [
+        "software-development-workflow"
+      ],
+      "supportingSkills": [],
+      "sequence": 19,
+      "preferForSearch": true,
+      "aliases": [
+        "软件开发全流程",
+        "软件研发全流程"
+      ],
+      "aliasGroups": [
+        [
+          "软件",
+          "应用",
+          "小程序",
+          "管理系统",
+          "进销存",
+          "网站",
+          "Web 应用",
+          "App"
+        ],
+        [
+          "软件开发全流程",
+          "软件研发全流程",
+          "从需求到上线",
+          "从需求到验收",
+          "从产品设计到验收",
+          "从产品设计到上线",
+          "开发六步",
+          "六阶段交接"
+        ]
+      ],
+      "excludeAliases": [
+        "解释",
+        "是什么",
+        "介绍",
+        "推荐 Skill",
+        "教程"
+      ],
+      "excludePromptAliases": [
+        "只修",
+        "只调",
+        "只测",
+        "只上传",
+        "只部署",
+        "不做全流程"
+      ]
+    }
+  ],
+  "skillOverrides": [
+    {
+      "name": "humanizer",
+      "discipline": "documents-media",
+      "family": "prose-writing",
+      "aliases": [],
+      "projectTypes": [],
+      "phases": [],
+      "platforms": [],
+      "riskTags": [],
+      "catalogDescription": "润色已有英文文稿，去掉模板化和空泛表达，保留原意、证据和作者声音。"
+    },
+    {
+      "name": "humanizer-zh",
+      "discipline": "documents-media",
+      "family": "prose-writing",
+      "aliases": [],
+      "projectTypes": [],
+      "phases": [],
+      "platforms": [],
+      "riskTags": []
+    },
+    {
+      "name": "lieflat-less-ai-tone",
+      "discipline": "documents-media",
+      "family": "prose-writing",
+      "aliases": [],
+      "projectTypes": [],
+      "phases": [],
+      "platforms": [],
+      "riskTags": []
+    },
+    {
+      "name": "skill-library-router",
+      "plane": "control",
+      "discipline": "project-flow",
+      "family": "skill-system",
+      "aliases": [
+        "skill路由",
+        "技能检索",
+        "原子skill",
+        "上下文精简"
+      ],
+      "projectTypes": [
+        "coursework",
+        "commercial-small",
+        "special-large"
+      ],
+      "phases": [
+        "inspect",
+        "design"
+      ],
+      "platforms": [
+        "codex"
+      ],
+      "riskTags": [
+        "context-budget"
+      ]
+    },
+    {
+      "name": "syhprojectskill",
+      "plane": "control",
+      "discipline": "project-flow",
+      "family": "project-control",
+      "aliases": [
+        "项目分类",
+        "作业项目",
+        "商用小项目",
+        "特殊大项目",
+        "项目指纹"
+      ],
+      "projectTypes": [
+        "coursework",
+        "commercial-small",
+        "special-large"
+      ],
+      "phases": [
+        "inspect",
+        "design"
+      ],
+      "platforms": [
+        "project"
+      ],
+      "riskTags": [
+        "scope-boundary"
+      ]
+    },
+    {
+      "name": "large-project-ops",
+      "plane": "control",
+      "discipline": "project-flow",
+      "family": "project-control",
+      "aliases": [
+        "大项目拆分",
+        "agent任务包",
+        "多服务项目"
+      ],
+      "projectTypes": [
+        "special-large"
+      ],
+      "phases": [
+        "inspect",
+        "design",
+        "implement"
+      ],
+      "platforms": [
+        "multi-service"
+      ],
+      "riskTags": [
+        "cross-system"
+      ]
+    },
+    {
+      "name": "local-experience",
+      "plane": "control",
+      "discipline": "project-flow",
+      "family": "continuity-memory",
+      "aliases": [],
+      "projectTypes": [
+        "coursework",
+        "commercial-small",
+        "special-large"
+      ],
+      "phases": [
+        "inspect"
+      ],
+      "platforms": [
+        "windows-local"
+      ],
+      "riskTags": [
+        "historical-only"
+      ]
+    },
+    {
+      "name": "external-browser",
+      "discipline": "browser-desktop",
+      "family": "authenticated-session",
+      "aliases": [
+        "已有edge",
+        "已登录edge",
+        "当前浏览器",
+        "复用登录",
+        "云控制台"
+      ],
+      "projectTypes": [
+        "commercial-small",
+        "special-large"
+      ],
+      "phases": [
+        "operate",
+        "release"
+      ],
+      "platforms": [
+        "edge",
+        "chrome",
+        "cloud-console"
+      ],
+      "riskTags": [
+        "authenticated-session",
+        "external-write"
+      ],
+      "catalogDescription": "通过旧外部浏览器桥接操作用户指定的已登录 Chrome 或 Edge，保留原会话并核对控件结果。"
+    },
+    {
+      "name": "ui-image-parity",
+      "discipline": "frontend-ui",
+      "family": "implementation-parity",
+      "aliases": [
+        "截图还原",
+        "视觉一致",
+        "像素级",
+        "同尺寸对比"
+      ],
+      "projectTypes": [
+        "coursework",
+        "commercial-small",
+        "special-large"
+      ],
+      "phases": [
+        "implement",
+        "verify"
+      ],
+      "platforms": [
+        "web-ui"
+      ],
+      "riskTags": [
+        "visual-evidence"
+      ]
+    },
+    {
+      "name": "wechat-miniprogram-engineering",
+      "discipline": "mobile-interactive",
+      "family": "wechat-miniprogram",
+      "aliases": [
+        "微信小程序",
+        "tabbar",
+        "开发者工具",
+        "体验版",
+        "app.json"
+      ],
+      "projectTypes": [
+        "commercial-small",
+        "special-large",
+        "coursework"
+      ],
+      "phases": [
+        "inspect",
+        "implement",
+        "verify",
+        "release"
+      ],
+      "platforms": [
+        "wechat-miniprogram"
+      ],
+      "riskTags": [
+        "user-visible-runtime",
+        "release-boundary"
+      ]
+    },
+    {
+      "name": "esp32-device-ops",
+      "discipline": "hardware-iot",
+      "family": "embedded-device",
+      "aliases": [
+        "esp32",
+        "esp32-s3",
+        "串口",
+        "刷机",
+        "esptool",
+        "固件备份"
+      ],
+      "projectTypes": [
+        "special-large",
+        "coursework"
+      ],
+      "phases": [
+        "inspect",
+        "implement",
+        "verify",
+        "operate"
+      ],
+      "platforms": [
+        "esp32",
+        "serial",
+        "firmware"
+      ],
+      "riskTags": [
+        "physical-device",
+        "irreversible-flash"
+      ]
+    },
+    {
+      "name": "database-migrations",
+      "discipline": "data-database",
+      "family": "database-schema",
+      "aliases": [
+        "数据库迁移",
+        "表结构迁移",
+        "数据库回滚",
+        "零停机迁移"
+      ],
+      "projectTypes": [
+        "commercial-small",
+        "special-large"
+      ],
+      "phases": [
+        "design",
+        "implement",
+        "verify",
+        "release"
+      ],
+      "platforms": [
+        "database"
+      ],
+      "riskTags": [
+        "data-mutation",
+        "rollback"
+      ]
+    },
+    {
+      "name": "cisco-ios-patterns",
+      "discipline": "devops-runtime",
+      "family": "network-infrastructure",
+      "aliases": [
+        "cisco ios",
+        "ios-xe",
+        "交换机",
+        "路由器配置"
+      ],
+      "projectTypes": [
+        "commercial-small",
+        "special-large",
+        "coursework"
+      ],
+      "phases": [
+        "inspect",
+        "design",
+        "verify",
+        "operate"
+      ],
+      "platforms": [
+        "cisco-ios",
+        "network-device"
+      ],
+      "riskTags": [
+        "network-change"
+      ]
+    },
+    {
+      "name": "academic-research-suite",
+      "discipline": "research-knowledge",
+      "family": "scholarly-research",
+      "aliases": [
+        "科研",
+        "学术论文",
+        "文献综述",
+        "引用核验",
+        "实验设计"
+      ],
+      "projectTypes": [
+        "coursework",
+        "special-large"
+      ],
+      "phases": [
+        "inspect",
+        "design",
+        "implement",
+        "verify"
+      ],
+      "platforms": [
+        "academic"
+      ],
+      "riskTags": [
+        "source-integrity",
+        "citation-integrity"
+      ]
+    },
+    {
+      "name": "product-discovery",
+      "discipline": "business-ops",
+      "family": "product-discovery",
+      "aliases": [],
+      "projectTypes": [],
+      "phases": [],
+      "platforms": [],
+      "riskTags": []
+    },
+    {
+      "name": "architecture-decisions",
+      "discipline": "code-engineering",
+      "family": "architecture-decisions",
+      "aliases": [],
+      "projectTypes": [],
+      "phases": [],
+      "platforms": [],
+      "riskTags": []
+    },
+    {
+      "name": "interaction-design",
+      "discipline": "frontend-ui",
+      "family": "interaction-design",
+      "aliases": [],
+      "projectTypes": [],
+      "phases": [],
+      "platforms": [],
+      "riskTags": []
+    },
+    {
+      "name": "systematic-debugging",
+      "discipline": "security-quality",
+      "family": "debugging",
+      "aliases": [],
+      "projectTypes": [],
+      "phases": [],
+      "platforms": [],
+      "riskTags": []
+    },
+    {
+      "name": "vue-engineering",
+      "discipline": "frontend-ui",
+      "family": "web-ui",
+      "aliases": [],
+      "projectTypes": [],
+      "phases": [],
+      "platforms": [],
+      "riskTags": []
+    },
+    {
+      "name": "nextjs-engineering",
+      "discipline": "frontend-ui",
+      "family": "web-ui",
+      "aliases": [],
+      "projectTypes": [],
+      "phases": [],
+      "platforms": [],
+      "riskTags": []
+    },
+    {
+      "name": "shadcn-ui",
+      "discipline": "frontend-ui",
+      "family": "design-system",
+      "aliases": [],
+      "projectTypes": [],
+      "phases": [],
+      "platforms": [],
+      "riskTags": []
+    },
+    {
+      "name": "cn-natural-business-writing",
+      "discipline": "documents-media",
+      "family": "prose-writing",
+      "aliases": [
+        "中文客户",
+        "商务方案",
+        "项目方案",
+        "客户汇报",
+        "提案"
+      ],
+      "projectTypes": [
+        "commercial-small",
+        "special-large"
+      ],
+      "phases": [
+        "design",
+        "implement"
+      ],
+      "platforms": [
+        "word",
+        "ppt"
+      ],
+      "riskTags": []
+    },
+    {
+      "name": "office-business-design",
+      "discipline": "documents-media",
+      "family": "documents-pdf",
+      "aliases": [
+        "商务ppt",
+        "汇报ppt",
+        "演示文稿",
+        "客户汇报",
+        "word排版"
+      ],
+      "projectTypes": [
+        "commercial-small",
+        "special-large"
+      ],
+      "phases": [
+        "design",
+        "implement",
+        "verify"
+      ],
+      "platforms": [
+        "word",
+        "excel",
+        "ppt"
+      ],
+      "riskTags": []
+    },
+    {
+      "name": "ai-manju",
+      "discipline": "documents-media",
+      "family": "video-motion",
+      "aliases": [
+        "ai漫剧",
+        "ai 漫剧",
+        "漫剧",
+        "漫剧创作",
+        "漫画剧"
+      ],
+      "projectTypes": [],
+      "phases": [
+        "design",
+        "implement"
+      ],
+      "platforms": [
+        "ai-video"
+      ],
+      "riskTags": []
+    },
+    {
+      "name": "photoshop-editing",
+      "discipline": "documents-media",
+      "family": "image-production",
+      "aliases": [
+        "photoshop",
+        "ps修图",
+        "raw修图",
+        "camera raw"
+      ],
+      "projectTypes": [],
+      "phases": [
+        "implement",
+        "verify"
+      ],
+      "platforms": [
+        "photoshop"
+      ],
+      "riskTags": []
+    },
+    {
+      "name": "video-editor",
+      "discipline": "documents-media",
+      "family": "video-motion",
+      "aliases": [
+        "口播剪辑",
+        "B-roll合成",
+        "高亮字幕",
+        "短视频合成"
+      ],
+      "projectTypes": [],
+      "phases": [
+        "implement",
+        "verify"
+      ],
+      "platforms": [
+        "video"
+      ],
+      "riskTags": []
+    },
+    {
+      "name": "davinci-resolve-color",
+      "discipline": "documents-media",
+      "family": "video-motion",
+      "aliases": [
+        "达芬奇",
+        "DaVinci Resolve",
+        "视频调色",
+        "LUT调色"
+      ],
+      "projectTypes": [],
+      "phases": [
+        "implement",
+        "verify"
+      ],
+      "platforms": [
+        "davinci"
+      ],
+      "riskTags": []
+    },
+    {
+      "name": "speech",
+      "discipline": "documents-media",
+      "family": "audio-speech",
+      "aliases": [
+        "配音",
+        "旁白",
+        "语音合成",
+        "文字转语音"
+      ],
+      "projectTypes": [],
+      "phases": [
+        "implement"
+      ],
+      "platforms": [
+        "audio"
+      ],
+      "riskTags": []
+    },
+    {
+      "name": "social",
+      "discipline": "business-ops",
+      "family": "content-marketing",
+      "aliases": [
+        "抖音",
+        "短视频发布",
+        "内容发布"
+      ],
+      "projectTypes": [],
+      "phases": [
+        "design",
+        "release"
+      ],
+      "platforms": [
+        "douyin"
+      ],
+      "riskTags": [
+        "external-write"
+      ],
+      "plane": "domain"
+    },
+    {
+      "name": "unity-csharp-scripting",
+      "discipline": "mobile-interactive",
+      "family": "unity-engineering",
+      "aliases": [
+        "unity",
+        "unity手游",
+        "unity游戏",
+        "手游开发"
+      ],
+      "projectTypes": [],
+      "phases": [
+        "design",
+        "implement",
+        "verify"
+      ],
+      "platforms": [
+        "unity"
+      ],
+      "riskTags": []
+    },
+    {
+      "name": "rpg",
+      "discipline": "mobile-interactive",
+      "family": "game-interaction",
+      "aliases": [
+        "rpg",
+        "角色扮演",
+        "武侠游戏",
+        "任务系统"
+      ],
+      "projectTypes": [],
+      "phases": [
+        "design",
+        "implement"
+      ],
+      "platforms": [
+        "game"
+      ],
+      "riskTags": []
+    },
+    {
+      "name": "backend-patterns",
+      "discipline": "backend-api",
+      "family": "service-implementation",
+      "aliases": [
+        "游戏服务器",
+        "本地服务器",
+        "离线服务",
+        "服务端架构"
+      ],
+      "projectTypes": [],
+      "phases": [
+        "design",
+        "implement",
+        "verify"
+      ],
+      "platforms": [
+        "server"
+      ],
+      "riskTags": []
+    },
+    {
+      "name": "career-profile-builder",
+      "discipline": "business-ops",
+      "family": "resume-career",
+      "aliases": [
+        "职业档案",
+        "职业经历梳理",
+        "从零写简历",
+        "没有简历",
+        "职业包装"
+      ],
+      "projectTypes": [],
+      "phases": [
+        "design",
+        "implement"
+      ],
+      "platforms": [
+        "career"
+      ],
+      "riskTags": [],
+      "plane": "domain"
+    },
+    {
+      "name": "resume-tailor",
+      "discipline": "business-ops",
+      "family": "resume-career",
+      "aliases": [
+        "写简历",
+        "改简历",
+        "简历优化",
+        "岗位定制",
+        "JD",
+        "职位描述",
+        "求职投递"
+      ],
+      "projectTypes": [],
+      "phases": [
+        "implement"
+      ],
+      "platforms": [
+        "word",
+        "docx",
+        "pdf"
+      ],
+      "riskTags": [],
+      "plane": "domain"
+    },
+    {
+      "name": "ats-resume-formatting",
+      "discipline": "business-ops",
+      "family": "resume-career",
+      "aliases": [
+        "ATS",
+        "简历机筛",
+        "简历解析",
+        "Workday",
+        "Greenhouse",
+        "Lever",
+        "iCIMS",
+        "简历格式"
+      ],
+      "projectTypes": [],
+      "phases": [
+        "verify"
+      ],
+      "platforms": [
+        "docx",
+        "pdf",
+        "ats"
+      ],
+      "riskTags": [],
+      "plane": "domain"
+    },
+    {
+      "name": "code-explanation",
+      "plane": "domain",
+      "discipline": "code-engineering",
+      "family": "code-understanding",
+      "aliases": [
+        "代码讲解",
+        "源码解读",
+        "读懂项目代码",
+        "代码走读",
+        "初学者学源码",
+        "为什么这样写代码",
+        "VS Code 学习源码"
+      ],
+      "projectTypes": [],
+      "phases": [
+        "inspect",
+        "implement",
+        "verify"
+      ],
+      "platforms": [
+        "vscode",
+        "code-editor"
+      ],
+      "riskTags": []
+    },
+    {
+      "name": "code-quality-review",
+      "plane": "domain",
+      "discipline": "code-engineering",
+      "family": "code-maintainability",
+      "aliases": [
+        "代码审查",
+        "代码评审",
+        "可维护性",
+        "代码混乱"
+      ],
+      "projectTypes": [],
+      "phases": [
+        "inspect",
+        "verify"
+      ],
+      "platforms": [],
+      "riskTags": []
+    },
+    {
+      "name": "benchmark-optimization-loop",
+      "plane": "domain",
+      "discipline": "code-engineering",
+      "family": "performance-measurement",
+      "aliases": [
+        "应用性能",
+        "前后端效率",
+        "性能诊断",
+        "性能瓶颈"
+      ],
+      "projectTypes": [],
+      "phases": [
+        "inspect",
+        "implement",
+        "verify"
+      ],
+      "platforms": [],
+      "riskTags": []
+    },
+    {
+      "name": "answer-me-with-html",
+      "plane": "domain",
+      "discipline": "documents-media",
+      "family": "visual-explanation",
+      "aliases": [
+        "离线HTML说明",
+        "图文解释页",
+        "Markdown渲染网页"
+      ],
+      "projectTypes": [],
+      "phases": [
+        "inspect",
+        "implement",
+        "verify"
+      ],
+      "platforms": [],
+      "riskTags": []
+    },
+    {
+      "name": "impeccable",
+      "plane": "domain",
+      "discipline": "frontend-ui",
+      "family": "visual-design",
+      "aliases": [],
+      "projectTypes": [],
+      "phases": [],
+      "platforms": [],
+      "riskTags": []
+    },
+    {
+      "name": "edge-assistant",
+      "plane": "domain",
+      "discipline": "browser-desktop",
+      "family": "authenticated-session",
+      "aliases": [],
+      "projectTypes": [],
+      "phases": [],
+      "platforms": [],
+      "riskTags": []
+    },
+    {
+      "name": "playwright",
+      "plane": "domain",
+      "discipline": "browser-desktop",
+      "family": "browser-automation",
+      "aliases": [],
+      "projectTypes": [],
+      "phases": [],
+      "platforms": [],
+      "riskTags": []
+    },
+    {
+      "name": "dimensional-analysis",
+      "plane": "domain",
+      "discipline": "code-engineering",
+      "family": "code-architecture",
+      "aliases": [],
+      "projectTypes": [],
+      "phases": [],
+      "platforms": [],
+      "riskTags": []
+    },
+    {
+      "name": "spreadsheet",
+      "plane": "domain",
+      "discipline": "documents-media",
+      "family": "spreadsheets",
+      "aliases": [],
+      "projectTypes": [],
+      "phases": [],
+      "platforms": [],
+      "riskTags": []
+    },
+    {
+      "name": "data-scraper-agent",
+      "plane": "domain",
+      "discipline": "data-database",
+      "family": "collection-retrieval",
+      "aliases": [],
+      "projectTypes": [],
+      "phases": [],
+      "platforms": [],
+      "riskTags": []
+    },
+    {
+      "name": "figma-generate-design",
+      "plane": "domain",
+      "discipline": "frontend-ui",
+      "family": "design-system",
+      "aliases": [],
+      "projectTypes": [],
+      "phases": [],
+      "platforms": [],
+      "riskTags": []
+    },
+    {
+      "name": "figma-implement-design",
+      "plane": "domain",
+      "discipline": "frontend-ui",
+      "family": "design-system",
+      "aliases": [],
+      "projectTypes": [],
+      "phases": [],
+      "platforms": [],
+      "riskTags": []
+    },
+    {
+      "name": "figma-workflows",
+      "plane": "domain",
+      "discipline": "frontend-ui",
+      "family": "design-system",
+      "aliases": [],
+      "projectTypes": [],
+      "phases": [],
+      "platforms": [],
+      "riskTags": []
+    },
+    {
+      "name": "playwright-interactive",
+      "plane": "domain",
+      "discipline": "browser-desktop",
+      "family": "browser-automation",
+      "aliases": [],
+      "projectTypes": [],
+      "phases": [],
+      "platforms": [],
+      "riskTags": []
+    },
+    {
+      "name": "gh-fix-ci",
+      "plane": "domain",
+      "discipline": "project-flow",
+      "family": "repo-execution",
+      "aliases": [],
+      "projectTypes": [],
+      "phases": [],
+      "platforms": [],
+      "riskTags": []
+    },
+    {
+      "name": "skill-scout",
+      "plane": "control",
+      "discipline": "project-flow",
+      "family": "skill-system",
+      "aliases": [],
+      "projectTypes": [],
+      "phases": [],
+      "platforms": [],
+      "riskTags": []
+    },
+    {
+      "name": "超能力",
+      "plane": "domain",
+      "discipline": "documents-media",
+      "family": "creative-media",
+      "aliases": [],
+      "projectTypes": [],
+      "phases": [],
+      "platforms": [],
+      "riskTags": []
+    },
+    {
+      "name": "semgrep",
+      "plane": "domain",
+      "discipline": "security-quality",
+      "family": "static-analysis",
+      "aliases": [],
+      "projectTypes": [],
+      "phases": [],
+      "platforms": [],
+      "riskTags": []
+    },
+    {
+      "name": "dashiai-ppt",
+      "plane": "domain",
+      "discipline": "documents-media",
+      "family": "presentations",
+      "aliases": [],
+      "projectTypes": [],
+      "phases": [],
+      "platforms": [],
+      "riskTags": []
+    },
+    {
+      "name": "doc",
+      "plane": "domain",
+      "discipline": "documents-media",
+      "family": "documents-pdf",
+      "aliases": [],
+      "projectTypes": [],
+      "phases": [],
+      "platforms": [],
+      "riskTags": []
+    },
+    {
+      "name": "pandoc-pdf-generation",
+      "plane": "domain",
+      "discipline": "documents-media",
+      "family": "documents-pdf",
+      "aliases": [],
+      "projectTypes": [],
+      "phases": [],
+      "platforms": [],
+      "riskTags": []
+    },
+    {
+      "name": "slides",
+      "plane": "domain",
+      "discipline": "documents-media",
+      "family": "presentations",
+      "aliases": [],
+      "projectTypes": [],
+      "phases": [],
+      "platforms": [],
+      "riskTags": []
+    },
+    {
+      "name": "video",
+      "plane": "domain",
+      "discipline": "documents-media",
+      "family": "video-motion",
+      "aliases": [],
+      "projectTypes": [],
+      "phases": [],
+      "platforms": [],
+      "riskTags": []
+    },
+    {
+      "name": "knowledge-ops",
+      "plane": "domain",
+      "discipline": "research-knowledge",
+      "family": "retrieval-knowledge",
+      "aliases": [],
+      "projectTypes": [],
+      "phases": [],
+      "platforms": [],
+      "riskTags": []
+    },
+    {
+      "name": "mind-atlas",
+      "plane": "domain",
+      "discipline": "documents-media",
+      "family": "visual-explanation",
+      "aliases": [
+        "交互思维导图",
+        "脑图"
+      ],
+      "projectTypes": [],
+      "phases": [],
+      "platforms": [],
+      "riskTags": []
+    },
+    {
+      "name": "energy-procurement",
+      "aliases": [],
+      "projectTypes": [],
+      "phases": [],
+      "platforms": [],
+      "riskTags": [],
+      "plane": "domain",
+      "discipline": "business-ops",
+      "family": "energy-procurement"
+    },
+    {
+      "name": "enterprise-agent-ops",
+      "aliases": [],
+      "projectTypes": [],
+      "phases": [],
+      "platforms": [],
+      "riskTags": [],
+      "plane": "domain",
+      "discipline": "ai-ml",
+      "family": "agent-systems"
+    },
+    {
+      "name": "ito-data-atlas-agent",
+      "aliases": [],
+      "projectTypes": [],
+      "phases": [],
+      "platforms": [],
+      "riskTags": [],
+      "plane": "domain",
+      "discipline": "ai-ml",
+      "family": "agent-systems"
+    },
+    {
+      "name": "error-handling",
+      "aliases": [],
+      "projectTypes": [],
+      "phases": [],
+      "platforms": [],
+      "riskTags": [],
+      "plane": "domain",
+      "discipline": "code-engineering",
+      "family": "code-quality"
+    },
+    {
+      "name": "product-capability",
+      "aliases": [],
+      "projectTypes": [],
+      "phases": [],
+      "platforms": [],
+      "riskTags": [],
+      "plane": "domain",
+      "discipline": "business-ops",
+      "family": "product-discovery"
+    },
+    {
+      "name": "content-hash-cache-pattern",
+      "aliases": [],
+      "projectTypes": [],
+      "phases": [],
+      "platforms": [],
+      "riskTags": [],
+      "plane": "domain",
+      "discipline": "backend-api",
+      "family": "service-implementation"
+    },
+    {
+      "name": "generate-project-plan",
+      "aliases": [],
+      "projectTypes": [],
+      "phases": [],
+      "platforms": [],
+      "riskTags": [],
+      "plane": "domain",
+      "discipline": "project-flow",
+      "family": "project-planning"
+    },
+    {
+      "name": "blueprint",
+      "aliases": [],
+      "projectTypes": [],
+      "phases": [],
+      "platforms": [],
+      "riskTags": [],
+      "plane": "domain",
+      "discipline": "project-flow",
+      "family": "project-planning"
+    },
+    {
+      "name": "ito-basket-compare",
+      "aliases": [],
+      "projectTypes": [],
+      "phases": [],
+      "platforms": [],
+      "riskTags": [],
+      "plane": "domain",
+      "discipline": "business-ops",
+      "family": "prediction-markets"
+    },
+    {
+      "name": "ito-market-intelligence",
+      "aliases": [],
+      "projectTypes": [],
+      "phases": [],
+      "platforms": [],
+      "riskTags": [],
+      "plane": "domain",
+      "discipline": "business-ops",
+      "family": "prediction-markets"
+    },
+    {
+      "name": "ito-trade-planner",
+      "aliases": [],
+      "projectTypes": [],
+      "phases": [],
+      "platforms": [],
+      "riskTags": [],
+      "plane": "domain",
+      "discipline": "business-ops",
+      "family": "prediction-markets"
+    },
+    {
+      "name": "prediction-market-oracle-research",
+      "aliases": [],
+      "projectTypes": [],
+      "phases": [],
+      "platforms": [],
+      "riskTags": [],
+      "plane": "domain",
+      "discipline": "business-ops",
+      "family": "prediction-markets"
+    },
+    {
+      "name": "prediction-market-risk-review",
+      "aliases": [],
+      "projectTypes": [],
+      "phases": [],
+      "platforms": [],
+      "riskTags": [],
+      "plane": "domain",
+      "discipline": "business-ops",
+      "family": "prediction-markets"
+    },
+    {
+      "name": "carrier-relationship-management",
+      "aliases": [],
+      "projectTypes": [],
+      "phases": [],
+      "platforms": [],
+      "riskTags": [],
+      "plane": "domain",
+      "discipline": "business-ops",
+      "family": "operations-logistics"
+    },
+    {
+      "name": "logistics-exception-management",
+      "aliases": [],
+      "projectTypes": [],
+      "phases": [],
+      "platforms": [],
+      "riskTags": [],
+      "plane": "domain",
+      "discipline": "business-ops",
+      "family": "operations-logistics"
+    },
+    {
+      "name": "production-scheduling",
+      "aliases": [],
+      "projectTypes": [],
+      "phases": [],
+      "platforms": [],
+      "riskTags": [],
+      "plane": "domain",
+      "discipline": "business-ops",
+      "family": "operations-logistics"
+    },
+    {
+      "name": "quality-nonconformance",
+      "aliases": [],
+      "projectTypes": [],
+      "phases": [],
+      "platforms": [],
+      "riskTags": [],
+      "plane": "domain",
+      "discipline": "business-ops",
+      "family": "operations-logistics"
+    },
+    {
+      "name": "ecc-tools-cost-audit",
+      "aliases": [],
+      "projectTypes": [],
+      "phases": [],
+      "platforms": [],
+      "riskTags": [],
+      "plane": "control",
+      "discipline": "project-flow",
+      "family": "skill-system"
+    },
+    {
+      "name": "automation-audit-ops",
+      "aliases": [],
+      "projectTypes": [],
+      "phases": [],
+      "platforms": [],
+      "riskTags": [],
+      "plane": "control",
+      "discipline": "project-flow",
+      "family": "skill-system"
+    },
+    {
+      "name": "supply-chain-risk-auditor",
+      "aliases": [],
+      "projectTypes": [],
+      "phases": [],
+      "platforms": [],
+      "riskTags": [],
+      "plane": "domain",
+      "discipline": "security-quality",
+      "family": "software-supply-chain"
+    },
+    {
+      "name": "security-ownership-map",
+      "aliases": [],
+      "projectTypes": [],
+      "phases": [],
+      "platforms": [],
+      "riskTags": [],
+      "plane": "domain",
+      "discipline": "security-quality",
+      "family": "software-supply-chain"
+    },
+    {
+      "name": "semgrep-rule-creator",
+      "aliases": [],
+      "projectTypes": [],
+      "phases": [],
+      "platforms": [],
+      "riskTags": [],
+      "plane": "domain",
+      "discipline": "security-quality",
+      "family": "static-analysis"
+    },
+    {
+      "name": "entry-point-analyzer",
+      "aliases": [],
+      "projectTypes": [],
+      "phases": [],
+      "platforms": [],
+      "riskTags": [],
+      "plane": "domain",
+      "discipline": "security-quality",
+      "family": "blockchain-security"
+    },
+    {
+      "name": "security-best-practices",
+      "aliases": [],
+      "projectTypes": [],
+      "phases": [],
+      "platforms": [],
+      "riskTags": [],
+      "plane": "domain",
+      "discipline": "security-quality",
+      "family": "security-review-methods"
+    },
+    {
+      "name": "security-awareness",
+      "aliases": [],
+      "projectTypes": [],
+      "phases": [],
+      "platforms": [],
+      "riskTags": [],
+      "plane": "domain",
+      "discipline": "security-quality",
+      "family": "security-config"
+    },
+    {
+      "name": "zeroize-audit",
+      "aliases": [],
+      "projectTypes": [],
+      "phases": [],
+      "platforms": [],
+      "riskTags": [],
+      "plane": "domain",
+      "discipline": "security-quality",
+      "family": "binary-cryptography-review"
+    },
+    {
+      "name": "codeql",
+      "aliases": [],
+      "projectTypes": [],
+      "phases": [],
+      "platforms": [],
+      "riskTags": [],
+      "plane": "domain",
+      "discipline": "security-quality",
+      "family": "static-analysis"
+    },
+    {
+      "name": "yara-rule-authoring",
+      "aliases": [],
+      "projectTypes": [],
+      "phases": [],
+      "platforms": [],
+      "riskTags": [],
+      "plane": "domain",
+      "discipline": "security-quality",
+      "family": "security-references"
+    },
+    {
+      "name": "security-review",
+      "aliases": [],
+      "projectTypes": [],
+      "phases": [],
+      "platforms": [],
+      "riskTags": [],
+      "plane": "domain",
+      "discipline": "security-quality",
+      "family": "security-review-methods"
+    },
+    {
+      "name": "security-threat-model",
+      "aliases": [],
+      "projectTypes": [],
+      "phases": [],
+      "platforms": [],
+      "riskTags": [],
+      "plane": "domain",
+      "discipline": "security-quality",
+      "family": "security-review-methods"
+    },
+    {
+      "name": "ghidra-headless",
+      "aliases": [],
+      "projectTypes": [],
+      "phases": [],
+      "platforms": [],
+      "riskTags": [],
+      "plane": "domain",
+      "discipline": "security-quality",
+      "family": "binary-cryptography-review"
+    },
+    {
+      "name": "cost-aware-llm-pipeline",
+      "aliases": [],
+      "projectTypes": [],
+      "phases": [],
+      "platforms": [],
+      "riskTags": [],
+      "plane": "domain",
+      "discipline": "ai-ml",
+      "family": "llm-integration"
+    },
+    {
+      "name": "mle-workflow",
+      "aliases": [],
+      "projectTypes": [],
+      "phases": [],
+      "platforms": [],
+      "riskTags": [],
+      "plane": "domain",
+      "discipline": "ai-ml",
+      "family": "ml-workflows"
+    },
+    {
+      "name": "canvas-design",
+      "aliases": [],
+      "projectTypes": [],
+      "phases": [],
+      "platforms": [],
+      "riskTags": [],
+      "plane": "domain",
+      "discipline": "documents-media",
+      "family": "creative-media"
+    },
+    {
+      "name": "openai-media",
+      "aliases": [],
+      "projectTypes": [],
+      "phases": [],
+      "platforms": [],
+      "riskTags": [],
+      "plane": "domain",
+      "discipline": "documents-media",
+      "family": "creative-media"
+    },
+    {
+      "name": "transcribe",
+      "aliases": [],
+      "projectTypes": [],
+      "phases": [],
+      "platforms": [],
+      "riskTags": [],
+      "plane": "domain",
+      "discipline": "documents-media",
+      "family": "audio-speech"
+    },
+    {
+      "name": "drama",
+      "aliases": [],
+      "projectTypes": [],
+      "phases": [],
+      "platforms": [],
+      "riskTags": [],
+      "plane": "domain",
+      "discipline": "documents-media",
+      "family": "video-motion"
+    },
+    {
+      "name": "ui-demo",
+      "aliases": [],
+      "projectTypes": [],
+      "phases": [],
+      "platforms": [],
+      "riskTags": [],
+      "plane": "domain",
+      "discipline": "documents-media",
+      "family": "video-motion"
+    },
+    {
+      "name": "regex-vs-llm-structured-text",
+      "aliases": [],
+      "projectTypes": [],
+      "phases": [],
+      "platforms": [],
+      "riskTags": [],
+      "plane": "domain",
+      "discipline": "data-database",
+      "family": "data-processing"
+    },
+    {
+      "name": "figma",
+      "aliases": [],
+      "projectTypes": [],
+      "phases": [],
+      "platforms": [],
+      "riskTags": [],
+      "plane": "domain",
+      "discipline": "frontend-ui",
+      "family": "design-system"
+    },
+    {
+      "name": "product-description-generator",
+      "aliases": [],
+      "projectTypes": [],
+      "phases": [],
+      "platforms": [],
+      "riskTags": [],
+      "plane": "domain",
+      "discipline": "business-ops",
+      "family": "content-marketing"
+    },
+    {
+      "name": "seo",
+      "aliases": [],
+      "projectTypes": [],
+      "phases": [],
+      "platforms": [],
+      "riskTags": [],
+      "plane": "domain",
+      "discipline": "business-ops",
+      "family": "content-marketing"
+    },
+    {
+      "name": "connections-optimizer",
+      "aliases": [],
+      "projectTypes": [],
+      "phases": [],
+      "platforms": [],
+      "riskTags": [],
+      "plane": "domain",
+      "discipline": "business-ops",
+      "family": "professional-network"
+    },
+    {
+      "name": "pubmed-database",
+      "aliases": [],
+      "projectTypes": [],
+      "phases": [],
+      "platforms": [],
+      "riskTags": [],
+      "plane": "domain",
+      "discipline": "research-knowledge",
+      "family": "scholarly-research"
+    },
+    {
+      "name": "tool-session-optimizer",
+      "aliases": [],
+      "projectTypes": [],
+      "phases": [],
+      "platforms": [],
+      "riskTags": [],
+      "plane": "control",
+      "discipline": "project-flow",
+      "family": "tool-routing"
+    },
+    {
+      "name": "unified-notifications-ops",
+      "aliases": [],
+      "projectTypes": [],
+      "phases": [],
+      "platforms": [],
+      "riskTags": [],
+      "plane": "domain",
+      "discipline": "business-ops",
+      "family": "workplace-connectors"
+    },
+    {
+      "name": "linear",
+      "aliases": [],
+      "projectTypes": [],
+      "phases": [],
+      "platforms": [],
+      "riskTags": [],
+      "plane": "domain",
+      "discipline": "business-ops",
+      "family": "workplace-connectors"
+    },
+    {
+      "name": "winui-app",
+      "aliases": [],
+      "projectTypes": [],
+      "phases": [],
+      "platforms": [],
+      "riskTags": [],
+      "plane": "domain",
+      "discipline": "browser-desktop",
+      "family": "desktop-app-development"
+    },
+    {
+      "name": "gh-address-comments",
+      "aliases": [],
+      "projectTypes": [],
+      "phases": [],
+      "platforms": [],
+      "riskTags": [],
+      "plane": "domain",
+      "discipline": "project-flow",
+      "family": "repo-execution"
+    },
+    {
+      "name": "yeet",
+      "aliases": [],
+      "projectTypes": [],
+      "phases": [],
+      "platforms": [],
+      "riskTags": [],
+      "plane": "domain",
+      "discipline": "project-flow",
+      "family": "repo-execution"
+    },
+    {
+      "name": "latency-critical-systems",
+      "aliases": [],
+      "projectTypes": [],
+      "phases": [],
+      "platforms": [],
+      "riskTags": [],
+      "plane": "domain",
+      "discipline": "devops-runtime",
+      "family": "performance-reliability"
+    },
+    {
+      "name": "render-deploy",
+      "aliases": [],
+      "projectTypes": [],
+      "phases": [],
+      "platforms": [],
+      "riskTags": [],
+      "plane": "domain",
+      "discipline": "devops-runtime",
+      "family": "deployment-runtime"
+    },
+    {
+      "name": "docker-patterns",
+      "aliases": [],
+      "projectTypes": [],
+      "phases": [],
+      "platforms": [],
+      "riskTags": [],
+      "plane": "domain",
+      "discipline": "devops-runtime",
+      "family": "deployment-runtime"
+    },
+    {
+      "name": "science-illustration-skill",
+      "aliases": [],
+      "projectTypes": [],
+      "phases": [],
+      "platforms": [],
+      "riskTags": [],
+      "plane": "domain",
+      "discipline": "research-knowledge",
+      "family": "scientific-figures"
+    },
+    {
+      "name": "sentry",
+      "aliases": [],
+      "projectTypes": [],
+      "phases": [],
+      "platforms": [],
+      "riskTags": [],
+      "plane": "domain",
+      "discipline": "devops-runtime",
+      "family": "observability"
+    },
+    {
+      "name": "gget",
+      "aliases": [],
+      "projectTypes": [],
+      "phases": [],
+      "platforms": [],
+      "riskTags": [],
+      "plane": "domain",
+      "discipline": "research-knowledge",
+      "family": "bioinformatics-retrieval"
+    },
+    {
+      "name": "uspto-database",
+      "aliases": [],
+      "projectTypes": [],
+      "phases": [],
+      "platforms": [],
+      "riskTags": [],
+      "plane": "domain",
+      "discipline": "research-knowledge",
+      "family": "ip-records"
+    },
+    {
+      "name": "perl-engineering",
+      "aliases": [],
+      "projectTypes": [],
+      "phases": [],
+      "platforms": [],
+      "riskTags": [],
+      "plane": "domain",
+      "discipline": "code-engineering",
+      "family": "language-engineering"
+    },
+    {
+      "name": "dotnet-patterns",
+      "aliases": [],
+      "projectTypes": [],
+      "phases": [],
+      "platforms": [],
+      "riskTags": [],
+      "plane": "domain",
+      "discipline": "code-engineering",
+      "family": "language-engineering"
+    },
+    {
+      "name": "evm-token-decimals",
+      "aliases": [],
+      "projectTypes": [],
+      "phases": [],
+      "platforms": [],
+      "riskTags": [],
+      "plane": "domain",
+      "discipline": "code-engineering",
+      "family": "blockchain-computation"
+    },
+    {
+      "name": "frontend-design",
+      "aliases": [],
+      "projectTypes": [],
+      "phases": [],
+      "platforms": [],
+      "riskTags": [],
+      "plane": "domain",
+      "discipline": "frontend-ui",
+      "family": "visual-design"
+    },
+    {
+      "name": "frontend-skill",
+      "aliases": [],
+      "projectTypes": [],
+      "phases": [],
+      "platforms": [],
+      "riskTags": [],
+      "plane": "domain",
+      "discipline": "frontend-ui",
+      "family": "visual-design"
+    },
+    {
+      "name": "article-writing",
+      "aliases": [],
+      "projectTypes": [],
+      "phases": [],
+      "platforms": [],
+      "riskTags": [],
+      "plane": "domain",
+      "discipline": "documents-media",
+      "family": "prose-writing"
+    },
+    {
+      "name": "caveman",
+      "aliases": [],
+      "projectTypes": [],
+      "phases": [],
+      "platforms": [],
+      "riskTags": [],
+      "plane": "domain",
+      "discipline": "documents-media",
+      "family": "prose-writing"
+    },
+    {
+      "name": "iterative-retrieval",
+      "aliases": [],
+      "projectTypes": [],
+      "phases": [],
+      "platforms": [],
+      "riskTags": [],
+      "plane": "control",
+      "discipline": "project-flow",
+      "family": "context-retrieval"
+    },
+    {
+      "name": "jupyter-notebook",
+      "aliases": [],
+      "projectTypes": [],
+      "phases": [],
+      "platforms": [],
+      "riskTags": [],
+      "plane": "domain",
+      "discipline": "research-knowledge",
+      "family": "research-production"
+    },
+    {
+      "name": "lead-intelligence",
+      "aliases": [],
+      "projectTypes": [],
+      "phases": [],
+      "platforms": [],
+      "riskTags": [],
+      "plane": "domain",
+      "discipline": "business-ops",
+      "family": "customer-revenue"
+    },
+    {
+      "name": "hipaa-compliance",
+      "aliases": [],
+      "projectTypes": [],
+      "phases": [],
+      "platforms": [],
+      "riskTags": [],
+      "plane": "domain",
+      "discipline": "security-quality",
+      "family": "compliance-risk"
+    },
+    {
+      "name": "portrait-retouch-qc",
+      "aliases": [],
+      "projectTypes": [],
+      "phases": [],
+      "platforms": [],
+      "riskTags": [],
+      "plane": "domain",
+      "discipline": "documents-media",
+      "family": "image-production"
+    },
+    {
+      "name": "ralphinho-rfc-pipeline",
+      "aliases": [],
+      "projectTypes": [],
+      "phases": [],
+      "platforms": [],
+      "riskTags": [],
+      "plane": "control",
+      "discipline": "project-flow",
+      "family": "project-control"
+    },
+    {
+      "name": "notion-workflows",
+      "aliases": [],
+      "projectTypes": [],
+      "phases": [],
+      "platforms": [],
+      "riskTags": [],
+      "plane": "domain",
+      "discipline": "business-ops",
+      "family": "notion-workflows"
+    },
+    {
+      "name": "notion-knowledge-capture",
+      "aliases": [],
+      "projectTypes": [],
+      "phases": [],
+      "platforms": [],
+      "riskTags": [],
+      "plane": "domain",
+      "discipline": "business-ops",
+      "family": "notion-workflows"
+    },
+    {
+      "name": "notion-meeting-intelligence",
+      "aliases": [],
+      "projectTypes": [],
+      "phases": [],
+      "platforms": [],
+      "riskTags": [],
+      "plane": "domain",
+      "discipline": "business-ops",
+      "family": "notion-workflows"
+    },
+    {
+      "name": "notion-research-documentation",
+      "aliases": [],
+      "projectTypes": [],
+      "phases": [],
+      "platforms": [],
+      "riskTags": [],
+      "plane": "domain",
+      "discipline": "business-ops",
+      "family": "notion-workflows"
+    },
+    {
+      "name": "notion-spec-to-implementation",
+      "aliases": [],
+      "projectTypes": [],
+      "phases": [],
+      "platforms": [],
+      "riskTags": [],
+      "plane": "domain",
+      "discipline": "business-ops",
+      "family": "notion-workflows"
+    },
+    {
+      "name": "nature-figure",
+      "aliases": [],
+      "projectTypes": [],
+      "phases": [],
+      "platforms": [],
+      "riskTags": [],
+      "plane": "domain",
+      "discipline": "research-knowledge",
+      "family": "scientific-figures"
+    },
+    {
+      "name": "research-paper-figures",
+      "aliases": [],
+      "projectTypes": [],
+      "phases": [],
+      "platforms": [],
+      "riskTags": [],
+      "plane": "domain",
+      "discipline": "research-knowledge",
+      "family": "scientific-figures"
+    },
+    {
+      "name": "windows-desktop-e2e",
+      "aliases": [],
+      "projectTypes": [],
+      "phases": [],
+      "platforms": [],
+      "riskTags": [],
+      "plane": "domain",
+      "discipline": "browser-desktop",
+      "family": "desktop-testing"
+    },
+    {
+      "name": "qa-methodology",
+      "aliases": [],
+      "projectTypes": [],
+      "phases": [],
+      "platforms": [],
+      "riskTags": [],
+      "plane": "domain",
+      "discipline": "security-quality",
+      "family": "quality-testing"
+    },
+    {
+      "name": "sarif-parsing",
+      "aliases": [],
+      "projectTypes": [],
+      "phases": [],
+      "platforms": [],
+      "riskTags": [],
+      "discipline": "security-quality",
+      "family": "static-analysis"
+    },
+    {
+      "name": "differential-review",
+      "aliases": [],
+      "projectTypes": [],
+      "phases": [],
+      "platforms": [],
+      "riskTags": [],
+      "discipline": "security-quality",
+      "family": "security-review-methods"
+    },
+    {
+      "name": "fp-check",
+      "aliases": [],
+      "projectTypes": [],
+      "phases": [],
+      "platforms": [],
+      "riskTags": [],
+      "discipline": "security-quality",
+      "family": "security-review-methods"
+    },
+    {
+      "name": "variant-analysis",
+      "aliases": [],
+      "projectTypes": [],
+      "phases": [],
+      "platforms": [],
+      "riskTags": [],
+      "discipline": "security-quality",
+      "family": "security-review-methods"
+    },
+    {
+      "name": "constant-time-analysis",
+      "aliases": [],
+      "projectTypes": [],
+      "phases": [],
+      "platforms": [],
+      "riskTags": [],
+      "discipline": "security-quality",
+      "family": "binary-cryptography-review"
+    },
+    {
+      "name": "security-bounty-hunter",
+      "aliases": [],
+      "projectTypes": [],
+      "phases": [],
+      "platforms": [],
+      "riskTags": [],
+      "discipline": "security-quality",
+      "family": "security-references"
+    },
+    {
+      "name": "wooyun-legacy",
+      "aliases": [],
+      "projectTypes": [],
+      "phases": [],
+      "platforms": [],
+      "riskTags": [],
+      "discipline": "security-quality",
+      "family": "security-references"
+    },
+    {
+      "name": "defi-amm-security",
+      "aliases": [],
+      "projectTypes": [],
+      "phases": [],
+      "platforms": [],
+      "riskTags": [],
+      "discipline": "security-quality",
+      "family": "blockchain-security"
+    },
+    {
+      "name": "scv-scan",
+      "aliases": [],
+      "projectTypes": [],
+      "phases": [],
+      "platforms": [],
+      "riskTags": [],
+      "discipline": "security-quality",
+      "family": "blockchain-security"
+    },
+    {
+      "name": "llm-trading-agent-security",
+      "aliases": [],
+      "projectTypes": [],
+      "phases": [],
+      "platforms": [],
+      "riskTags": [],
+      "discipline": "security-quality",
+      "family": "blockchain-security"
+    },
+    {
+      "name": "cpp-engineering",
+      "aliases": [],
+      "projectTypes": [],
+      "phases": [],
+      "platforms": [],
+      "riskTags": [],
+      "discipline": "code-engineering",
+      "family": "language-engineering"
+    },
+    {
+      "name": "go-engineering",
+      "aliases": [],
+      "projectTypes": [],
+      "phases": [],
+      "platforms": [],
+      "riskTags": [],
+      "discipline": "code-engineering",
+      "family": "language-engineering"
+    },
+    {
+      "name": "python-engineering",
+      "aliases": [],
+      "projectTypes": [],
+      "phases": [],
+      "platforms": [],
+      "riskTags": [],
+      "discipline": "code-engineering",
+      "family": "language-engineering"
+    },
+    {
+      "name": "rust-engineering",
+      "aliases": [],
+      "projectTypes": [],
+      "phases": [],
+      "platforms": [],
+      "riskTags": [],
+      "discipline": "code-engineering",
+      "family": "language-engineering"
+    },
+    {
+      "name": "blender-motion-state-inspection",
+      "aliases": [],
+      "projectTypes": [],
+      "phases": [],
+      "platforms": [],
+      "riskTags": [],
+      "discipline": "documents-media",
+      "family": "media-inspection"
+    },
+    {
+      "name": "video-interaction-mapper",
+      "aliases": [],
+      "projectTypes": [],
+      "phases": [],
+      "platforms": [],
+      "riskTags": [],
+      "discipline": "frontend-ui",
+      "family": "interaction-documentation"
+    },
+    {
+      "name": "videodb",
+      "aliases": [],
+      "projectTypes": [],
+      "phases": [],
+      "platforms": [],
+      "riskTags": [],
+      "discipline": "documents-media",
+      "family": "media-inspection"
+    },
+    {
+      "name": "cli-creator",
+      "aliases": [],
+      "projectTypes": [],
+      "phases": [],
+      "platforms": [],
+      "riskTags": [],
+      "discipline": "code-engineering",
+      "family": "cli-engineering"
+    },
+    {
+      "name": "x-api",
+      "aliases": [],
+      "projectTypes": [],
+      "phases": [],
+      "platforms": [],
+      "riskTags": [],
+      "discipline": "backend-api",
+      "family": "platform-api"
+    },
+    {
+      "name": "java-coding-standards",
+      "aliases": [],
+      "projectTypes": [],
+      "phases": [],
+      "platforms": [],
+      "riskTags": [],
+      "discipline": "code-engineering",
+      "family": "language-engineering"
+    },
+    {
+      "name": "audit-context-building",
+      "aliases": [],
+      "projectTypes": [],
+      "phases": [],
+      "platforms": [],
+      "riskTags": [],
+      "discipline": "security-quality",
+      "family": "security-review-methods"
+    },
+    {
+      "name": "nodejs-keccak256",
+      "aliases": [],
+      "projectTypes": [],
+      "phases": [],
+      "platforms": [],
+      "riskTags": [],
+      "discipline": "code-engineering",
+      "family": "blockchain-computation"
+    },
+    {
+      "name": "dashboard-builder",
+      "aliases": [],
+      "projectTypes": [],
+      "phases": [],
+      "platforms": [],
+      "riskTags": [],
+      "discipline": "devops-runtime",
+      "family": "observability"
+    },
+    {
+      "name": "angular-developer",
+      "aliases": [],
+      "projectTypes": [],
+      "phases": [],
+      "platforms": [],
+      "riskTags": [],
+      "discipline": "frontend-ui",
+      "family": "web-frameworks"
+    },
+    {
+      "name": "react-engineering",
+      "aliases": [],
+      "projectTypes": [],
+      "phases": [],
+      "platforms": [],
+      "riskTags": [],
+      "discipline": "frontend-ui",
+      "family": "web-frameworks"
+    },
+    {
+      "name": "motion-ui",
+      "aliases": [],
+      "projectTypes": [],
+      "phases": [],
+      "platforms": [],
+      "riskTags": [],
+      "discipline": "frontend-ui",
+      "family": "web-motion"
+    },
+    {
+      "name": "logo-generator",
+      "aliases": [],
+      "projectTypes": [],
+      "phases": [],
+      "platforms": [],
+      "riskTags": [],
+      "discipline": "documents-media",
+      "family": "brand-identity"
+    },
+    {
+      "name": "ui-ux-pro-max",
+      "aliases": [],
+      "projectTypes": [],
+      "phases": [],
+      "platforms": [],
+      "riskTags": [],
+      "discipline": "frontend-ui",
+      "family": "visual-design-reference"
+    },
+    {
+      "name": "firebase-apk-scanner",
+      "aliases": [],
+      "projectTypes": [],
+      "phases": [],
+      "platforms": [],
+      "riskTags": [],
+      "discipline": "security-quality",
+      "family": "mobile-app-security"
+    },
+    {
+      "name": "project-readme-writer",
+      "aliases": [],
+      "projectTypes": [],
+      "phases": [],
+      "platforms": [],
+      "riskTags": [],
+      "discipline": "project-flow",
+      "family": "project-documentation"
+    },
+    {
+      "name": "ffuf-web-fuzzing",
+      "aliases": [],
+      "projectTypes": [],
+      "phases": [],
+      "platforms": [],
+      "riskTags": [],
+      "discipline": "security-quality",
+      "family": "web-security-review"
+    },
+    {
+      "name": "fsharp-testing",
+      "aliases": [],
+      "projectTypes": [],
+      "phases": [],
+      "platforms": [],
+      "riskTags": [],
+      "discipline": "security-quality",
+      "family": "quality-testing"
+    },
+    {
+      "name": "img2threejs",
+      "aliases": [],
+      "projectTypes": [],
+      "phases": [],
+      "platforms": [],
+      "riskTags": [],
+      "discipline": "frontend-ui",
+      "family": "web-3d-modeling"
+    },
+    {
+      "name": "experiment-report-writing",
+      "discipline": "research-knowledge",
+      "family": "coursework-writing",
+      "aliases": [],
+      "projectTypes": [
+        "coursework"
+      ],
+      "phases": [],
+      "platforms": [],
+      "riskTags": []
+    },
+    {
+      "name": "workspace-surface-audit",
+      "plane": "control",
+      "discipline": "project-flow",
+      "family": "skill-system",
+      "aliases": [],
+      "projectTypes": [],
+      "phases": [],
+      "platforms": [],
+      "riskTags": []
+    },
+    {
+      "name": "work-handoff",
+      "plane": "control",
+      "discipline": "project-flow",
+      "family": "continuity-memory",
+      "aliases": [],
+      "projectTypes": [],
+      "phases": [],
+      "platforms": [],
+      "riskTags": []
+    },
+    {
+      "name": "market-research",
+      "plane": "domain",
+      "discipline": "business-ops",
+      "family": "market-research",
+      "aliases": [],
+      "projectTypes": [],
+      "phases": [],
+      "platforms": [],
+      "riskTags": []
+    },
+    {
+      "name": "social-graph-ranker",
+      "plane": "domain",
+      "discipline": "business-ops",
+      "family": "professional-network",
+      "aliases": [],
+      "projectTypes": [],
+      "phases": [],
+      "platforms": [],
+      "riskTags": []
+    },
+    {
+      "name": "e2e-testing",
+      "plane": "domain",
+      "discipline": "security-quality",
+      "family": "quality-testing",
+      "aliases": [],
+      "projectTypes": [],
+      "phases": [],
+      "platforms": [],
+      "riskTags": []
+    },
+    {
+      "name": "csharp-testing",
+      "plane": "domain",
+      "discipline": "security-quality",
+      "family": "quality-testing",
+      "aliases": [],
+      "projectTypes": [],
+      "phases": [],
+      "platforms": [],
+      "riskTags": []
+    },
+    {
+      "name": "tdd-workflow",
+      "plane": "domain",
+      "discipline": "security-quality",
+      "family": "quality-testing",
+      "aliases": [],
+      "projectTypes": [],
+      "phases": [],
+      "platforms": [],
+      "riskTags": []
+    },
+    {
+      "name": "artifact-tool-excel-legacy",
+      "plane": "domain",
+      "discipline": "documents-media",
+      "family": "spreadsheets",
+      "aliases": [],
+      "projectTypes": [],
+      "phases": [],
+      "platforms": [],
+      "riskTags": []
+    },
+    {
+      "name": "python-spreadsheet-fallback",
+      "plane": "domain",
+      "discipline": "documents-media",
+      "family": "spreadsheets",
+      "aliases": [],
+      "projectTypes": [],
+      "phases": [],
+      "platforms": [],
+      "riskTags": []
+    },
+    {
+      "name": "office-quality-gate",
+      "plane": "domain",
+      "discipline": "documents-media",
+      "family": "office-quality",
+      "aliases": [],
+      "projectTypes": [],
+      "phases": [],
+      "platforms": [],
+      "riskTags": []
+    },
+    {
+      "name": "office-remediator",
+      "plane": "domain",
+      "discipline": "documents-media",
+      "family": "office-quality",
+      "aliases": [],
+      "projectTypes": [],
+      "phases": [],
+      "platforms": [],
+      "riskTags": []
+    },
+    {
+      "name": "fal-ai-media",
+      "plane": "domain",
+      "discipline": "documents-media",
+      "family": "creative-media",
+      "aliases": [],
+      "projectTypes": [],
+      "phases": [],
+      "platforms": [],
+      "riskTags": []
+    },
+    {
+      "name": "design",
+      "plane": "domain",
+      "discipline": "documents-media",
+      "family": "brand-identity",
+      "aliases": [],
+      "projectTypes": [],
+      "phases": [],
+      "platforms": [],
+      "riskTags": []
+    },
+    {
+      "name": "unity-animation",
+      "plane": "domain",
+      "discipline": "mobile-interactive",
+      "family": "unity-engineering",
+      "aliases": [],
+      "projectTypes": [],
+      "phases": [],
+      "platforms": [],
+      "riskTags": []
+    },
+    {
+      "name": "unity-build-pipeline",
+      "plane": "domain",
+      "discipline": "mobile-interactive",
+      "family": "unity-engineering",
+      "aliases": [],
+      "projectTypes": [],
+      "phases": [],
+      "platforms": [],
+      "riskTags": []
+    },
+    {
+      "name": "unity-input-system",
+      "plane": "domain",
+      "discipline": "mobile-interactive",
+      "family": "unity-engineering",
+      "aliases": [],
+      "projectTypes": [],
+      "phases": [],
+      "platforms": [],
+      "riskTags": []
+    },
+    {
+      "name": "unity-navmesh",
+      "plane": "domain",
+      "discipline": "mobile-interactive",
+      "family": "unity-engineering",
+      "aliases": [],
+      "projectTypes": [],
+      "phases": [],
+      "platforms": [],
+      "riskTags": []
+    },
+    {
+      "name": "unity-physics",
+      "plane": "domain",
+      "discipline": "mobile-interactive",
+      "family": "unity-engineering",
+      "aliases": [],
+      "projectTypes": [],
+      "phases": [],
+      "platforms": [],
+      "riskTags": []
+    },
+    {
+      "name": "unity-scriptableobjects",
+      "plane": "domain",
+      "discipline": "mobile-interactive",
+      "family": "unity-engineering",
+      "aliases": [],
+      "projectTypes": [],
+      "phases": [],
+      "platforms": [],
+      "riskTags": []
+    },
+    {
+      "name": "unity-tilemap-2d",
+      "plane": "domain",
+      "discipline": "mobile-interactive",
+      "family": "unity-engineering",
+      "aliases": [],
+      "projectTypes": [],
+      "phases": [],
+      "platforms": [],
+      "riskTags": []
+    },
+    {
+      "name": "code-tour",
+      "plane": "domain",
+      "discipline": "code-engineering",
+      "family": "code-understanding",
+      "aliases": [],
+      "projectTypes": [],
+      "phases": [],
+      "platforms": [],
+      "riskTags": []
+    },
+    {
+      "name": "software-development-workflow",
+      "plane": "control",
+      "discipline": "project-flow",
+      "family": "project-control",
+      "aliases": [],
+      "projectTypes": [],
+      "platforms": [],
+      "phases": [],
+      "riskTags": [],
+      "intake": {
+        "description": "为需要跨阶段推进的软件任务选择当前工作流，衔接需求、设计、开发、交付和验收。已有单阶段任务直接走对应专项。",
+        "sha256": "2a6ea636405da8b03c31ffa9cb932a9f40b347775f07a0f21ace8d2355cc5b6d"
+      }
+    }
+  ]
+}
