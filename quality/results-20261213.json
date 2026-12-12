@@ -1,0 +1,225 @@
+{
+  "release": "2026-12-13",
+  "scope": "Deterministic retrieval, metadata and synthetic hook fixtures. No model outcome score.",
+  "baseline": "aaf1a3f",
+  "catalog": {
+    "active": 15,
+    "onDemand": 286,
+    "preserved": 300
+  },
+  "windowsFirstBuild": {
+    "before": {
+      "canonicalPath": 19,
+      "trigger": 11,
+      "searchDescription": 299
+    },
+    "after": {
+      "canonicalPath": 0,
+      "trigger": 0,
+      "searchDescription": 0
+    },
+    "allRowsEqual": true
+  },
+  "fixedCases": {
+    "before": 4,
+    "after": 10,
+    "total": 10
+  },
+  "families": {
+    "before": 97,
+    "previousEmpty": 28,
+    "after": 98,
+    "empty": 0
+  },
+  "checks": {
+    "search": {
+      "passed": 138,
+      "failed": 0,
+      "retrievalCases": 36,
+      "hitAt3": 1
+    },
+    "routing": {
+      "passed": 111,
+      "failed": 0,
+      "promptCount": 51
+    },
+    "context": {
+      "passed": 17,
+      "failed": 0
+    },
+    "capabilities": {
+      "failed": 0,
+      "retrievalCases": 21,
+      "hitAt3": 1
+    },
+    "common": {
+      "passed": 10,
+      "failed": 0
+    },
+    "modelContext": {
+      "passed": 15,
+      "failed": 0
+    },
+    "activityFixtures": {
+      "passed": 4,
+      "failed": 0
+    }
+  },
+  "mcpUnitTests": 5,
+  "scenarios": [
+    {
+      "task": "老板现在用Excel管仓库，首版做什么才值得他换过来？",
+      "acceptable": [
+        "product-discovery"
+      ],
+      "before": [
+        "product-discovery",
+        "android-clean-architecture",
+        "security-threat-model"
+      ],
+      "after": [
+        "product-discovery"
+      ],
+      "passed": true
+    },
+    {
+      "task": "收货要在三个页面来回跳，能不能让我扫完一件直接扫下一件？",
+      "acceptable": [
+        "interaction-design"
+      ],
+      "before": [
+        "prompt-optimizer",
+        "frontend-design",
+        "answer-me-with-html"
+      ],
+      "after": [
+        "interaction-design"
+      ],
+      "passed": true
+    },
+    {
+      "task": "这个后台长得太像模板了，帮我重新定一套视觉风格",
+      "acceptable": [
+        "frontend-design"
+      ],
+      "before": [
+        "impeccable",
+        "frontend-design",
+        "unity-input-system"
+      ],
+      "after": [
+        "frontend-design"
+      ],
+      "passed": true
+    },
+    {
+      "task": "原来的布局保留，表格太挤了，金额看着不齐，调舒服点",
+      "acceptable": [
+        "impeccable"
+      ],
+      "before": [
+        "autocad-cad-homework",
+        "ui-to-vue",
+        "uspto-database"
+      ],
+      "after": [
+        "impeccable"
+      ],
+      "passed": true
+    },
+    {
+      "task": "微信开发者工具里正常，真机点保存一直转圈",
+      "acceptable": [
+        "wechat-miniprogram-engineering"
+      ],
+      "before": [
+        "wechat-miniprogram-engineering",
+        "save-systems",
+        "unity-csharp-scripting"
+      ],
+      "after": [
+        "wechat-miniprogram-engineering",
+        "save-systems",
+        "unity-csharp-scripting"
+      ],
+      "passed": true
+    },
+    {
+      "task": "Spring Boot 入库接口超时后重试，库存加了两回，帮我修好",
+      "acceptable": [
+        "springboot-engineering"
+      ],
+      "before": [
+        "springboot-engineering",
+        "jpa-patterns",
+        "java-coding-standards"
+      ],
+      "after": [
+        "springboot-engineering",
+        "jpa-patterns",
+        "java-coding-standards"
+      ],
+      "passed": true
+    },
+    {
+      "task": "服务器上已经发了新版，客户打开还是昨天的页面，帮我查原因",
+      "acceptable": [
+        "deployment-patterns",
+        "systematic-debugging"
+      ],
+      "before": [
+        "backend-patterns",
+        "cn-natural-business-writing",
+        "frontend-design"
+      ],
+      "after": [
+        "deployment-patterns"
+      ],
+      "passed": true
+    },
+    {
+      "task": "这个版本能让客户明天直接用了么，替我把关键业务跑一遍",
+      "acceptable": [
+        "evidence-based-acceptance",
+        "qa-methodology",
+        "e2e-testing"
+      ],
+      "before": [
+        "prompt-optimizer",
+        "cn-natural-business-writing",
+        "yeet"
+      ],
+      "after": [
+        "evidence-based-acceptance"
+      ],
+      "passed": true
+    },
+    {
+      "task": "把现有 PPT 放进百度网盘那个文件夹，里面的动画要保留",
+      "acceptable": [
+        "skip"
+      ],
+      "before": [
+        "impeccable",
+        "apply-design-system",
+        "prompt-optimizer"
+      ],
+      "after": [],
+      "passed": true
+    },
+    {
+      "task": "帮我做个能给店员用的收银系统，从功能规划到上线验收",
+      "acceptable": [
+        "software-development-workflow",
+        "product-discovery"
+      ],
+      "before": [
+        "evidence-based-acceptance"
+      ],
+      "after": [
+        "software-development-workflow"
+      ],
+      "passed": true
+    }
+  ]
+}

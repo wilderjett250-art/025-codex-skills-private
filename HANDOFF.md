@@ -1,6 +1,11 @@
 # Toolkit handoff
 
-## Current resume card — 2026-12-01
+## 2026-12-13 私有维护版
+
+先看[改进记录](quality/CHANGELOG.md)和[逐题对照](quality/results-20261213.json)。运行 `node scripts/check-quality.mjs` 核对当前版本。下一个实际产品任务按[体验对照](skill-library/leaves/software-development-workflow/references/experience.md)保留用户任务、目标和中断恢复，完成后再判断改善。当前自动检查只覆盖检索、目录、引用、合成事件和本地诊断规则。
+
+
+## Previous resume card — 2026-12-01
 
 - Read the [testing workflow](skills/evidence-based-acceptance/references/testing/WORKFLOW.md) and select the current verification step. Whole-product launch decisions use the [release gate](skills/evidence-based-acceptance/references/testing/release-acceptance.md).
 - Check the installed lookup for 软件开发能力/上线验收, then try a concrete release-acceptance request. The workflow starts from evidence for the requested release and reports any unverified target.

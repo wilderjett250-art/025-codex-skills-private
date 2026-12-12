@@ -2,14 +2,20 @@
 
 > 这是一套可一键安装的 Codex Skill、MCP 配置和按需能力路由工具。
 
+## 本次改进 · 2026-12-13
+
+[改了什么、通过条件和未验证项](quality/CHANGELOG.md) · [逐题对照](quality/results-20261213.json) · [软件开发六阶段](skill-library/leaves/software-development-workflow/SKILL.md) · [工具可用性诊断](skill-library/scripts/mcp-health.py)
+
+在仓库根目录运行 `node scripts/check-quality.mjs` 可以离线检查这个版本。加上 `--installed <Codex 根目录>` 可对照本机实际入口、索引和本次发布文件。两种方式都不调用大模型。
+
 ## 项目内容
 
-- 10 个常驻 Skill 提供精确入口；292 个按需 Skill 保存在冷库中。
-- 元数据检索最多返回 3 个候选，只在选定后读取完整 Skill；本地读取器可记录元数据级的加载次数。
+- 301 个个人 Skill 分为 15 个直接入口和 286 个按需入口。另有 7 个旧入口保留在 `optional-legacy/`，不进默认目录。
+- 元数据检索默认返回 3 个候选。按分类浏览支持分页，模型可按目标继续查找。只在选定专项后读取正文。
 - 33 个非知识库 MCP 条目按照开发、研究、设计、视频和工程场景分组；另附本机启停状态的无凭证快照。
 - 25 个插件预设用于恢复对应的官方能力来源。
 - Windows 和 macOS 安装器会备份同名配置并完成安装。
-- `presets/global/` 提供最新全局规则、无凭证 Codex 设置和元数据统计 Hook 模板。
+- `presets/global/` 提供历史版全局规则模板、无凭证 Codex 设置和元数据统计 Hook 模板。
 
 ## Windows 安装
 
@@ -62,7 +68,7 @@ powershell.exe -NoProfile -ExecutionPolicy Bypass -File .\scripts\install.ps1 -P
 保留一套公共库和原有二级路由。安装 Skill Library 后，在 Windows 上运行：
 
 ```powershell
-node "$env:USERPROFILE/.codex/skill-library/scripts/install-model-hooks.mjs" --backup-root I:/codex-backups/model-routing
+node "$env:USERPROFILE/.codex/skill-library/scripts/install-model-hooks.mjs" --backup-root "<approved-backup-directory>"
 ```
 
 自定义 `CODEX_HOME` 时传入 `--target <codex-home>`；macOS 使用同一 Node 脚本，将备份目录换成批准的位置。安装器校验旧 `hooks.json` 的精确备份，仅合并自己的两个钩子，保留其他钩子和禁用设置，不复制信任哈希。
@@ -110,8 +116,8 @@ node <codex-home>/skill-library/scripts/read-skill.mjs davinci-resolve-color
 
 ## 项目结构
 
-- `skills/` 保存 10 个常驻 Skill。
-- `skill-library/` 保存 292 个按需 Skill、目录和路由脚本。
+- `skills/` 保存 15 个直接入口。
+- `skill-library/` 保存 286 个按需 Skill、目录和路由脚本。
 - `mcp/` 保存 MCP Catalog 和 Profile。
 - `presets/` 保存插件来源预设。
 - `presets/global/` 保存全局规则、无凭证设置及统计 Hook 模板。
@@ -138,7 +144,7 @@ node <codex-home>/skill-library/scripts/read-skill.mjs davinci-resolve-color
 
 在 Codex 中用 `$evidence-based-acceptance` 验收当前产品，或按需检索「软件开发能力/上线验收」。先确认目标版本和环境，再核对实际业务路径、权限、数据与恢复证据。发布前和发布后分别给通过、待验证或失败结论。
 
-[测试工作流](skills/evidence-based-acceptance/references/testing/WORKFLOW.md) · [上线验收规则](skills/evidence-based-acceptance/references/testing/release-acceptance.md)
+[测试工作流](skill-library/leaves/software-development-workflow/stages/testing/WORKFLOW.md) · [上线验收规则](skill-library/leaves/software-development-workflow/stages/testing/release-acceptance.md)
 
 ## 上下文成本与图文说明
 
