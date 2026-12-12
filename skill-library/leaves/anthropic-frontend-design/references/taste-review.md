@@ -64,4 +64,4 @@ Return a short calibration note:
 - one signature choice tied to the subject;
 - the most important responsive or accessibility risk.
 
-For historical edge cases or the original exhaustive rubric, read [references/full-legacy.md](references/full-legacy.md) only when the user explicitly requests a comprehensive taste audit. Do not load it for normal design work.
+For historical edge cases or the original exhaustive rubric, read [references/full-legacy.md](../../taste-skill/references/full-legacy.md) only when the user explicitly requests a comprehensive taste audit. Do not load it for normal design work.

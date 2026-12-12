@@ -21,3 +21,5 @@ These are method references. Their fixed section counts, top-five lists, standal
 Hand off the target user, main job, first-version boundaries and observable success to interaction-design when the new journey still needs design. If the journey is settled and the brief requests a new look, use frontend-design at that step. For technical tradeoffs use architecture-decisions; product-capability is for an established requirement's engineering contract. Load each later owner only when its step begins.
 
 For competing product assumptions, see [smallest product validation](../software-development-workflow/references/methods.md#product-probe).
+
+For a change of workflow, name one reason to switch and one capability the user cannot afford to lose. Carry a [representative task](../software-development-workflow/references/experience.md#选任务) into design. Use observed baselines only.

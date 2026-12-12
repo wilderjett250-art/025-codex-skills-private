@@ -13,3 +13,5 @@ Deliver a compact flow plus a state/action table or clickable prototype as the r
 Match the platform's native navigation and accessibility conventions. Figma is an output route only when requested; a small flow does not require a Figma file.
 
 For forms with important error or recovery behavior, see [form feedback checks](../software-development-workflow/references/methods.md#ui-feedback).
+
+On a repetitive flow, hand off one [replayable interruption](../software-development-workflow/references/experience.md#复现实例), its expected recovery and the action count or state to compare.

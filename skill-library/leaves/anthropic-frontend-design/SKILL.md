@@ -14,3 +14,5 @@ Tie density, expression and hierarchy to the user's task: an operational UI must
 Resolve navigation and error/recovery flows before visual polish; use interaction-design only if those decisions are actually open. Use the selected framework owner for implementation rather than mixing all framework rules here.
 Read [Taste calibration](references/taste-review.md) for an explicitly requested taste-skill pass or for deeper critique. Detailed prior writing/process advice is preserved under references/curation-20260908/; select one section when it resolves a concrete question. No circular loading through taste-skill.
 Use real content, responsive layout, visible focus and reduced-motion behavior. Compare rendered results against the brief and verify the primary action. Favor evidence-backed changes over repeating self-critique without new findings.
+
+For a new visual system, render one [representative screen](../software-development-workflow/references/experience.md#做出选择) with realistic density before repeating the pattern. Record which task the chosen hierarchy makes easier.

@@ -22,3 +22,5 @@ Upstream setup scripts, craft-floor blanket bans, document creation, detector ho
 Compare real captures at appropriate viewports and verify affected interactions. Fix observed defects and recheck the changed scope; stop when the requested outcome is evidenced. A model critique score is not user research.
 
 For dense typography or optical alignment problems, see [typography and alignment checks](../software-development-workflow/references/methods.md#ui-typeset).
+
+For a density or alignment change, compare the same viewport with long labels and mixed-width numbers. Preserve the primary action and keyboard focus. See [representative checks](../software-development-workflow/references/experience.md#做出选择) for larger changes.
