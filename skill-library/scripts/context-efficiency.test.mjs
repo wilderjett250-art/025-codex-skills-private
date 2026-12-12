@@ -31,7 +31,7 @@ for (const [query, expected] of [
 }
 
 const windows = catalog.skills.find(skill => skill.name === 'windows-desktop-e2e');
-check(windows.canonicalPath === 'domain/computing-digital/browser-desktop/browser-automation/windows-desktop-e2e', 'Existing canonical path retained');
+check(windows.canonicalPath === 'domain/computing-digital/browser-desktop/desktop-testing/windows-desktop-e2e', 'Registration matches the desktop-testing family');
 const references = path.join(path.dirname(windows.skillPath), 'references');
 const layout = read(path.join(references, 'source-layout.json'));
 const reconstructed = Buffer.concat([...layout.pieces].sort((a,b)=>a.index-b.index).map(piece =>

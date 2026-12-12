@@ -1,9 +1,8 @@
-# Catalog Location
+# Personal catalog
 
-The searchable catalog is generated locally at `~/.codex/skill-library/catalog.json`.
+Use the active Codex home. The generated catalog is at `skill-library/catalog.json`. Personal and on-demand entries share this index. Runtime plugin tools and Skills remain in the session inventory.
 
-1. pass the full request to `~/.codex/skill-library/scripts/route-task.ps1`;
-2. use [domain-routing.md](domain-routing.md) and `find-skills.ps1` only for a manual domain/family drill-down;
-3. inspect the returned match reasons, then read only the selected atomic Skill and its required references.
-
-`routing-profile.json` adds Chinese aliases and project/phase/platform/risk metadata without copying those instructions into the prompt. This replaces the static legacy table so active and cold custom Skills share one source of truth. Runtime plugin Skills remain discoverable through Codex itself and should not be duplicated here. Cold modules may contain historical runtime-specific instructions and still require Windows/Codex adaptation and verification.
+1. Identify the immediate deliverable. Use a visible specialist or a direct tool when appropriate.
+2. For an unfamiliar specialty, use [intent selection](intent-selection.md) and browse a small family with `node <library>/scripts/find-skills.mjs --browse --discipline <area> --family <group>`. Follow `nextOffset` with `--offset` only when necessary.
+3. Use scoped `--query` for uncertain matches. The optional lexical route is advisory. Choose one owner for this step by its actual output and conditions.
+4. Follow the [router](../SKILL.md) to read the procedure. Revisit the selection when the deliverable changes.

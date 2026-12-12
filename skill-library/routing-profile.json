@@ -2192,7 +2192,8 @@
       ],
       "riskTags": [
         "historical-only"
-      ]
+      ],
+      "catalogDescription": "机器特有的历史经验会影响当前路线时，从本机手册查找一条带出处的记录，再核对现状。"
     },
     {
       "name": "external-browser",
@@ -2559,7 +2560,8 @@
       "platforms": [
         "photoshop"
       ],
-      "riskTags": []
+      "riskTags": [],
+      "catalogDescription": "在本机 Windows Photoshop 操作 PSD、图层和文字，按任务保存、导出并核对。"
     },
     {
       "name": "video-editor",
@@ -2599,7 +2601,8 @@
       "platforms": [
         "davinci"
       ],
-      "riskTags": []
+      "riskTags": [],
+      "catalogDescription": "明确使用本机 DaVinci Resolve 时，处理调色、LUT、时间线或导出核验。"
     },
     {
       "name": "speech",
@@ -3621,7 +3624,8 @@
       "riskTags": [],
       "plane": "domain",
       "discipline": "browser-desktop",
-      "family": "desktop-app-development"
+      "family": "desktop-app-development",
+      "catalogDescription": "开发或维护 WinUI 3 和 Windows App SDK 应用，处理 XAML 界面、窗口与交付。"
     },
     {
       "name": "gh-address-comments",
@@ -4142,7 +4146,8 @@
       "platforms": [],
       "riskTags": [],
       "discipline": "code-engineering",
-      "family": "cli-engineering"
+      "family": "cli-engineering",
+      "catalogDescription": "依据接口资料、操作流程或现有脚本构建可组合的命令行工具。"
     },
     {
       "name": "x-api",
@@ -4551,6 +4556,64 @@
         "description": "为需要跨阶段推进的软件任务选择当前工作流，衔接需求、设计、开发、交付和验收。已有单阶段任务直接走对应专项。",
         "sha256": "2a6ea636405da8b03c31ffa9cb932a9f40b347775f07a0f21ace8d2355cc5b6d"
       }
+    },
+    {
+      "name": "web-design-guidelines",
+      "discipline": "frontend-ui",
+      "family": "web-interface-review",
+      "aliases": [],
+      "projectTypes": [],
+      "phases": [],
+      "platforms": [],
+      "riskTags": [],
+      "intake": {
+        "description": "按 Web 界面规范审查现有网页源码的可访问性、键盘操作和表单等问题，给出文件与行号。",
+        "sha256": "02f249df26ceee2286203abfc4981466885557bdfbaf4f5dee935af9fc942d01"
+      }
+    },
+    {
+      "name": "chatgpt-apps",
+      "discipline": "ai-ml",
+      "family": "llm-integration",
+      "aliases": [],
+      "projectTypes": [],
+      "phases": [],
+      "platforms": [],
+      "riskTags": [],
+      "catalogDescription": "开发或排查 ChatGPT Apps SDK 项目，联调 MCP 工具、组件界面和桥接配置。"
+    },
+    {
+      "name": "aspnet-core",
+      "discipline": "backend-api",
+      "family": "framework-services",
+      "aliases": [],
+      "projectTypes": [],
+      "phases": [],
+      "platforms": [],
+      "riskTags": [],
+      "catalogDescription": "开发或排查 ASP.NET Core 服务与 Blazor 应用，按当前问题检查路由、中间件和构建。"
+    },
+    {
+      "name": "project-flow-ops",
+      "discipline": "project-flow",
+      "family": "repo-execution",
+      "aliases": [],
+      "projectTypes": [],
+      "phases": [],
+      "platforms": [],
+      "riskTags": [],
+      "catalogDescription": "在 GitHub 和 Linear 对齐工单、PR 及实施状态，关联现有工作和责任人。"
+    },
+    {
+      "name": "autocad-cad-homework",
+      "discipline": "hardware-iot",
+      "family": "cad",
+      "aliases": [],
+      "projectTypes": [],
+      "phases": [],
+      "platforms": [],
+      "riskTags": [],
+      "catalogDescription": "在本机处理 AutoCAD 课程图纸，编辑 DWG/DXF、标注和布局，按要求出图。"
     }
   ]
 }

@@ -2,7 +2,7 @@
 import fs from 'node:fs';
 import { pathToFileURL } from 'node:url';
 import path from 'node:path';
-import { capabilityOverview, createSkillPolicy, isDirectBaiduUpload, routeTask, splitTaskSequence } from './route-core.mjs';
+import { capabilityOverview, createSkillPolicy, directToolReason, routeTask, splitTaskSequence } from './route-core.mjs';
 
 const segmenter = new Intl.Segmenter('zh', { granularity: 'word' });
 const stop = new Set(['the','and','for','with','this','that','from','skill','skills','帮我','一下','一个','我们','这个','如何','怎么','需要','可以','进行','是否','什么','的','了','帮助','用户','已有']);
@@ -52,10 +52,15 @@ export function browseSkills(catalog, discovery = {}, options = {}) {
       path: skillPath, canonicalPath, source, eligibility: state.status,
       ...(state.conditions ? {conditions: state.conditions} : {}), ...(state.boundary ? {boundary: state.boundary} : {})}))
     .sort((a,b) => a.name.localeCompare(b.name));
+  const offset = options.offset ?? 0;
+  if (!Number.isSafeInteger(offset) || offset < 0 || (offset && offset >= candidates.length))
+    throw new Error('Use a valid zero-based browse offset from nextOffset');
+  const page = candidates.slice(offset, offset + limit);
+  const nextOffset = offset + page.length < candidates.length ? offset + page.length : null;
   return { schemaVersion: 1, advisory: true, mode: 'browse', candidateCount: candidates.length,
-    candidates: candidates.length > limit ? [] : candidates,
-    next: candidates.length > limit ? 'Refine the family or use a search scoped to this discipline or family.'
-      : 'Read the descriptions and conditions. Select a conditional Skill only when its stated conditions and required tools are satisfied.' };
+    offset, nextOffset, truncated: nextOffset !== null, candidates: page,
+    next: nextOffset !== null ? 'More descriptions available. Continue with --offset ' + nextOffset + ' or refine this family.'
+      : 'Choose by task and conditions. A conditional Skill requires its stated prerequisites.' };
 }
 
 export function searchSkills(query, catalog, discovery = {}, options = {}) {
@@ -70,17 +75,24 @@ export function searchSkills(query, catalog, discovery = {}, options = {}) {
   const { exactName } = policy;
   const queryTokens = [...new Set(tokens(query))];
   const anyNamed = catalog.skills.some(policy.named);
-  if (!anyNamed && isDirectBaiduUpload(query)) {
-    return response(query, [], limit, 'This is a direct Baidu Netdisk upload. Use the available upload tool and verify the destination.');
-  }
+  const direct = !anyNamed && directToolReason(query);
+  if (direct) return { ...response(query, [], limit, direct), directTool: true };
   const eligible = catalog.skills.filter(skill => policy.eligibility(skill).status === 'eligible');
+  if (anyNamed) {
+    const explicit = eligible.filter(policy.named);
+    if (explicit.length) return response(query, explicit.map(s => ({
+      name:s.name, description:s.trigger, path:s.skillPath, canonicalPath:s.canonicalPath, source:s.source,
+      ...(discovery.entries?.[s.name]?.boundary ? {boundary:discovery.entries[s.name].boundary} : {}),
+      exact:s.name===exactName, matched:[], score:100
+    })), limit, 'Explicitly requested. Apply scope, tools and platform requirements.');
+  }
   // Prefer a curated single-task route with a clear action/object match, or an
   // ordered pair of known work units. Explicit names and scoped lookups still win.
-  if (options.routingProfile && !anyNamed && !options.plane && !options.domain && !options.discipline && !options.family) {
+  if ((options.routingProfile || discovery.actionRules?.length) && !anyNamed && !options.plane && !options.domain && !options.discipline && !options.family) {
     const sequenced = splitTaskSequence(query).filter(stage => stage.trim()).length > 1;
-    const profile = options.routingProfile;
+    const profile = options.routingProfile ?? {routes: []};
     const routes = sequenced ? profile.routes : (profile.routes ?? []).filter(route => route.preferForSearch === true);
-    const units = routes?.length
+    const units = (routes?.length || discovery.actionRules?.length)
       ? routeTask(query, catalog, { ...profile, routes }, 20, { ...options, discovery }).workUnits
       : [];
     const byName = new Map(eligible.map((skill) => [skill.name, skill]));

@@ -2905,6 +2905,31 @@
       "searchDescription": "Use when large data ingestion, backfill, export, ETL, warehouse loading, manifest catch-up, or table synchronization needs to become much faster while preserving data correctness."
     },
     {
+      "name": "regex-vs-llm-structured-text",
+      "directory": "regex-vs-llm-structured-text",
+      "plane": "domain",
+      "domain": "computing-digital",
+      "discipline": "data-database",
+      "family": "data-processing",
+      "canonicalPath": "domain/computing-digital/data-database/data-processing/regex-vs-llm-structured-text",
+      "tags": [
+        "data-database",
+        "ai"
+      ],
+      "aliases": [],
+      "projectTypes": [],
+      "phases": [],
+      "platforms": [],
+      "riskTags": [],
+      "allowImplicitInvocation": true,
+      "role": "candidate",
+      "source": "library",
+      "relativePath": "regex-vs-llm-structured-text",
+      "skillPath": "skill-library/leaves/regex-vs-llm-structured-text/SKILL.md",
+      "trigger": "为结构化文本选解析方式，先验证规则解析，把难判的条目留给模型。",
+      "searchDescription": "Decision framework for choosing between regex and LLM when parsing structured text — start with regex, add LLM only for low-confidence edge cases."
+    },
+    {
       "name": "clickhouse-io",
       "directory": "clickhouse-io",
       "plane": "domain",
@@ -3042,31 +3067,6 @@
       "skillPath": "skill-library/leaves/prisma-patterns/SKILL.md",
       "trigger": "实现 Prisma 的 Schema、查询、分页、事务和迁移，检查 TypeScript 服务里的数据语义。",
       "searchDescription": "Use for Prisma ORM schema design, queries, transactions, pagination, migrations, bulk-write semantics, serverless connections, and TypeScript backend pitfalls."
-    },
-    {
-      "name": "regex-vs-llm-structured-text",
-      "directory": "regex-vs-llm-structured-text",
-      "plane": "domain",
-      "domain": "computing-digital",
-      "discipline": "data-database",
-      "family": "data-processing",
-      "canonicalPath": "domain/computing-digital/data-database/data-processing/regex-vs-llm-structured-text",
-      "tags": [
-        "data-database",
-        "ai"
-      ],
-      "aliases": [],
-      "projectTypes": [],
-      "phases": [],
-      "platforms": [],
-      "riskTags": [],
-      "allowImplicitInvocation": true,
-      "role": "candidate",
-      "source": "library",
-      "relativePath": "regex-vs-llm-structured-text",
-      "skillPath": "skill-library/leaves/regex-vs-llm-structured-text/SKILL.md",
-      "trigger": "为结构化文本选解析方式，先验证规则解析，把难判的条目留给模型。",
-      "searchDescription": "Decision framework for choosing between regex and LLM when parsing structured text — start with regex, add LLM only for low-confidence edge cases."
     },
     {
       "name": "cloudflare-deploy",
@@ -4025,6 +4025,31 @@
       "skillPath": "skill-library/leaves/react-engineering/SKILL.md",
       "trigger": "实现或排查 React 组件、状态、渲染开销与客户端和服务端边界。",
       "searchDescription": "Implement React/Next.js components, state and server/client boundaries; diagnose render performance or component API problems. React开发、请求瀑布、重复渲染、组件组合。Not Vue or visual art direction."
+    },
+    {
+      "name": "web-design-guidelines",
+      "directory": "web-design-guidelines",
+      "plane": "domain",
+      "domain": "computing-digital",
+      "discipline": "frontend-ui",
+      "family": "web-interface-review",
+      "canonicalPath": "domain/computing-digital/frontend-ui/web-interface-review/web-design-guidelines",
+      "tags": [
+        "frontend-ui",
+        "web",
+        "ui"
+      ],
+      "aliases": [],
+      "projectTypes": [],
+      "phases": [],
+      "platforms": [],
+      "riskTags": [],
+      "allowImplicitInvocation": true,
+      "role": "candidate",
+      "source": "active",
+      "relativePath": "web-design-guidelines",
+      "skillPath": "skills/web-design-guidelines/SKILL.md",
+      "trigger": "按 Web 界面规范审查现有网页源码的可访问性、键盘操作和表单等问题，给出文件与行号。"
     },
     {
       "name": "motion-ui",
@@ -5923,6 +5948,30 @@
       "searchDescription": "Use to design professional SVG logo or icon concepts, iterate geometric or line-based visual styles, export SVG or PNG, and create polished logo showcase presentations."
     },
     {
+      "name": "超能力",
+      "directory": "superpowers",
+      "plane": "domain",
+      "domain": "documents-media",
+      "discipline": "documents-media",
+      "family": "creative-media",
+      "canonicalPath": "domain/documents-media/documents-media/creative-media/超能力",
+      "tags": [
+        "documents-media"
+      ],
+      "aliases": [],
+      "projectTypes": [],
+      "phases": [],
+      "platforms": [],
+      "riskTags": [],
+      "allowImplicitInvocation": true,
+      "role": "candidate",
+      "source": "library",
+      "relativePath": "superpowers",
+      "skillPath": "skill-library/leaves/superpowers/SKILL.md",
+      "trigger": "在明确选择方法或复杂创作尚有多个方案时，比较方向、确定交付物和评审步骤。",
+      "searchDescription": "Plan and review complex creative work with unresolved alternatives or multiple deliverables. Use the Superpowers/OpenClaw method only if expressly requested."
+    },
+    {
       "name": "canvas-design",
       "directory": "canvas-design",
       "plane": "domain",
@@ -5974,30 +6023,6 @@
       "searchDescription": "Use when the user explicitly wants fal.ai MCP models for image, video, speech, or video-to-audio generation rather than the default media route."
     },
     {
-      "name": "openai-media",
-      "directory": "openai-media",
-      "plane": "domain",
-      "domain": "documents-media",
-      "discipline": "documents-media",
-      "family": "creative-media",
-      "canonicalPath": "domain/documents-media/documents-media/creative-media/openai-media",
-      "tags": [
-        "documents-media"
-      ],
-      "aliases": [],
-      "projectTypes": [],
-      "phases": [],
-      "platforms": [],
-      "riskTags": [],
-      "allowImplicitInvocation": true,
-      "role": "candidate",
-      "source": "library",
-      "relativePath": "openai-media",
-      "skillPath": "skill-library/leaves/openai-media/SKILL.md",
-      "trigger": "在明确要求 OpenAI 媒体命令行时，选择 Sora、语音生成或转录流程并核对访问条件。",
-      "searchDescription": "Use when the user explicitly requests OpenAI Sora video generation or editing, OpenAI text-to-speech, or transcription with the canonical local CLIs and required API access."
-    },
-    {
       "name": "open-design",
       "directory": "open-design",
       "plane": "domain",
@@ -6023,13 +6048,13 @@
       "searchDescription": "Use only when Open Design is explicitly requested or an existing Open Design binding must be inspected. Not generic UI, slide or design-system work."
     },
     {
-      "name": "超能力",
-      "directory": "superpowers",
+      "name": "openai-media",
+      "directory": "openai-media",
       "plane": "domain",
       "domain": "documents-media",
       "discipline": "documents-media",
       "family": "creative-media",
-      "canonicalPath": "domain/documents-media/documents-media/creative-media/超能力",
+      "canonicalPath": "domain/documents-media/documents-media/creative-media/openai-media",
       "tags": [
         "documents-media"
       ],
@@ -6041,10 +6066,10 @@
       "allowImplicitInvocation": true,
       "role": "candidate",
       "source": "library",
-      "relativePath": "superpowers",
-      "skillPath": "skill-library/leaves/superpowers/SKILL.md",
-      "trigger": "在明确选择方法或复杂创作尚有多个方案时，比较方向、确定交付物和评审步骤。",
-      "searchDescription": "Plan and review complex creative work with unresolved alternatives or multiple deliverables. Use the Superpowers/OpenClaw method only if expressly requested."
+      "relativePath": "openai-media",
+      "skillPath": "skill-library/leaves/openai-media/SKILL.md",
+      "trigger": "在明确要求 OpenAI 媒体命令行时，选择 Sora、语音生成或转录流程并核对访问条件。",
+      "searchDescription": "Use when the user explicitly requests OpenAI Sora video generation or editing, OpenAI text-to-speech, or transcription with the canonical local CLIs and required API access."
     },
     {
       "name": "doc",
@@ -6363,6 +6388,31 @@
       "searchDescription": "Run a localhost-only web preview for comparing RAW grading results with original toggles, styles, grids, and mobile gestures before export. Requires Python 3.8+ and binds to 127.0.0.1."
     },
     {
+      "name": "photo-toolkit",
+      "directory": "photo-toolkit",
+      "plane": "domain",
+      "domain": "documents-media",
+      "discipline": "documents-media",
+      "family": "image-production",
+      "canonicalPath": "domain/documents-media/documents-media/image-production/photo-toolkit",
+      "tags": [
+        "documents-media",
+        "media"
+      ],
+      "aliases": [],
+      "projectTypes": [],
+      "phases": [],
+      "platforms": [],
+      "riskTags": [],
+      "allowImplicitInvocation": true,
+      "role": "candidate",
+      "source": "library",
+      "relativePath": "photo-toolkit",
+      "skillPath": "skill-library/leaves/photo-toolkit/SKILL.md",
+      "trigger": "批量转换 RAW、JPG 或 HEIC，制作缩略图与排版预览，也支持延时序列整理。",
+      "searchDescription": "Convert RAW, JPG, or HEIC photos, create thumbnails and layout previews, filter by EXIF date, deflicker timelapse frames, or assemble frame video. Requires rawpy, Pillow, and NumPy; HEIC support is optional."
+    },
+    {
       "name": "photoshop-editing",
       "directory": "photoshop-editing",
       "plane": "domain",
@@ -6395,31 +6445,6 @@
       "skillPath": "skill-library/leaves/photoshop-editing/SKILL.md",
       "trigger": "在本机 Windows Photoshop 操作 PSD、图层和文字，按任务保存、导出并核对。",
       "searchDescription": "Operate the local Windows Photoshop installation for scripted PSD or image creation, layer and text edits, opening, saving, batch export, and bridge validation."
-    },
-    {
-      "name": "photo-toolkit",
-      "directory": "photo-toolkit",
-      "plane": "domain",
-      "domain": "documents-media",
-      "discipline": "documents-media",
-      "family": "image-production",
-      "canonicalPath": "domain/documents-media/documents-media/image-production/photo-toolkit",
-      "tags": [
-        "documents-media",
-        "media"
-      ],
-      "aliases": [],
-      "projectTypes": [],
-      "phases": [],
-      "platforms": [],
-      "riskTags": [],
-      "allowImplicitInvocation": true,
-      "role": "candidate",
-      "source": "library",
-      "relativePath": "photo-toolkit",
-      "skillPath": "skill-library/leaves/photo-toolkit/SKILL.md",
-      "trigger": "批量转换 RAW、JPG 或 HEIC，制作缩略图与排版预览，也支持延时序列整理。",
-      "searchDescription": "Convert RAW, JPG, or HEIC photos, create thumbnails and layout previews, filter by EXIF date, deflicker timelapse frames, or assemble frame video. Requires rawpy, Pillow, and NumPy; HEIC support is optional."
     },
     {
       "name": "portrait-retouch-qc",

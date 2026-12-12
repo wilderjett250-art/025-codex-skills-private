@@ -1,0 +1,106 @@
+{
+  "passed": 4,
+  "total": 10,
+  "families": 97,
+  "emptyNonemptyFamilies": 28,
+  "results": [
+    {
+      "query": "老板现在用Excel管仓库，首版做什么才值得他换过来？",
+      "want": "product-discovery",
+      "candidates": [
+        "product-discovery",
+        "android-clean-architecture",
+        "security-threat-model"
+      ],
+      "ok": true
+    },
+    {
+      "query": "收货要在三个页面来回跳，能不能让我扫完一件直接扫下一件？",
+      "want": "interaction-design",
+      "candidates": [
+        "prompt-optimizer",
+        "frontend-design",
+        "answer-me-with-html"
+      ],
+      "ok": false
+    },
+    {
+      "query": "这个后台长得太像模板了，帮我重新定一套视觉风格",
+      "want": "frontend-design",
+      "candidates": [
+        "impeccable",
+        "frontend-design",
+        "unity-input-system"
+      ],
+      "ok": true
+    },
+    {
+      "query": "原来的布局保留，表格太挤了，金额看着不齐，调舒服点",
+      "want": "impeccable",
+      "candidates": [
+        "autocad-cad-homework",
+        "ui-to-vue",
+        "uspto-database"
+      ],
+      "ok": false
+    },
+    {
+      "query": "微信开发者工具里正常，真机点保存一直转圈",
+      "want": "wechat-miniprogram-engineering",
+      "candidates": [
+        "wechat-miniprogram-engineering",
+        "save-systems",
+        "unity-csharp-scripting"
+      ],
+      "ok": true
+    },
+    {
+      "query": "Spring Boot 入库接口超时后重试，库存加了两回，帮我修好",
+      "want": "springboot-engineering",
+      "candidates": [
+        "springboot-engineering",
+        "jpa-patterns",
+        "java-coding-standards"
+      ],
+      "ok": true
+    },
+    {
+      "query": "服务器上已经发了新版，客户打开还是昨天的页面，帮我查原因",
+      "want": "deployment-patterns|systematic-debugging",
+      "candidates": [
+        "backend-patterns",
+        "cn-natural-business-writing",
+        "frontend-design"
+      ],
+      "ok": false
+    },
+    {
+      "query": "这个版本能让客户明天直接用了么，替我把关键业务跑一遍",
+      "want": "evidence-based-acceptance|qa-methodology|e2e-testing",
+      "candidates": [
+        "prompt-optimizer",
+        "cn-natural-business-writing",
+        "yeet"
+      ],
+      "ok": false
+    },
+    {
+      "query": "把现有 PPT 放进百度网盘那个文件夹，里面的动画要保留",
+      "want": "skip",
+      "candidates": [
+        "impeccable",
+        "apply-design-system",
+        "prompt-optimizer"
+      ],
+      "ok": false
+    },
+    {
+      "query": "帮我做个能给店员用的收银系统，从功能规划到上线验收",
+      "want": "software-development-workflow|product-discovery",
+      "candidates": [
+        "evidence-based-acceptance"
+      ],
+      "ok": false
+    }
+  ]
+}

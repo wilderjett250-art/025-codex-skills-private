@@ -1,6 +1,6 @@
 # Common capability boundaries
 
-Use only when task intent is ambiguous; existing available Skill descriptions still come first. Search metadata for the current work unit, compare at most three candidates, then read one owner. These are examples, not a mandatory lifecycle.
+Use only when task intent is ambiguous; existing available Skill descriptions still come first. Browse the relevant family and read the best match for the current step. Continue a page if needed. These are examples, not a mandatory lifecycle.
 
 | Current need | Local owner / boundary |
 |---|---|

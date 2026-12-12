@@ -48,6 +48,10 @@ export function createSkillPolicy(query, discovery = {}, options = {}) {
     if (!withinScope(skill)) return { status: 'hidden' };
     const entry = discovery.entries?.[skill.name] ?? {};
     const requestedByName = !browse && named(skill);
+    // Never hide a whole category or override a user who explicitly named a Skill.
+    if (!browse && !requestedByName && list(entry.skipWhen).some(rule =>
+      list(rule.any).some(term => normalize(query).includes(normalize(term))) &&
+      !list(rule.unless).some(term => hasTerm(query, term)))) return { status: 'hidden' };
     if (excluded.has(skill.name) && !requestedByName) return { status: 'hidden' };
     const explicit = requestedByName || list(entry.explicitTerms).some(term => hasTerm(query, term));
     const fallback = (entry.fallback === true || entry.fallbackOnly === true) && options.primaryRuntimeUnavailable === true;
@@ -83,14 +87,34 @@ const reference = (skill) => Object.fromEntries(
   ['name', 'plane', 'domain', 'discipline', 'family', 'canonicalPath', 'source', 'skillPath'].map((key) => [key, String(skill[key] ?? '')]),
 );
 
+// An existing spreadsheet's ordinary formatting belongs to the native spreadsheet tool.
+// A web grid, a macro or a conversion request still needs full selection.
+export function directToolReason(prompt) {
+  if (isDirectBaiduUpload(prompt)) return 'Use an available Baidu Netdisk upload tool and verify the destination.';
+  const value = normalize(prompt);
+  if (/(?:\bexcel|\.xlsx|电子表格|工作簿)/i.test(value) && /对齐|行高|列宽|数字格式|小数位|字体|改颜色/.test(value)
+      && !/网页|后端|网站|小程序|前端|界面|组件|代码|宏|脚本|vba|ui|设计稿|生成|导出|转换|然后|接着|上传|下载|批量|教程|排错|修复/.test(value))
+    return 'Use the available spreadsheet tool for existing cell formatting and verify the workbook.';
+  return null;
+}
+
 // A narrow direct-tool case. Leave mixed operations, other platforms and named Skills to routing.
 export function isDirectBaiduUpload(prompt) {
   const text = normalize(prompt);
-  if (!/百度网盘|baidu\s+netdisk/i.test(text) || !/上传|\bupload\b/i.test(text)) return false;
+  const destination = /百度网盘|baidu\s+netdisk/i;
+  if (!destination.test(text)) return false;
+  const transfer = /(?:上传|放进|放到|放入|存到|存进|存入|传到|传进|传上|备份到|拷到|保存到|移到|移入|转存到|传至|保存至)/;
+  // A destination is required for implicit transfer verbs. Do not swallow downloads or mixed jobs.
+  const directional = text.split(/[。！？!?；;\n]/).some(s => {
+    const action = transfer.exec(s);
+    return action && destination.test(s.slice(action.index + action[0].length));
+  });
+  if (!directional && !/上传|\bupload\b/i.test(text)) return false;
+  if (/下载|取回|拉取|提取|从百度网盘|搬出|移动到本地|检索|查找|搜索|找一下|不要.{0,4}(?:放|传|存|移|拷)|(?:别|不用|无需|不必|禁止|不)(?:再)?(?:放|传|存|移|拷)/.test(text)) return false;
   if (/(?:不(?:要|用|必|需要)?|无需|别|禁止)\s*(?:再\s*)?(?:上传|upload)|\b(?:do not|don't|never)\s+upload\b/i.test(text)) return false;
   const withoutNegativeEdits = text.replace(/(?:不得|不要|不用|无需|不必|不需要|不会|别|禁止|不)\s*(?:做|进行)?\s*(?:任何\s*)?(?:修改|改动|更改|编辑|重做|重新制作|润色|美化|调整|优化|转换|转格式|改)|\b(?:do not|don't|never)\s+(?:edit|modify|convert)\b/gi, ' ');
   const pendingActions = withoutNegativeEdits.replace(/(?:制作|生成|创建|设计|编辑|修改|润色|压缩|打包|导出)好(?:的|了)/g, ' ');
-  return !/(?:制作|生成|创建|设计|编辑|润色|美化|调整|优化|修改|改动|更改|重做|转换|改成|重新排版|压缩|打包|导出|渲染|播放|演示|修复|部署|排障|排查|失败|故障|出错|报错|诊断|脚本|自动化|批量|测试|分享|重命名|删除|同步|替换|覆盖)|做好后|做完后|做(?:一份|一套|一个|这份|这个)|\b(?:edit|modify|convert|create|repair|test|automate|share|rename|delete|sync|replace|overwrite)\b/i.test(pendingActions);
+  return !/(?:制作|生成|创建|设计|编辑|润色|美化|调整|优化|修改|改动|更改|重做|转换|改成|重新排版|压缩|打包|导出|渲染|播放|演示|修复|部署|排障|排查|失败|故障|出错|报错|诊断|脚本|自动化|批量|测试|分享|重命名|改名|删除|同步|替换|覆盖|新建|建个文件夹|建一个文件夹|剪辑|做成|另存为|转成|解压|加密|添加动画|加上动画|改一下|改完|整理内容|配色|转换格式)|做好后|做完后|做(?:一份|一套|一个|这份|这个)|\b(?:edit|modify|convert|create|repair|test|automate|share|rename|delete|sync|replace|overwrite)\b/i.test(pendingActions);
 }
 
 export function splitTaskSequence(prompt) {
@@ -117,7 +141,7 @@ export function routeTask(prompt, catalog, profile, limit = 5, options = {}) {
     if (skillMap.has(skill.name)) throw new Error(`Duplicate Skill name: ${skill.name}`);
     skillMap.set(skill.name, skill);
   }
-  if (isDirectBaiduUpload(prompt) && ![...skillMap.values()].some(policy.named)) {
+  if (directToolReason(prompt) && ![...skillMap.values()].some(policy.named)) {
     return { schemaVersion: 2, advisory: true, status: 'no-match', projectTypes: [], phases: [], domains: [],
       disciplines: [], families: [], routes: [], workUnits: [], accessSkills: [], controlSkills: [],
       candidateCount: 0, candidates: [], truncated: false };
@@ -142,14 +166,29 @@ export function routeTask(prompt, catalog, profile, limit = 5, options = {}) {
   // Suppression is per clause: a screenshot task must not suppress a separate new-page request.
   const chosen = new Map();
   for (const [stage, fragment] of stages.entries()) {
-    for (const clause of clausesFor(fragment)) {
-      const matched = definitions.filter((r) => matchesDefinition(clause, r)
-        && !list(r.excludePromptAliases).some((a) => hasTerm(text, a))
-        && (!skillMap.has(r.ownerSkills?.[0]) || eligible(skillMap.get(r.ownerSkills[0]))));
-      const matchedNames = new Set(matched.map((r) => r.name));
-      for (const route of matched) {
-        if (!chosen.has(route.name) && !list(route.suppressedByRoutes).some((name) => matchedNames.has(name))) {
-          chosen.set(route.name, {route, stage});
+    // Match a problem + context across adjacent clauses in a single sentence.
+    // Do not combine an example or an independent later stage with this one.
+    const fragments = fragment.split(/[。！？!?;；\n]+/);
+    for (const sentence of fragments) {
+      const clauses = clausesFor(sentence);
+      const whole = clauses.join('，');
+      const matchedRules = list(options.discovery?.actionRules).filter(rule =>
+        matchesDefinition(whole, rule)
+        && !list(rule.excludePromptAliases).some(a => normalize(whole).includes(normalize(a)))
+        && skillMap.has(rule.ownerSkills[0]) && eligible(skillMap.get(rule.ownerSkills[0])));
+      const dominated = new Set(matchedRules.flatMap(rule => list(rule.dominates)));
+      for (const rule of matchedRules) {
+        if (!dominated.has(rule.name) && !chosen.has(rule.name)) chosen.set(rule.name, {route:rule, stage});
+      }
+      for (const clause of clauses) {
+        const matched = definitions.filter((r) => !dominated.has(r.name) && matchesDefinition(clause, r)
+          && !list(r.excludePromptAliases).some((a) => hasTerm(text, a))
+          && (!skillMap.has(r.ownerSkills?.[0]) || eligible(skillMap.get(r.ownerSkills[0]))));
+        const matchedNames = new Set(matched.map((r) => r.name));
+        for (const route of matched) {
+          if (!chosen.has(route.name) && !list(route.suppressedByRoutes).some((name) => matchedNames.has(name))) {
+            chosen.set(route.name, {route, stage});
+          }
         }
       }
     }
@@ -168,10 +207,14 @@ export function routeTask(prompt, catalog, profile, limit = 5, options = {}) {
   for (const route of routes) {
     if (list(route.ownerSkills).length !== 1) throw new Error(`Route must have one owner: ${route.name}`);
     const owner = getSkill(route.ownerSkills[0]);
+    const sameOwner = workUnits.find(unit => unit.owner.name === owner.name &&
+      chosen.get(unit.route).stage === chosen.get(route.name).stage);
     const supports = list(route.supportingSkills).filter(applies).filter(s => !skillMap.has(s.name) || eligible(skillMap.get(s.name))).map((s) => getSkill(s.name));
     const kind = route.kind || 'capability';
     if (kind === 'capability') {
-      workUnits.push({ route: route.name, plane: owner.plane, domain: owner.domain, discipline: owner.discipline,
+      if (sameOwner) {
+        for (const support of supports) if (!sameOwner.supportingSkills.some(s=>s.name===support.name)) sameOwner.supportingSkills.push(support);
+      } else workUnits.push({ route: route.name, plane: owner.plane, domain: owner.domain, discipline: owner.discipline,
         family: owner.family, owner, supportingSkills: supports });
       add(owner, 'owner', `route:${route.name}`);
     } else if (kind === 'access') {

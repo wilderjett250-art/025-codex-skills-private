@@ -21,7 +21,10 @@ try {
   const catalogPath = option('--catalog', '-CatalogPath') || path.join(codexHome, 'skill-library', 'catalog.json');
   const profilePath = option('--profile', '-ProfilePath') || path.join(codexHome, 'skill-library', 'routing-profile.json');
   const limit = Number(option('--limit', '-Limit') || 5);
-  console.log(JSON.stringify(routeTask(prompt, readJson(catalogPath), readJson(profilePath), limit), null, 2));
+  const file = option('--discovery') || path.join(path.dirname(catalogPath),'discovery-profile.json');
+  const discovery = fs.existsSync(file) ? readJson(file) : {};
+  console.log(JSON.stringify(routeTask(prompt, readJson(catalogPath), readJson(profilePath), limit,
+    { discovery, primaryRuntimeUnavailable: args.includes('--primary-runtime-unavailable') }), null, 2));
 } catch (error) {
   console.error(`Skill route failed: ${error.message}`);
   process.exitCode = 1;

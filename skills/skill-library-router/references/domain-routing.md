@@ -10,7 +10,7 @@ Control Skills use a separate root:
 
 Platforms, phases, project types, risks, and aliases are retrieval facets only. They never create a second parent.
 
-Start with the full-prompt route. If one prompt asks for several actions, create one work unit per atomic capability. Each work unit gets one owner; access and claim gates are attached separately.
+Identify the current action and choose its family by meaning. For a composite task keep the order and choose one owner at a time. Handle access and verification separately.
 
 | Layer-1 domain | Includes these layer-2 disciplines | Typical work |
 | --- | --- | --- |
@@ -27,6 +27,6 @@ Example: “修复 FastAPI 并部署到腾讯云” stays inside layer 1 `comput
 - `backend-api/framework-services/fastapi-patterns`
 - `devops-runtime/deployment-runtime/deployment-patterns`
 
-`腾讯云` is a platform facet. If the existing Edge session is required, `external-browser` is an access Skill. Acceptance is a control gate. None gives either capability Skill a second domain parent.
+`腾讯云` is a platform facet. For an existing Edge session, prefer the supported current bridge. Use a fallback only when available and authorized. Check outcomes separately. None gives either capability Skill a second domain parent.
 
 The catalog keeps names, descriptions, aliases, project types, phases, platforms, and risk tags for recall. Only `canonicalPath` determines taxonomy membership.

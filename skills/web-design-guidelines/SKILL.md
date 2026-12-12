@@ -1,6 +1,6 @@
 ---
 name: web-design-guidelines
-description: Review UI code for Web Interface Guidelines compliance. Use when asked to "review my UI", "check accessibility", "audit design", "review UX", or "check my site against best practices".
+description: "按 Web 界面规范审查现有网页源码的可访问性、键盘操作和表单等问题，给出文件与行号。"
 metadata:
   author: vercel
   version: "1.1.0"

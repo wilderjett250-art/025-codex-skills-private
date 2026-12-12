@@ -8,7 +8,12 @@ param(
 
 $ErrorActionPreference = 'Stop'
 
+# A clean Windows install has only the reviewed portable index. Keep its
+# classifications and lookup text while rebuilding actual local paths.
 $baselinePath = Join-Path $LibraryRoot 'catalog.json'
+if (-not (Test-Path -LiteralPath $baselinePath -PathType Leaf)) {
+    $baselinePath = Join-Path $LibraryRoot 'catalog.portable.json'
+}
 $baseline = $null
 $existingSkills = @{}
 if (Test-Path -LiteralPath $baselinePath) {

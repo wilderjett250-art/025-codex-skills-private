@@ -122,7 +122,9 @@ const proseScope = {discipline:'documents-media',family:'prose-writing',limit:6}
 const proseNames = ['article-writing','cn-natural-business-writing','humanizer','humanizer-zh','lieflat-less-ai-tone'];
 check('browse writing descriptions without word overlap', JSON.stringify(picked(browseSkills(catalog,discovery,proseScope))) === JSON.stringify(proseNames));
 check('oversized category is not silently truncated', browseSkills(catalog,discovery,{...proseScope,limit:2}).candidateCount === proseNames.length
- && browseSkills(catalog,discovery,{...proseScope,limit:2}).candidates.length === 0);
+ && browseSkills(catalog,discovery,{...proseScope,limit:2}).candidates.length === 2
+ && browseSkills(catalog,discovery,{...proseScope,limit:2}).nextOffset === 2
+ && browseSkills(catalog,discovery,{...proseScope,limit:2}).truncated === true);
 check('retired manual does not reappear in its group', !picked(browseSkills(catalog,discovery,{family:'continuity-memory',limit:20})).includes('local-experience'));
 const narrow = searchSkills('修复 FastAPI 然后部署到服务器',catalog,discovery,{discipline:'backend-api',family:'framework-services',routingProfile});
 check('current backend stage stays in chosen capability scope', narrow.candidates[0]?.name === 'fastapi-patterns'

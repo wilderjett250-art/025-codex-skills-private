@@ -21,6 +21,7 @@ try {
   const catalog = readJson(catalogPath);
   const options = {
     limit: Number(option('--limit', '-Limit') || 3),
+    offset: Number(option('--offset') ?? 0),
     plane: option('--plane', '-Plane'),
     domain: option('--domain', '-Domain'),
     discipline: option('--discipline', '-Discipline'),
