@@ -75,10 +75,12 @@ test('unsupported lifecycle events never inject context', () => {
   for (const name of ['PreModelRequest', 'PostModelRequest', 'PostToolUse', 'Stop']) assert.equal(select(event('gpt-6-astra', 'x', name)), null);
 });
 test('real stdin entrypoint handles malformed input without blocking', () => {
+  // Replaying a previous run's session cache legitimately suppresses a second note.
+  const stdinState = fs.mkdtempSync(path.join(scratch, 'stdin-state-'));
   for (const input of ['{broken', JSON.stringify(event('gpt-6.1-terra', 'stdin'))]) {
     const child = spawnSync(process.execPath, [path.join(home, 'skill-library/scripts/model-context-hook.mjs')], {
       input, encoding: 'utf8', timeout: 3000, windowsHide: true,
-      env: { ...process.env, MODEL_CONTEXT_STATE_DIR: path.join(scratch, 'stdin-state') }
+      env: { ...process.env, MODEL_CONTEXT_STATE_DIR: stdinState }
     });
     assert.equal(child.status, 0); assert.equal(child.stderr, ''); assert.ok(child.stdout.includes('routing'));
   }

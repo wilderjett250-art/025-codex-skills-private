@@ -23,6 +23,7 @@
   "skill-library/scripts/find-skills.mjs",
   "skill-library/scripts/mcp-health.py",
   "skill-library/scripts/mcp-health.test.py",
+  "skill-library/scripts/model-context.test.mjs",
   "skill-library/scripts/quality-baseline.json",
   "skill-library/scripts/quality-gates.test.mjs",
   "skill-library/scripts/route-core.mjs",
